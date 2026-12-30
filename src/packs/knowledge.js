@@ -1,7 +1,7 @@
 // Curated facts and reproducible number puzzles. Each proficiency has its own
 // question bank, and each bank is reshuffled into several different cards.
-import { TRIVIA_ADDITIONS, TRIVIA_MOVES } from "./trivia-v33-additions.js";
-import { calibrateTrivia } from "./trivia-v34-rules.js";
+import { TRIVIA_ADDITIONS, TRIVIA_MOVES } from "./trivia-classic-additions.js";
+import { calibrateTrivia } from "./trivia-classic-calibration.js";
 const f = (question, answer, choices) => ({ question, answer, choices: choices.split("|") });
 
 const FACTS = {

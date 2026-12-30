@@ -1,7 +1,7 @@
-import { mediaFacts } from "./trivia-v425-media.js";
-import { worldFacts } from "./trivia-v425-world.js";
-import { knowledgeFacts } from "./trivia-v425-knowledge.js";
-import { generalFacts } from "./trivia-v425-general.js";
+import { mediaFacts } from "./trivia-expanded-media.js";
+import { worldFacts } from "./trivia-expanded-world.js";
+import { knowledgeFacts } from "./trivia-expanded-knowledge.js";
+import { generalFacts } from "./trivia-expanded-general.js";
 import { TOPIC_LEVELS } from "./topic-trivia.js";
 
 const languages = ["en", "nl", "da", "sv"];

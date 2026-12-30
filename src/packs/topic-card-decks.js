@@ -2,8 +2,8 @@ import { TOPIC_FACTS, TOPIC_LEVELS, TOPIC_NAMES, TOPIC_QUESTIONS } from "./topic
 import { additionLabels, internationalLabels } from "./topic-labels.js";
 import { regionalLabels } from "./topic-regional-labels.js";
 import { localTopicQuestions } from "./topic-local-en-sv.js";
-import { NEW_FACTS } from "./trivia-v421.js";
-import { releaseTrivia } from "./trivia-v425.js";
+import { NEW_FACTS } from "./trivia-multilingual-facts.js";
+import { releaseTrivia } from "./trivia-expanded-facts.js";
 import { isInternational, topicLevelOverride } from "./trivia-placement.js";
 import { DENMARK_TRIVIA } from "./denmark-trivia.js";
 import { NETHERLANDS_TRIVIA } from "./netherlands-trivia.js";

@@ -1,6 +1,6 @@
 /** Offline English → Danish localization. English source and Dutch packs remain intact. */
 import { DANISH_QUESTION_OVERRIDES } from './da-questions.js';
-import { reviewedDanishInterface } from './da-interface-v410.js';
+import { reviewedDanishInterface } from './da-reviewed-interface.js';
 import { reviewedDanishCard } from './da-reviewed-card-forms.js';
 import { REVIEWED_DANISH_DESCRIPTIONS } from './da-reviewed-descriptions.js';
 import { REVIEWED_DANISH_TOPIC_QUESTIONS } from './da-reviewed-topic.js';

@@ -5,8 +5,8 @@ import { GAMES } from "../src/games.js";
 import { TRIVIA_BANK } from "../src/packs/knowledge.js";
 import { TOPIC_LEVELS, TOPIC_QUESTIONS } from "../src/packs/topic-trivia.js";
 import { topicCardDeck, topicQuestionPool } from "../src/packs/topic-card-decks.js";
-import { NEW_FACTS } from "../src/packs/trivia-v421.js";
-import { releaseTrivia } from "../src/packs/trivia-v425.js";
+import { NEW_FACTS } from "../src/packs/trivia-multilingual-facts.js";
+import { releaseTrivia } from "../src/packs/trivia-expanded-facts.js";
 import { haitiQuestions, isInternational, taylorQuestion } from "../src/packs/trivia-placement.js";
 
 const languages = ["en", "nl", "da", "sv"];

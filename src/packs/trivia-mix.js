@@ -1,7 +1,7 @@
 import { topicCardDeck, topicQuestionPool } from "./topic-card-decks.js";
 import { NATIONAL } from "../i18n/sv-national.js";
-import { NEW_FACTS, multilingualCard } from "./trivia-v421.js";
-import { releaseTrivia } from "./trivia-v425.js";
+import { NEW_FACTS, multilingualCard } from "./trivia-multilingual-facts.js";
+import { releaseTrivia } from "./trivia-expanded-facts.js";
 import { classicLevelOverride, isInternational } from "./trivia-placement.js";
 import { TOPIC_LEVELS as levels, TOPIC_NAMES } from "./topic-trivia.js";
 import { TRIVIA_BANK } from "./knowledge.js";

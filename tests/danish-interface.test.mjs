@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { danish } from '../src/i18n/da.js';
-import { reviewedDanishInterface } from '../src/i18n/da-interface-v410.js';
+import { reviewedDanishInterface } from '../src/i18n/da-reviewed-interface.js';
 import { makeInitialState } from '../src/engine.js';
 import { GAMES } from '../src/games.js';
 
@@ -98,7 +98,7 @@ test('Difficulty guidance and disabled options are Danish throughout',()=>{
 
 test('New reviewed interface resource is integrated without changing question datasets',()=>{
  assert.equal(typeof reviewedDanishInterface,'function');
- assert.match(text('../src/i18n/da.js'),/import \{ reviewedDanishInterface \} from '\.\/da-interface-v410\.js'/);
+ assert.match(text('../src/i18n/da.js'),/import \{ reviewedDanishInterface \} from '\.\/da-reviewed-interface\.js'/);
  assert.match(text('../src/i18n/da.js'),/const verifiedUi=reviewedDanishInterface\(raw\)/);
  assert.equal(translate('What is the capital of France?'),'Hvad er hovedstaden i Frankrig?');
  assert.equal(translate('Living Room Battles'),'Living Room Battles');
