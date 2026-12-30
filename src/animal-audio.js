@@ -3,7 +3,7 @@ import { animalSoundCopy } from "./packs/animal-sounds.js";
 // Assets are resolved relative to this module, including under a GitHub Pages
 // repository subpath. No external stream, autoplay or animal names in controls.
 export const animalAudioUrl = filename => new URL("../assets/animal-sounds/" + filename, import.meta.url).href;
-export const animalCreditsUrl = new URL("../assets/animal-sounds/credits.html", import.meta.url).href;
+export const animalCreditsUrl = new URL("../assets/animal-sounds/credits-v432.html", import.meta.url).href;
 const icon = playing => playing
   ? '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>'
   : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>';
@@ -46,7 +46,7 @@ export function createAnimalAudioPlayer(makeAudio = src => new Audio(src)) {
     const file = button?.dataset?.sound;
     // Do not play injected paths or audio from a different card.
     if (!Number.isInteger(index) || index < 0 || index >= 5 ||
-        !/^sound-\d{3}\.mp3$/.test(file || "") || prompt?.audioFiles?.[index] !== file || button.disabled) return;
+        !/^animal-432-\d{3}\.mp3$/.test(file || "") || prompt?.audioFiles?.[index] !== file || button.disabled) return;
     if (active?.button === button) { stop(); return; }
     stop();
     const status = button.closest?.(".animal-audio-card")?.querySelector?.(".animal-audio-status");
