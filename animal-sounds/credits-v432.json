@@ -1,0 +1,3802 @@
+[
+  {
+    "file": "animal-432-001.mp3",
+    "animals": {
+      "en": "Dog",
+      "nl": "Hond",
+      "da": "Hund",
+      "sv": "Hund"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Amada44",
+    "source": "https://commons.wikimedia.org/wiki/File:A_dog_making_noises_and_barking.flac",
+    "originalFile": "File:A dog making noises and barking.flac",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/e2/A_dog_making_noises_and_barking.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-002.mp3",
+    "animals": {
+      "en": "Dog",
+      "nl": "Hond",
+      "da": "Hund",
+      "sv": "Hund"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Nicholas Gemini",
+    "source": "https://commons.wikimedia.org/wiki/File:Barking_dog_in_Rome.ogg",
+    "originalFile": "File:Barking dog in Rome.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Barking_dog_in_Rome.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-003.mp3",
+    "animals": {
+      "en": "Dog",
+      "nl": "Hond",
+      "da": "Hund",
+      "sv": "Hund"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Amada44",
+    "source": "https://commons.wikimedia.org/wiki/File:Barking_of_a_dog_2.ogg",
+    "originalFile": "File:Barking of a dog 2.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/58/Barking_of_a_dog_2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.02
+  },
+  {
+    "file": "animal-432-004.mp3",
+    "animals": {
+      "en": "Dog",
+      "nl": "Hond",
+      "da": "Hund",
+      "sv": "Hund"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "User:Dr. Nono YesMaybe",
+    "source": "https://commons.wikimedia.org/wiki/File:Dog_barking.webm",
+    "originalFile": "File:Dog barking.webm",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dog_barking.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-005.mp3",
+    "animals": {
+      "en": "Cat",
+      "nl": "Kat",
+      "da": "Kat",
+      "sv": "Katt"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Yair Haklai",
+    "source": "https://commons.wikimedia.org/wiki/File:Audio_file_of_cat_meowing.ogg",
+    "originalFile": "File:Audio file of cat meowing.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Audio_file_of_cat_meowing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-006.mp3",
+    "animals": {
+      "en": "Cat",
+      "nl": "Kat",
+      "da": "Kat",
+      "sv": "Katt"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "freemaster2",
+    "source": "https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav",
+    "originalFile": "File:Meow of a Siamese cat - freemaster2.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/8/81/Meow_of_a_Siamese_cat_-_freemaster2.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 1.52
+  },
+  {
+    "file": "animal-432-007.mp3",
+    "animals": {
+      "en": "Cow",
+      "nl": "Koe",
+      "da": "Ko",
+      "sv": "Ko"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "MichaeltheFox8621",
+    "source": "https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg",
+    "originalFile": "File:Single Cow Moo.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Single_Cow_Moo.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.77
+  },
+  {
+    "file": "animal-432-008.mp3",
+    "animals": {
+      "en": "Rooster",
+      "nl": "Haan",
+      "da": "Hane",
+      "sv": "Tupp"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Filo gèn'",
+    "source": "https://commons.wikimedia.org/wiki/File:Rooster_crowing.ogg",
+    "originalFile": "File:Rooster crowing.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Rooster_crowing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.85
+  },
+  {
+    "file": "animal-432-009.mp3",
+    "animals": {
+      "en": "Rooster",
+      "nl": "Haan",
+      "da": "Hane",
+      "sv": "Tupp"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "alys",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_rooster_crowing.ogg",
+    "originalFile": "File:Small rooster crowing.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Small_rooster_crowing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-010.mp3",
+    "animals": {
+      "en": "Rooster",
+      "nl": "Haan",
+      "da": "Hane",
+      "sv": "Tupp"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Filo gèn'",
+    "source": "https://commons.wikimedia.org/wiki/File:Young_rooster_crowing.ogg",
+    "originalFile": "File:Young rooster crowing.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/43/Young_rooster_crowing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.31
+  },
+  {
+    "file": "animal-432-011.mp3",
+    "animals": {
+      "en": "Duck",
+      "nl": "Eend",
+      "da": "And",
+      "sv": "Anka"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Aix_sponsa_-_Wood_Duck_-_XC101287.ogg",
+    "originalFile": "File:Aix sponsa - Wood Duck - XC101287.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Aix_sponsa_-_Wood_Duck_-_XC101287.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-012.mp3",
+    "animals": {
+      "en": "Duck",
+      "nl": "Eend",
+      "da": "And",
+      "sv": "Anka"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Ganesh Mohan T",
+    "source": "https://commons.wikimedia.org/wiki/File:Domestic_duck_sound_01.wav",
+    "originalFile": "File:Domestic duck sound 01.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Domestic_duck_sound_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-013.mp3",
+    "animals": {
+      "en": "Duck",
+      "nl": "Eend",
+      "da": "And",
+      "sv": "Anka"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_spot-billed_duck_call_recorded_in_August_2009_at_Sangli.wav",
+    "originalFile": "File:Indian spot-billed duck call recorded in August 2009 at Sangli.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/7/73/Indian_spot-billed_duck_call_recorded_in_August_2009_at_Sangli.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-014.mp3",
+    "animals": {
+      "en": "Duck",
+      "nl": "Eend",
+      "da": "And",
+      "sv": "Anka"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Lesser_whistling_duck_call_recorded_in_July_2010_at_Sangli.wav",
+    "originalFile": "File:Lesser whistling duck call recorded in July 2010 at Sangli.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lesser_whistling_duck_call_recorded_in_July_2010_at_Sangli.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-015.mp3",
+    "animals": {
+      "en": "Duck",
+      "nl": "Eend",
+      "da": "And",
+      "sv": "Anka"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Ganesh Mohan T",
+    "source": "https://commons.wikimedia.org/wiki/File:Lesser_whistling_duck_from_Kerala_01.wav",
+    "originalFile": "File:Lesser whistling duck from Kerala 01.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lesser_whistling_duck_from_Kerala_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-016.mp3",
+    "animals": {
+      "en": "Duck",
+      "nl": "Eend",
+      "da": "And",
+      "sv": "Anka"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Secretlondon",
+    "source": "https://commons.wikimedia.org/wiki/File:Mudchute_duck_2.ogg",
+    "originalFile": "File:Mudchute duck 2.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Mudchute_duck_2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 1.46
+  },
+  {
+    "file": "animal-432-017.mp3",
+    "animals": {
+      "en": "Goose",
+      "nl": "Gans",
+      "da": "Gås",
+      "sv": "Gås"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Jochem verweij",
+    "source": "https://commons.wikimedia.org/wiki/File:Anser_serrirostris_-_Tundra_Bean_Goose_XC512591.mp3",
+    "originalFile": "File:Anser serrirostris - Tundra Bean Goose XC512591.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/34/Anser_serrirostris_-_Tundra_Bean_Goose_XC512591.mp3/Anser_serrirostris_-_Tundra_Bean_Goose_XC512591.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-018.mp3",
+    "animals": {
+      "en": "Goose",
+      "nl": "Gans",
+      "da": "Gås",
+      "sv": "Gås"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Bar-headed_goose_call_recorded_in_February_2017_at_Bhigwan,_Pune.wav",
+    "originalFile": "File:Bar-headed goose call recorded in February 2017 at Bhigwan, Pune.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bar-headed_goose_call_recorded_in_February_2017_at_Bhigwan%2C_Pune.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-019.mp3",
+    "animals": {
+      "en": "Goose",
+      "nl": "Gans",
+      "da": "Gås",
+      "sv": "Gås"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Pascal Christe",
+    "source": "https://commons.wikimedia.org/wiki/File:Branta_bernicla_-_Brant_Goose_XC466463.mp3",
+    "originalFile": "File:Branta bernicla - Brant Goose XC466463.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/Branta_bernicla_-_Brant_Goose_XC466463.mp3/Branta_bernicla_-_Brant_Goose_XC466463.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-020.mp3",
+    "animals": {
+      "en": "Goose",
+      "nl": "Gans",
+      "da": "Gås",
+      "sv": "Gås"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Pascal Christe",
+    "source": "https://commons.wikimedia.org/wiki/File:Branta_leucopsis_-_Barnacle_Goose_XC466464.mp3",
+    "originalFile": "File:Branta leucopsis - Barnacle Goose XC466464.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e1/Branta_leucopsis_-_Barnacle_Goose_XC466464.mp3/Branta_leucopsis_-_Barnacle_Goose_XC466464.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-021.mp3",
+    "animals": {
+      "en": "Goose",
+      "nl": "Gans",
+      "da": "Gås",
+      "sv": "Gås"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Grégoire Chauvot",
+    "source": "https://commons.wikimedia.org/wiki/File:Red-breasted_Goose_call_(Branta_ruficollis).ogg",
+    "originalFile": "File:Red-breasted Goose call (Branta ruficollis).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Red-breasted_Goose_call_%28Branta_ruficollis%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-022.mp3",
+    "animals": {
+      "en": "Frog",
+      "nl": "Kikker",
+      "da": "Frø",
+      "sv": "Groda"
+    },
+    "level": "beginner",
+    "category": "amphibians",
+    "author": "MichaeltheFox8621",
+    "source": "https://commons.wikimedia.org/wiki/File:Single_Frog_Croak.oga",
+    "originalFile": "File:Single Frog Croak.oga",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Single_Frog_Croak.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.37
+  },
+  {
+    "file": "animal-432-023.mp3",
+    "animals": {
+      "en": "Turkey",
+      "nl": "Kalkoen",
+      "da": "Kalkun",
+      "sv": "Kalkon"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_-_Wild_Turkey_XC134155.ogg",
+    "originalFile": "File:Meleagris gallopavo - Wild Turkey XC134155.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/35/Meleagris_gallopavo_-_Wild_Turkey_XC134155.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-024.mp3",
+    "animals": {
+      "en": "Hen",
+      "nl": "Kip",
+      "da": "Høne",
+      "sv": "Höna"
+    },
+    "level": "beginner",
+    "category": "domestic-farm",
+    "author": "Edo.pt2",
+    "source": "https://commons.wikimedia.org/wiki/File:Hen_cluck.ogg",
+    "originalFile": "File:Hen cluck.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hen_cluck.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.26
+  },
+  {
+    "file": "animal-432-025.mp3",
+    "animals": {
+      "en": "Wolf",
+      "nl": "Wolf",
+      "da": "Ulv",
+      "sv": "Varg"
+    },
+    "level": "beginner",
+    "category": "wild-mammals",
+    "author": "See original file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg",
+    "originalFile": "File:Wolf howls.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/8/87/Wolf_howls.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-026.mp3",
+    "animals": {
+      "en": "Owl",
+      "nl": "Uil",
+      "da": "Ugle",
+      "sv": "Uggla"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Daniel Polin",
+    "source": "https://commons.wikimedia.org/wiki/File:American_Barn_Owl_Screech.flac",
+    "originalFile": "File:American Barn Owl Screech.flac",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/ca/American_Barn_Owl_Screech.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-027.mp3",
+    "animals": {
+      "en": "Owl",
+      "nl": "Uil",
+      "da": "Ugle",
+      "sv": "Uggla"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Shyamal",
+    "source": "https://commons.wikimedia.org/wiki/File:Brown_wood_owl_call.ogg",
+    "originalFile": "File:Brown wood owl call.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Brown_wood_owl_call.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.83
+  },
+  {
+    "file": "animal-432-028.mp3",
+    "animals": {
+      "en": "Owl",
+      "nl": "Uil",
+      "da": "Ugle",
+      "sv": "Uggla"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Jerome Fischer",
+    "source": "https://commons.wikimedia.org/wiki/File:Costa_Rican_Pygmy_Owl_(Glaucidium_costaricanum)_call.ogg",
+    "originalFile": "File:Costa Rican Pygmy Owl (Glaucidium costaricanum) call.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Costa_Rican_Pygmy_Owl_%28Glaucidium_costaricanum%29_call.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-029.mp3",
+    "animals": {
+      "en": "Owl",
+      "nl": "Uil",
+      "da": "Ugle",
+      "sv": "Uggla"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "عثمان",
+    "source": "https://commons.wikimedia.org/wiki/File:Maghreb_owl_hooting.wav",
+    "originalFile": "File:Maghreb owl hooting.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maghreb_owl_hooting.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-030.mp3",
+    "animals": {
+      "en": "Owl",
+      "nl": "Uil",
+      "da": "Ugle",
+      "sv": "Uggla"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Fernando Angulo",
+    "source": "https://commons.wikimedia.org/wiki/File:Pacific_Pygmy_Owl_call_(Glaucidium_peruanum).ogg",
+    "originalFile": "File:Pacific Pygmy Owl call (Glaucidium peruanum).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/64/Pacific_Pygmy_Owl_call_%28Glaucidium_peruanum%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-031.mp3",
+    "animals": {
+      "en": "Owl",
+      "nl": "Uil",
+      "da": "Ugle",
+      "sv": "Uggla"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "W.carter",
+    "source": "https://commons.wikimedia.org/wiki/File:Tawny_owl_calling_at_night_in_Tuntorp,_Brastad,_Sweden.ogg",
+    "originalFile": "File:Tawny owl calling at night in Tuntorp, Brastad, Sweden.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Tawny_owl_calling_at_night_in_Tuntorp%2C_Brastad%2C_Sweden.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-032.mp3",
+    "animals": {
+      "en": "Owl",
+      "nl": "Uil",
+      "da": "Ugle",
+      "sv": "Uggla"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Mats Rellmar",
+    "source": "https://commons.wikimedia.org/wiki/File:XC944359_-_Great_Grey_Owl_-_Strix_nebulosa.ogg",
+    "originalFile": "File:XC944359 - Great Grey Owl - Strix nebulosa.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/1/1d/XC944359_-_Great_Grey_Owl_-_Strix_nebulosa.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-033.mp3",
+    "animals": {
+      "en": "Parrot",
+      "nl": "Papegaai",
+      "da": "Papegøje",
+      "sv": "Papegoja"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Pionus_menstruus_-_Blue-headed_Parrot_XC251378.mp3",
+    "originalFile": "File:Pionus menstruus - Blue-headed Parrot XC251378.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5a/Pionus_menstruus_-_Blue-headed_Parrot_XC251378.mp3/Pionus_menstruus_-_Blue-headed_Parrot_XC251378.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-034.mp3",
+    "animals": {
+      "en": "Parrot",
+      "nl": "Papegaai",
+      "da": "Papegøje",
+      "sv": "Papegoja"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Pionus_seniloides_-_White-capped_Parrot_XC251380.mp3",
+    "originalFile": "File:Pionus seniloides - White-capped Parrot XC251380.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/ba/Pionus_seniloides_-_White-capped_Parrot_XC251380.mp3/Pionus_seniloides_-_White-capped_Parrot_XC251380.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-035.mp3",
+    "animals": {
+      "en": "Parrot",
+      "nl": "Papegaai",
+      "da": "Papegøje",
+      "sv": "Papegoja"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Pionus_sordidus_-_Red-billed_Parrot_XC251384.mp3",
+    "originalFile": "File:Pionus sordidus - Red-billed Parrot XC251384.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Pionus_sordidus_-_Red-billed_Parrot_XC251384.mp3/Pionus_sordidus_-_Red-billed_Parrot_XC251384.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-036.mp3",
+    "animals": {
+      "en": "Parrot",
+      "nl": "Papegaai",
+      "da": "Papegøje",
+      "sv": "Papegoja"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyrilia_pulchra_-_Rose-faced_Parrot_XC251377.mp3",
+    "originalFile": "File:Pyrilia pulchra - Rose-faced Parrot XC251377.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Pyrilia_pulchra_-_Rose-faced_Parrot_XC251377.mp3/Pyrilia_pulchra_-_Rose-faced_Parrot_XC251377.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-037.mp3",
+    "animals": {
+      "en": "Parrot",
+      "nl": "Papegaai",
+      "da": "Papegøje",
+      "sv": "Papegoja"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Vernal_hanging_parrot_flight_call_recorded_in_February_2010_at_Kulgi,_Karnataka.wav",
+    "originalFile": "File:Vernal hanging parrot flight call recorded in February 2010 at Kulgi, Karnataka.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Vernal_hanging_parrot_flight_call_recorded_in_February_2010_at_Kulgi%2C_Karnataka.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-038.mp3",
+    "animals": {
+      "en": "Crow",
+      "nl": "Kraai",
+      "da": "Krage",
+      "sv": "Kråka"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-_Carrion_Crow_XC461980.mp3",
+    "originalFile": "File:Corvus corone - Carrion Crow XC461980.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Corvus_corone_-_Carrion_Crow_XC461980.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-039.mp3",
+    "animals": {
+      "en": "Crow",
+      "nl": "Kraai",
+      "da": "Krage",
+      "sv": "Kråka"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-_Carrion_Crow_XC507917.mp3",
+    "originalFile": "File:Corvus corone - Carrion Crow XC507917.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/Corvus_corone_-_Carrion_Crow_XC507917.mp3/Corvus_corone_-_Carrion_Crow_XC507917.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.69
+  },
+  {
+    "file": "animal-432-040.mp3",
+    "animals": {
+      "en": "Crow",
+      "nl": "Kraai",
+      "da": "Krage",
+      "sv": "Kråka"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-_Carrion_Crow_XC509842.mp3",
+    "originalFile": "File:Corvus corone - Carrion Crow XC509842.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Corvus_corone_-_Carrion_Crow_XC509842.mp3/Corvus_corone_-_Carrion_Crow_XC509842.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.5
+  },
+  {
+    "file": "animal-432-041.mp3",
+    "animals": {
+      "en": "Crow",
+      "nl": "Kraai",
+      "da": "Krage",
+      "sv": "Kråka"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-_Carrion_Crow_XC511981.mp3",
+    "originalFile": "File:Corvus corone - Carrion Crow XC511981.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Corvus_corone_-_Carrion_Crow_XC511981.mp3/Corvus_corone_-_Carrion_Crow_XC511981.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.01
+  },
+  {
+    "file": "animal-432-042.mp3",
+    "animals": {
+      "en": "Crow",
+      "nl": "Kraai",
+      "da": "Krage",
+      "sv": "Kråka"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-_Carrion_Crow_XC511982.mp3",
+    "originalFile": "File:Corvus corone - Carrion Crow XC511982.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Corvus_corone_-_Carrion_Crow_XC511982.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.45
+  },
+  {
+    "file": "animal-432-043.mp3",
+    "animals": {
+      "en": "Bee",
+      "nl": "Bij",
+      "da": "Bi",
+      "sv": "Bi"
+    },
+    "level": "novice",
+    "category": "insects",
+    "author": "Free Sounds Library User Spanac",
+    "source": "https://commons.wikimedia.org/wiki/File:Bee_Buzzing_Sound_-_Animal_Sounds.opus",
+    "originalFile": "File:Bee Buzzing Sound - Animal Sounds.opus",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/62/Bee_Buzzing_Sound_-_Animal_Sounds.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-044.mp3",
+    "animals": {
+      "en": "Bee",
+      "nl": "Bij",
+      "da": "Bi",
+      "sv": "Bi"
+    },
+    "level": "novice",
+    "category": "insects",
+    "author": "Free Sounds Library User Spanac",
+    "source": "https://commons.wikimedia.org/wiki/File:Bee_buzzing_sound_(animal_noises).opus",
+    "originalFile": "File:Bee buzzing sound (animal noises).opus",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bee_buzzing_sound_%28animal_noises%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-045.mp3",
+    "animals": {
+      "en": "Cricket",
+      "nl": "Krekel",
+      "da": "Fårekylling",
+      "sv": "Syrsa"
+    },
+    "level": "novice",
+    "category": "insects",
+    "author": "Olivier Grimm",
+    "source": "https://commons.wikimedia.org/wiki/File:Oecanthus_pellucens_-_Tree_Cricket_XC558882.mp3",
+    "originalFile": "File:Oecanthus pellucens - Tree Cricket XC558882.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Oecanthus_pellucens_-_Tree_Cricket_XC558882.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-046.mp3",
+    "animals": {
+      "en": "Bear",
+      "nl": "Beer",
+      "da": "Bjørn",
+      "sv": "Björn"
+    },
+    "level": "novice",
+    "category": "wild-mammals",
+    "author": "NPS & MSU Acoustic Atlas / Jennifer Jerrett",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bear_vocalizations_-_001.mp3",
+    "originalFile": "File:Yellowstone sound library - Grizzly Bear vocalizations - 001.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/41/Yellowstone_sound_library_-_Grizzly_Bear_vocalizations_-_001.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-047.mp3",
+    "animals": {
+      "en": "Monkey",
+      "nl": "Aap",
+      "da": "Abe",
+      "sv": "Apa"
+    },
+    "level": "novice",
+    "category": "wild-mammals",
+    "author": "Kai Medina (Mk170101)",
+    "source": "https://commons.wikimedia.org/wiki/File:Brown_woolly_monkey_alarm_call.wav",
+    "originalFile": "File:Brown woolly monkey alarm call.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/1/16/Brown_woolly_monkey_alarm_call.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-048.mp3",
+    "animals": {
+      "en": "Monkey",
+      "nl": "Aap",
+      "da": "Abe",
+      "sv": "Apa"
+    },
+    "level": "novice",
+    "category": "wild-mammals",
+    "author": "Rushenb",
+    "source": "https://commons.wikimedia.org/wiki/File:Dusky-leaf-monkey-call-kaeng-krachan.ogg",
+    "originalFile": "File:Dusky-leaf-monkey-call-kaeng-krachan.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Dusky-leaf-monkey-call-kaeng-krachan.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-049.mp3",
+    "animals": {
+      "en": "Cuckoo",
+      "nl": "Koekoek",
+      "da": "Gøg",
+      "sv": "Gök"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Subhashish Panigrahi",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuckoo_singing_on_a_tree.ogg",
+    "originalFile": "File:Cuckoo singing on a tree.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cuckoo_singing_on_a_tree.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-050.mp3",
+    "animals": {
+      "en": "Cuckoo",
+      "nl": "Koekoek",
+      "da": "Gøg",
+      "sv": "Gök"
+    },
+    "level": "novice",
+    "category": "birds",
+    "author": "Subhashish Panigrahi",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuckoo_singing.ogg",
+    "originalFile": "File:Cuckoo singing.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/de/Cuckoo_singing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-051.mp3",
+    "animals": {
+      "en": "Cuckoo",
+      "nl": "Koekoek",
+      "da": "Gøg",
+      "sv": "Gök"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "João Tomás",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Spotted_Cuckoo_call_(Clamator_glandarius).ogg",
+    "originalFile": "File:Great Spotted Cuckoo call (Clamator glandarius).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Great_Spotted_Cuckoo_call_%28Clamator_glandarius%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-052.mp3",
+    "animals": {
+      "en": "Cuckoo",
+      "nl": "Koekoek",
+      "da": "Gøg",
+      "sv": "Gök"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Shino jacob koottanad",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_cuckoo-_call.wav",
+    "originalFile": "File:Indian cuckoo- call.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Indian_cuckoo-_call.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-053.mp3",
+    "animals": {
+      "en": "Cuckoo",
+      "nl": "Koekoek",
+      "da": "Gøg",
+      "sv": "Gök"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "David Edwards",
+    "source": "https://commons.wikimedia.org/wiki/File:XC86926_-_Coral-billed_Ground_Cuckoo_-_Carpococcyx_renauldi.ogg",
+    "originalFile": "File:XC86926 - Coral-billed Ground Cuckoo - Carpococcyx renauldi.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/34/XC86926_-_Coral-billed_Ground_Cuckoo_-_Carpococcyx_renauldi.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-054.mp3",
+    "animals": {
+      "en": "Woodpecker",
+      "nl": "Specht",
+      "da": "Spætte",
+      "sv": "Hackspett"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Oliver Komar",
+    "source": "https://commons.wikimedia.org/wiki/File:Campephilus_haematogaster_-_Crimson-bellied_Woodpecker_XC520385.mp3",
+    "originalFile": "File:Campephilus haematogaster - Crimson-bellied Woodpecker XC520385.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/33/Campephilus_haematogaster_-_Crimson-bellied_Woodpecker_XC520385.mp3/Campephilus_haematogaster_-_Crimson-bellied_Woodpecker_XC520385.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.48
+  },
+  {
+    "file": "animal-432-055.mp3",
+    "animals": {
+      "en": "Woodpecker",
+      "nl": "Specht",
+      "da": "Spætte",
+      "sv": "Hackspett"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Colaptes_rivolii_-_Crimson-mantled_Woodpecker_XC250690.mp3",
+    "originalFile": "File:Colaptes rivolii - Crimson-mantled Woodpecker XC250690.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/Colaptes_rivolii_-_Crimson-mantled_Woodpecker_XC250690.mp3/Colaptes_rivolii_-_Crimson-mantled_Woodpecker_XC250690.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-056.mp3",
+    "animals": {
+      "en": "Woodpecker",
+      "nl": "Specht",
+      "da": "Spætte",
+      "sv": "Hackspett"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Alexander Kürthy",
+    "source": "https://commons.wikimedia.org/wiki/File:Dryocopus_martius_-_Black_Woodpecker_XC311605.mp3",
+    "originalFile": "File:Dryocopus martius - Black Woodpecker XC311605.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/Dryocopus_martius_-_Black_Woodpecker_XC311605.mp3/Dryocopus_martius_-_Black_Woodpecker_XC311605.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.14
+  },
+  {
+    "file": "animal-432-057.mp3",
+    "animals": {
+      "en": "Woodpecker",
+      "nl": "Specht",
+      "da": "Spætte",
+      "sv": "Hackspett"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Dryocopus_pileatus_-_Pileated_Woodpecker_XC71727.mp3",
+    "originalFile": "File:Dryocopus pileatus - Pileated Woodpecker XC71727.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dryocopus_pileatus_-_Pileated_Woodpecker_XC71727.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-058.mp3",
+    "animals": {
+      "en": "Woodpecker",
+      "nl": "Specht",
+      "da": "Spætte",
+      "sv": "Hackspett"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Picoides_pubescens_-_Downy_Woodpecker_-_XC76080.ogg",
+    "originalFile": "File:Picoides pubescens - Downy Woodpecker - XC76080.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/1/13/Picoides_pubescens_-_Downy_Woodpecker_-_XC76080.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-059.mp3",
+    "animals": {
+      "en": "Woodpecker",
+      "nl": "Specht",
+      "da": "Spætte",
+      "sv": "Hackspett"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Veniliornis_nigriceps_-_Bar-bellied_Woodpecker_XC251737.mp3",
+    "originalFile": "File:Veniliornis nigriceps - Bar-bellied Woodpecker XC251737.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/Veniliornis_nigriceps_-_Bar-bellied_Woodpecker_XC251737.mp3/Veniliornis_nigriceps_-_Bar-bellied_Woodpecker_XC251737.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-060.mp3",
+    "animals": {
+      "en": "Dolphin",
+      "nl": "Dolfijn",
+      "da": "Delfin",
+      "sv": "Delfin"
+    },
+    "level": "amateur",
+    "category": "marine",
+    "author": "The user Felix.Blume https://freesound.org/people/felix.blume/",
+    "source": "https://commons.wikimedia.org/wiki/File:161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav",
+    "originalFile": "File:161691 felixblume dolphin-screaming-underwater-in-caribbean-sea-mexico.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/5a/161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-061.mp3",
+    "animals": {
+      "en": "Whale",
+      "nl": "Walvis",
+      "da": "Hval",
+      "sv": "Val"
+    },
+    "level": "amateur",
+    "category": "marine",
+    "author": "NOAA",
+    "source": "https://commons.wikimedia.org/wiki/File:Atlantic_minke_whale_call.ogg",
+    "originalFile": "File:Atlantic minke whale call.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/27/Atlantic_minke_whale_call.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-062.mp3",
+    "animals": {
+      "en": "Fox",
+      "nl": "Vos",
+      "da": "Ræv",
+      "sv": "Räv"
+    },
+    "level": "amateur",
+    "category": "wild-mammals",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(W1CDR0001529_BD12).ogg",
+    "originalFile": "File:Red Fox (Vulpes vulpes) (W1CDR0001529 BD12).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/7/79/Red_Fox_%28Vulpes_vulpes%29_%28W1CDR0001529_BD12%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-063.mp3",
+    "animals": {
+      "en": "Deer",
+      "nl": "Hert",
+      "da": "Hjort",
+      "sv": "Hjort"
+    },
+    "level": "amateur",
+    "category": "wild-mammals",
+    "author": "PJeganathan",
+    "source": "https://commons.wikimedia.org/wiki/File:Barking_Deer_Alarm_Call_20240209_214224.wav",
+    "originalFile": "File:Barking Deer Alarm Call 20240209 214224.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Barking_Deer_Alarm_Call_20240209_214224.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-064.mp3",
+    "animals": {
+      "en": "Deer",
+      "nl": "Hert",
+      "da": "Hjort",
+      "sv": "Hjort"
+    },
+    "level": "amateur",
+    "category": "wild-mammals",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Fallow_Deer_(Dama_dama)_(W1CDR0001444_BD17).ogg",
+    "originalFile": "File:Fallow Deer (Dama dama) (W1CDR0001444 BD17).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Fallow_Deer_%28Dama_dama%29_%28W1CDR0001444_BD17%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-065.mp3",
+    "animals": {
+      "en": "Deer",
+      "nl": "Hert",
+      "da": "Hjort",
+      "sv": "Hjort"
+    },
+    "level": "amateur",
+    "category": "wild-mammals",
+    "author": "1bumer",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_roe_deer_growl.ogg",
+    "originalFile": "File:Male roe deer growl.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Male_roe_deer_growl.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-066.mp3",
+    "animals": {
+      "en": "Deer",
+      "nl": "Hert",
+      "da": "Hjort",
+      "sv": "Hjort"
+    },
+    "level": "amateur",
+    "category": "wild-mammals",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Sika_Deer_(Cervus_nippon)_(W1CDR0001426_BD2).ogg",
+    "originalFile": "File:Sika Deer (Cervus nippon) (W1CDR0001426 BD2).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sika_Deer_%28Cervus_nippon%29_%28W1CDR0001426_BD2%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-067.mp3",
+    "animals": {
+      "en": "Pigeon",
+      "nl": "Duif",
+      "da": "Due",
+      "sv": "Duva"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Peter Wilton",
+    "source": "https://commons.wikimedia.org/wiki/File:Ducula_aenea_-_Green_Imperial_Pigeon_XC176902.mp3",
+    "originalFile": "File:Ducula aenea - Green Imperial Pigeon XC176902.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Ducula_aenea_-_Green_Imperial_Pigeon_XC176902.mp3/Ducula_aenea_-_Green_Imperial_Pigeon_XC176902.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.94
+  },
+  {
+    "file": "animal-432-068.mp3",
+    "animals": {
+      "en": "Pigeon",
+      "nl": "Duif",
+      "da": "Due",
+      "sv": "Duva"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Peter Russell",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocyphaps_lophotes_-_Crested_Pigeon_XC496697.mp3",
+    "originalFile": "File:Ocyphaps lophotes - Crested Pigeon XC496697.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ocyphaps_lophotes_-_Crested_Pigeon_XC496697.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-069.mp3",
+    "animals": {
+      "en": "Pigeon",
+      "nl": "Duif",
+      "da": "Due",
+      "sv": "Duva"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Nunes D'Acosta",
+    "source": "https://commons.wikimedia.org/wiki/File:Patagioenas_cayennensis_-_Pale-vented_Pigeon_XC145458.mp3",
+    "originalFile": "File:Patagioenas cayennensis - Pale-vented Pigeon XC145458.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/Patagioenas_cayennensis_-_Pale-vented_Pigeon_XC145458.mp3/Patagioenas_cayennensis_-_Pale-vented_Pigeon_XC145458.mp3.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-070.mp3",
+    "animals": {
+      "en": "Pigeon",
+      "nl": "Duif",
+      "da": "Due",
+      "sv": "Duva"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Oliver Komar",
+    "source": "https://commons.wikimedia.org/wiki/File:Patagioenas_nigrirostris_-_Short-billed_Pigeon_XC529200.mp3",
+    "originalFile": "File:Patagioenas nigrirostris - Short-billed Pigeon XC529200.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Patagioenas_nigrirostris_-_Short-billed_Pigeon_XC529200.mp3/Patagioenas_nigrirostris_-_Short-billed_Pigeon_XC529200.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-071.mp3",
+    "animals": {
+      "en": "Pigeon",
+      "nl": "Duif",
+      "da": "Due",
+      "sv": "Duva"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Patagioenas_subvinacea_-_Ruddy_Pigeon_XC251310.mp3",
+    "originalFile": "File:Patagioenas subvinacea - Ruddy Pigeon XC251310.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Patagioenas_subvinacea_-_Ruddy_Pigeon_XC251310.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-072.mp3",
+    "animals": {
+      "en": "Pigeon",
+      "nl": "Duif",
+      "da": "Due",
+      "sv": "Duva"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Patagioenas_subvinacea_-_Ruddy_Pigeon_XC251311.mp3",
+    "originalFile": "File:Patagioenas subvinacea - Ruddy Pigeon XC251311.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Patagioenas_subvinacea_-_Ruddy_Pigeon_XC251311.mp3/Patagioenas_subvinacea_-_Ruddy_Pigeon_XC251311.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-073.mp3",
+    "animals": {
+      "en": "Pigeon",
+      "nl": "Duif",
+      "da": "Due",
+      "sv": "Duva"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Crunchysaviour",
+    "source": "https://commons.wikimedia.org/wiki/File:Wood_pigeon_call_128.ogg",
+    "originalFile": "File:Wood pigeon call 128.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/90/Wood_pigeon_call_128.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.15
+  },
+  {
+    "file": "animal-432-074.mp3",
+    "animals": {
+      "en": "Peacock",
+      "nl": "Pauw",
+      "da": "Påfugl",
+      "sv": "Påfågel"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Paul Henrik Kuchenbuch",
+    "source": "https://commons.wikimedia.org/wiki/File:Congo_peacock_vocalizations.wav",
+    "originalFile": "File:Congo peacock vocalizations.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Congo_peacock_vocalizations.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-075.mp3",
+    "animals": {
+      "en": "Penguin",
+      "nl": "Pinguïn",
+      "da": "Pingvin",
+      "sv": "Pingvin"
+    },
+    "level": "amateur",
+    "category": "birds",
+    "author": "Mikeybear",
+    "source": "https://commons.wikimedia.org/wiki/File:20091121_Little_Penguin_calls_at_St_Kilda_Breakwater.ogg",
+    "originalFile": "File:20091121 Little Penguin calls at St Kilda Breakwater.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/5a/20091121_Little_Penguin_calls_at_St_Kilda_Breakwater.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-076.mp3",
+    "animals": {
+      "en": "Raven",
+      "nl": "Raaf",
+      "da": "Ravn",
+      "sv": "Korp"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_-_Northern_Raven_-_XC101590.ogg",
+    "originalFile": "File:Corvus corax - Northern Raven - XC101590.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/Corvus_corax_-_Northern_Raven_-_XC101590.ogg/Corvus_corax_-_Northern_Raven_-_XC101590.ogg.mp3",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-077.mp3",
+    "animals": {
+      "en": "Raven",
+      "nl": "Raaf",
+      "da": "Ravn",
+      "sv": "Korp"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_-_Northern_Raven_-_XC110257,_noisefiltered-cropped.oga",
+    "originalFile": "File:Corvus corax - Northern Raven - XC110257, noisefiltered-cropped.oga",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Corvus_corax_-_Northern_Raven_-_XC110257%2C_noisefiltered-cropped.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-078.mp3",
+    "animals": {
+      "en": "Raven",
+      "nl": "Raaf",
+      "da": "Ravn",
+      "sv": "Korp"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Benjamin Mayer",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_-_Northern_Raven_XC488951.mp3",
+    "originalFile": "File:Corvus corax - Northern Raven XC488951.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Corvus_corax_-_Northern_Raven_XC488951.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-079.mp3",
+    "animals": {
+      "en": "Raven",
+      "nl": "Raaf",
+      "da": "Ravn",
+      "sv": "Korp"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "FelixWilson",
+    "source": "https://commons.wikimedia.org/wiki/File:Forest_Raven_Call.ogg",
+    "originalFile": "File:Forest Raven Call.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Forest_Raven_Call.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.69
+  },
+  {
+    "file": "animal-432-080.mp3",
+    "animals": {
+      "en": "Raven",
+      "nl": "Raaf",
+      "da": "Ravn",
+      "sv": "Korp"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "NPS/David Restivo",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Common_Raven_-_001.mp3",
+    "originalFile": "File:Yellowstone sound library - Common Raven - 001.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/91/Yellowstone_sound_library_-_Common_Raven_-_001.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-081.mp3",
+    "animals": {
+      "en": "Blackbird",
+      "nl": "Merel",
+      "da": "Solsort",
+      "sv": "Koltrast"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Ryan Hodnett",
+    "source": "https://commons.wikimedia.org/wiki/File:Blackbird_(Turdus_merula)_alarm_calls_-_Oslo,_Norway_2020-11-13.mp3",
+    "originalFile": "File:Blackbird (Turdus merula) alarm calls - Oslo, Norway 2020-11-13.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Blackbird_%28Turdus_merula%29_alarm_calls_-_Oslo%2C_Norway_2020-11-13.mp3/Blackbird_%28Turdus_merula%29_alarm_calls_-_Oslo%2C_Norway_2020-11-13.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-082.mp3",
+    "animals": {
+      "en": "Blackbird",
+      "nl": "Merel",
+      "da": "Solsort",
+      "sv": "Koltrast"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "tinga",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_blackbird_singing_denoised.flac",
+    "originalFile": "File:Common blackbird singing denoised.flac",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Common_blackbird_singing_denoised.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.24
+  },
+  {
+    "file": "animal-432-083.mp3",
+    "animals": {
+      "en": "Blackbird",
+      "nl": "Merel",
+      "da": "Solsort",
+      "sv": "Koltrast"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Adrienne Eaton",
+    "source": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_Common_Blackbird_XC123548.ogg",
+    "originalFile": "File:Turdus merula - Common Blackbird XC123548.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/22/Turdus_merula_-_Common_Blackbird_XC123548.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-084.mp3",
+    "animals": {
+      "en": "Blackbird",
+      "nl": "Merel",
+      "da": "Solsort",
+      "sv": "Koltrast"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Lorenzo",
+    "source": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_Common_Blackbird_XC573899.mp3",
+    "originalFile": "File:Turdus merula - Common Blackbird XC573899.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/Turdus_merula_-_Common_Blackbird_XC573899.mp3/Turdus_merula_-_Common_Blackbird_XC573899.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-085.mp3",
+    "animals": {
+      "en": "Blackbird",
+      "nl": "Merel",
+      "da": "Solsort",
+      "sv": "Koltrast"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "NPS & MSU Acoustic Atlas / Jennifer Jerrett",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Red-Winged_Blackbird_-_001.mp3",
+    "originalFile": "File:Yellowstone sound library - Red-Winged Blackbird - 001.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c1/Yellowstone_sound_library_-_Red-Winged_Blackbird_-_001.mp3/Yellowstone_sound_library_-_Red-Winged_Blackbird_-_001.mp3.ogg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-086.mp3",
+    "animals": {
+      "en": "Sparrow",
+      "nl": "Mus",
+      "da": "Spurv",
+      "sv": "Sparv"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Arremon_abeillei_-_Black-capped_Sparrow_XC242117.mp3",
+    "originalFile": "File:Arremon abeillei - Black-capped Sparrow XC242117.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Arremon_abeillei_-_Black-capped_Sparrow_XC242117.mp3/Arremon_abeillei_-_Black-capped_Sparrow_XC242117.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-087.mp3",
+    "animals": {
+      "en": "Sparrow",
+      "nl": "Mus",
+      "da": "Spurv",
+      "sv": "Sparv"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Arremon_abeillei_-_Black-capped_Sparrow_XC250489.mp3",
+    "originalFile": "File:Arremon abeillei - Black-capped Sparrow XC250489.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Arremon_abeillei_-_Black-capped_Sparrow_XC250489.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-088.mp3",
+    "animals": {
+      "en": "Sparrow",
+      "nl": "Mus",
+      "da": "Spurv",
+      "sv": "Sparv"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Arremon_abeillei_-_Black-capped_Sparrow_XC250490.mp3",
+    "originalFile": "File:Arremon abeillei - Black-capped Sparrow XC250490.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/de/Arremon_abeillei_-_Black-capped_Sparrow_XC250490.mp3/Arremon_abeillei_-_Black-capped_Sparrow_XC250490.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-089.mp3",
+    "animals": {
+      "en": "Sparrow",
+      "nl": "Mus",
+      "da": "Spurv",
+      "sv": "Sparv"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "7575u",
+    "source": "https://commons.wikimedia.org/wiki/File:House_Sparrow_(Passer_domesticus)_call.wav",
+    "originalFile": "File:House Sparrow (Passer domesticus) call.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/2c/House_Sparrow_%28Passer_domesticus%29_call.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.49
+  },
+  {
+    "file": "animal-432-090.mp3",
+    "animals": {
+      "en": "Sparrow",
+      "nl": "Mus",
+      "da": "Spurv",
+      "sv": "Sparv"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Passerculus_sandwichensis_-_Savannah_Sparrow_XC137740.ogg",
+    "originalFile": "File:Passerculus sandwichensis - Savannah Sparrow XC137740.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Passerculus_sandwichensis_-_Savannah_Sparrow_XC137740.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-091.mp3",
+    "animals": {
+      "en": "Sparrow",
+      "nl": "Mus",
+      "da": "Spurv",
+      "sv": "Sparv"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Spizella_passerina_-_Chipping_Sparrow_-_XC76506.ogg",
+    "originalFile": "File:Spizella passerina - Chipping Sparrow - XC76506.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/Spizella_passerina_-_Chipping_Sparrow_-_XC76506.ogg/Spizella_passerina_-_Chipping_Sparrow_-_XC76506.ogg.mp3",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-092.mp3",
+    "animals": {
+      "en": "Sparrow",
+      "nl": "Mus",
+      "da": "Spurv",
+      "sv": "Sparv"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Spizella_pusilla_-_Field_Sparrow_-_XC81299.ogg",
+    "originalFile": "File:Spizella pusilla - Field Sparrow - XC81299.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/87/Spizella_pusilla_-_Field_Sparrow_-_XC81299.ogg/Spizella_pusilla_-_Field_Sparrow_-_XC81299.ogg.mp3",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-093.mp3",
+    "animals": {
+      "en": "Chimpanzee",
+      "nl": "Chimpansee",
+      "da": "Chimpanse",
+      "sv": "Schimpans"
+    },
+    "level": "intermediate",
+    "category": "wild-mammals",
+    "author": "Schel A, Townsend S, Machanda Z, Zuberbuhler K, Slocombe K",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimpanzee-Alarm-Call-Production-Meets-Key-Criteria-for-Intentionality-pone.0076674.s005.oga",
+    "originalFile": "File:Chimpanzee-Alarm-Call-Production-Meets-Key-Criteria-for-Intentionality-pone.0076674.s005.oga",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/a/af/Chimpanzee-Alarm-Call-Production-Meets-Key-Criteria-for-Intentionality-pone.0076674.s005.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 1.23
+  },
+  {
+    "file": "animal-432-094.mp3",
+    "animals": {
+      "en": "Chimpanzee",
+      "nl": "Chimpansee",
+      "da": "Chimpanse",
+      "sv": "Schimpans"
+    },
+    "level": "intermediate",
+    "category": "wild-mammals",
+    "author": "Pawel Fedurek et al.",
+    "source": "https://commons.wikimedia.org/wiki/File:Pant-hoot_call_made_by_a_male_chimpanzee.ogg",
+    "originalFile": "File:Pant-hoot call made by a male chimpanzee.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pant-hoot_call_made_by_a_male_chimpanzee.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-095.mp3",
+    "animals": {
+      "en": "Eagle",
+      "nl": "Arend",
+      "da": "Ørn",
+      "sv": "Örn"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Shino jacob koottanad",
+    "source": "https://commons.wikimedia.org/wiki/File:Changeable_hawk-eagle_(Nisaetus_cirrhatus)_Call.wav",
+    "originalFile": "File:Changeable hawk-eagle (Nisaetus cirrhatus) Call.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/61/Changeable_hawk-eagle_%28Nisaetus_cirrhatus%29_Call.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-096.mp3",
+    "animals": {
+      "en": "Eagle",
+      "nl": "Arend",
+      "da": "Ørn",
+      "sv": "Örn"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Benoît Van Hecke",
+    "source": "https://commons.wikimedia.org/wiki/File:Circaetus_gallicus_-_Short-toed_Snake_Eagle_XC582035.mp3",
+    "originalFile": "File:Circaetus gallicus - Short-toed Snake Eagle XC582035.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/Circaetus_gallicus_-_Short-toed_Snake_Eagle_XC582035.mp3/Circaetus_gallicus_-_Short-toed_Snake_Eagle_XC582035.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-097.mp3",
+    "animals": {
+      "en": "Eagle",
+      "nl": "Arend",
+      "da": "Ørn",
+      "sv": "Örn"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Manoj Karingamadathil",
+    "source": "https://commons.wikimedia.org/wiki/File:White-bellied_Sea_Eagle_(Haliaeetus_leucogaster)_flight_call_from_Ezhimala,_Kerala.wav",
+    "originalFile": "File:White-bellied Sea Eagle (Haliaeetus leucogaster) flight call from Ezhimala, Kerala.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c2/White-bellied_Sea_Eagle_%28Haliaeetus_leucogaster%29_flight_call_from_Ezhimala%2C_Kerala.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-098.mp3",
+    "animals": {
+      "en": "Robin",
+      "nl": "Roodborst",
+      "da": "Rødhals",
+      "sv": "Rödhake"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Jan Cibulka",
+    "source": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC441752.mp3",
+    "originalFile": "File:Erithacus rubecula - European Robin XC441752.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/Erithacus_rubecula_-_European_Robin_XC441752.mp3/Erithacus_rubecula_-_European_Robin_XC441752.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-099.mp3",
+    "animals": {
+      "en": "Robin",
+      "nl": "Roodborst",
+      "da": "Rødhals",
+      "sv": "Rödhake"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC509375.mp3",
+    "originalFile": "File:Erithacus rubecula - European Robin XC509375.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/Erithacus_rubecula_-_European_Robin_XC509375.mp3/Erithacus_rubecula_-_European_Robin_XC509375.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-100.mp3",
+    "animals": {
+      "en": "Robin",
+      "nl": "Roodborst",
+      "da": "Rødhals",
+      "sv": "Rödhake"
+    },
+    "level": "intermediate",
+    "category": "birds",
+    "author": "عثمان",
+    "source": "https://commons.wikimedia.org/wiki/File:European_robin_(Erithacus_rubecula)_singing_in_northern_Morocco.wav",
+    "originalFile": "File:European robin (Erithacus rubecula) singing in northern Morocco.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/29/European_robin_%28Erithacus_rubecula%29_singing_in_northern_Morocco.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-101.mp3",
+    "animals": {
+      "en": "Robin",
+      "nl": "Roodborst",
+      "da": "Rødhals",
+      "sv": "Rödhake"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_-_American_Robin_-_XC75499.ogg",
+    "originalFile": "File:Turdus migratorius - American Robin - XC75499.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/20/Turdus_migratorius_-_American_Robin_-_XC75499.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-102.mp3",
+    "animals": {
+      "en": "Robin",
+      "nl": "Roodborst",
+      "da": "Rødhals",
+      "sv": "Rödhake"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_-_American_Robin_XC129105.ogg",
+    "originalFile": "File:Turdus migratorius - American Robin XC129105.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/44/Turdus_migratorius_-_American_Robin_XC129105.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-103.mp3",
+    "animals": {
+      "en": "Flamingo",
+      "nl": "Flamingo",
+      "da": "Flamingo",
+      "sv": "Flamingo"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Joost van Bruggen",
+    "source": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_-_Greater_Flamingo_XC432217.mp3",
+    "originalFile": "File:Phoenicopterus roseus - Greater Flamingo XC432217.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Phoenicopterus_roseus_-_Greater_Flamingo_XC432217.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-104.mp3",
+    "animals": {
+      "en": "Magpie",
+      "nl": "Ekster",
+      "da": "Skade",
+      "sv": "Skata"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Joost van Bruggen",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyanopica_cooki_-_Iberian_Magpie_XC431846.mp3",
+    "originalFile": "File:Cyanopica cooki - Iberian Magpie XC431846.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cyanopica_cooki_-_Iberian_Magpie_XC431846.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-105.mp3",
+    "animals": {
+      "en": "Magpie",
+      "nl": "Ekster",
+      "da": "Skade",
+      "sv": "Skata"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Joost van Bruggen",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyanopica_cooki_-_Iberian_Magpie_XC432213.mp3",
+    "originalFile": "File:Cyanopica cooki - Iberian Magpie XC432213.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Cyanopica_cooki_-_Iberian_Magpie_XC432213.mp3/Cyanopica_cooki_-_Iberian_Magpie_XC432213.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-106.mp3",
+    "animals": {
+      "en": "Magpie",
+      "nl": "Ekster",
+      "da": "Skade",
+      "sv": "Skata"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Magpie_(Pica_pica)_(W1CDR0001537_BD28).ogg",
+    "originalFile": "File:Eurasian Magpie (Pica pica) (W1CDR0001537 BD28).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f6/Eurasian_Magpie_%28Pica_pica%29_%28W1CDR0001537_BD28%29.ogg/Eurasian_Magpie_%28Pica_pica%29_%28W1CDR0001537_BD28%29.ogg.mp3",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-107.mp3",
+    "animals": {
+      "en": "Magpie",
+      "nl": "Ekster",
+      "da": "Skade",
+      "sv": "Skata"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Pica_hudsonia_-_Black-billed_Magpie_XC254489.mp3",
+    "originalFile": "File:Pica hudsonia - Black-billed Magpie XC254489.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/Pica_hudsonia_-_Black-billed_Magpie_XC254489.mp3/Pica_hudsonia_-_Black-billed_Magpie_XC254489.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-108.mp3",
+    "animals": {
+      "en": "Magpie",
+      "nl": "Ekster",
+      "da": "Skade",
+      "sv": "Skata"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Pica_pica_-_Eurasian_Magpie_XC475651.mp3",
+    "originalFile": "File:Pica pica - Eurasian Magpie XC475651.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Pica_pica_-_Eurasian_Magpie_XC475651.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-109.mp3",
+    "animals": {
+      "en": "Magpie",
+      "nl": "Ekster",
+      "da": "Skade",
+      "sv": "Skata"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Benoît Van Hecke",
+    "source": "https://commons.wikimedia.org/wiki/File:Pica_pica_-_Eurasian_Magpie_XC537413.mp3",
+    "originalFile": "File:Pica pica - Eurasian Magpie XC537413.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Pica_pica_-_Eurasian_Magpie_XC537413.mp3/Pica_pica_-_Eurasian_Magpie_XC537413.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-110.mp3",
+    "animals": {
+      "en": "Nightingale",
+      "nl": "Nachtegaal",
+      "da": "Nattergal",
+      "sv": "Näktergal"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Mats Havskogen",
+    "source": "https://commons.wikimedia.org/wiki/File:Luscinia_luscinia_-_Thrush_Nightingale_XC537550.mp3",
+    "originalFile": "File:Luscinia luscinia - Thrush Nightingale XC537550.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Luscinia_luscinia_-_Thrush_Nightingale_XC537550.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-111.mp3",
+    "animals": {
+      "en": "Nightingale",
+      "nl": "Nachtegaal",
+      "da": "Nattergal",
+      "sv": "Näktergal"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Adrienne Eaton",
+    "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC131579.ogg",
+    "originalFile": "File:Luscinia megarhynchos - Common Nightingale XC131579.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Luscinia_megarhynchos_-_Common_Nightingale_XC131579.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-112.mp3",
+    "animals": {
+      "en": "Nightingale",
+      "nl": "Nachtegaal",
+      "da": "Nattergal",
+      "sv": "Näktergal"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Adrienne Eaton",
+    "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC131581.ogg",
+    "originalFile": "File:Luscinia megarhynchos - Common Nightingale XC131581.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/5/52/Luscinia_megarhynchos_-_Common_Nightingale_XC131581.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-113.mp3",
+    "animals": {
+      "en": "Nightingale",
+      "nl": "Nachtegaal",
+      "da": "Nattergal",
+      "sv": "Näktergal"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Johan Hasselqvist",
+    "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC421220.mp3",
+    "originalFile": "File:Luscinia megarhynchos - Common Nightingale XC421220.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Luscinia_megarhynchos_-_Common_Nightingale_XC421220.mp3/Luscinia_megarhynchos_-_Common_Nightingale_XC421220.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-114.mp3",
+    "animals": {
+      "en": "Nightingale",
+      "nl": "Nachtegaal",
+      "da": "Nattergal",
+      "sv": "Näktergal"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Benoît Van Hecke",
+    "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC546043.mp3",
+    "originalFile": "File:Luscinia megarhynchos - Common Nightingale XC546043.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Luscinia_megarhynchos_-_Common_Nightingale_XC546043.mp3/Luscinia_megarhynchos_-_Common_Nightingale_XC546043.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-115.mp3",
+    "animals": {
+      "en": "Nightingale",
+      "nl": "Nachtegaal",
+      "da": "Nattergal",
+      "sv": "Näktergal"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Benoît Van Hecke",
+    "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC546162.mp3",
+    "originalFile": "File:Luscinia megarhynchos - Common Nightingale XC546162.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/Luscinia_megarhynchos_-_Common_Nightingale_XC546162.mp3/Luscinia_megarhynchos_-_Common_Nightingale_XC546162.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-116.mp3",
+    "animals": {
+      "en": "Nightingale",
+      "nl": "Nachtegaal",
+      "da": "Nattergal",
+      "sv": "Näktergal"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "GESHORS Yann",
+    "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC546355.mp3",
+    "originalFile": "File:Luscinia megarhynchos - Common Nightingale XC546355.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/Luscinia_megarhynchos_-_Common_Nightingale_XC546355.mp3/Luscinia_megarhynchos_-_Common_Nightingale_XC546355.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-117.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Bewick%27s_Swan_(Cygnus_columbianus)_(W1CDR0001383_BD2).ogg",
+    "originalFile": "File:Bewick's Swan (Cygnus columbianus) (W1CDR0001383 BD2).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bewick%27s_Swan_%28Cygnus_columbianus%29_%28W1CDR0001383_BD2%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-118.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Marc Anderson",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Swan_call_(Cygnus_atratus).ogg",
+    "originalFile": "File:Black Swan call (Cygnus atratus).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/42/Black_Swan_call_%28Cygnus_atratus%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-119.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Cygnus_buccinator_-_Trumpeter_Swan_XC413784.mp3",
+    "originalFile": "File:Cygnus buccinator - Trumpeter Swan XC413784.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Cygnus_buccinator_-_Trumpeter_Swan_XC413784.mp3/Cygnus_buccinator_-_Trumpeter_Swan_XC413784.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-120.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Cygnus_buccinator_-_Trumpeter_Swan_XC96531.mp3",
+    "originalFile": "File:Cygnus buccinator - Trumpeter Swan XC96531.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/Cygnus_buccinator_-_Trumpeter_Swan_XC96531.mp3/Cygnus_buccinator_-_Trumpeter_Swan_XC96531.mp3.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.03
+  },
+  {
+    "file": "animal-432-121.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Pascal Christe",
+    "source": "https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_-_Whooper_Swan_XC510800.mp3",
+    "originalFile": "File:Cygnus cygnus - Whooper Swan XC510800.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cygnus_cygnus_-_Whooper_Swan_XC510800.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-122.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Alexander Kürthy",
+    "source": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_-_Mute_Swan_XC307509.mp3",
+    "originalFile": "File:Cygnus olor - Mute Swan XC307509.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8b/Cygnus_olor_-_Mute_Swan_XC307509.mp3/Cygnus_olor_-_Mute_Swan_XC307509.mp3.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-123.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Joost van Bruggen",
+    "source": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_-_Mute_Swan_XC434964.mp3",
+    "originalFile": "File:Cygnus olor - Mute Swan XC434964.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Cygnus_olor_-_Mute_Swan_XC434964.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-124.mp3",
+    "animals": {
+      "en": "Swan",
+      "nl": "Zwaan",
+      "da": "Svane",
+      "sv": "Svan"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "星外之神",
+    "source": "https://commons.wikimedia.org/wiki/File:Sound_of_Black_Swan.ogg",
+    "originalFile": "File:Sound of Black Swan.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Sound_of_Black_Swan.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-125.mp3",
+    "animals": {
+      "en": "Kookaburra",
+      "nl": "Kookaburra",
+      "da": "Latterfugl",
+      "sv": "Kookaburra"
+    },
+    "level": "competent",
+    "category": "birds",
+    "author": "Peter Russell",
+    "source": "https://commons.wikimedia.org/wiki/File:Dacelo_leachii_-_Blue-winged_Kookaburra_XC492215.mp3",
+    "originalFile": "File:Dacelo leachii - Blue-winged Kookaburra XC492215.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Dacelo_leachii_-_Blue-winged_Kookaburra_XC492215.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-126.mp3",
+    "animals": {
+      "en": "Macaw",
+      "nl": "Ara",
+      "da": "Ara",
+      "sv": "Ara"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Ara_militaris_-_Military_Macaw_XC250486.mp3",
+    "originalFile": "File:Ara militaris - Military Macaw XC250486.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/Ara_militaris_-_Military_Macaw_XC250486.mp3/Ara_militaris_-_Military_Macaw_XC250486.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-127.mp3",
+    "animals": {
+      "en": "Macaw",
+      "nl": "Ara",
+      "da": "Ara",
+      "sv": "Ara"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Oliver Komar",
+    "source": "https://commons.wikimedia.org/wiki/File:Ara_severus_-_Chestnut-fronted_Macaw_XC519607.mp3",
+    "originalFile": "File:Ara severus - Chestnut-fronted Macaw XC519607.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ara_severus_-_Chestnut-fronted_Macaw_XC519607.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-128.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Siobhan Leachman",
+    "source": "https://commons.wikimedia.org/wiki/File:Chorus_Cicada_singing.ogg",
+    "originalFile": "File:Chorus Cicada singing.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Chorus_Cicada_singing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-129.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Dhkurt",
+    "source": "https://commons.wikimedia.org/wiki/File:Cicada_calling_in_Irving,_TX_in_June_of_2012.ogg",
+    "originalFile": "File:Cicada calling in Irving, TX in June of 2012.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Cicada_calling_in_Irving%2C_TX_in_June_of_2012.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-130.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Schwiki",
+    "source": "https://commons.wikimedia.org/wiki/File:Cicada_sound.ogg",
+    "originalFile": "File:Cicada sound.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Cicada_sound.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-131.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Tlee6552",
+    "source": "https://commons.wikimedia.org/wiki/File:Northern_Dog-day_Cicada_(Neotibicen_canicularis)_singing.webm",
+    "originalFile": "File:Northern Dog-day Cicada (Neotibicen canicularis) singing.webm",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/68/Northern_Dog-day_Cicada_%28Neotibicen_canicularis%29_singing.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-132.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Vitalie Ciubotaru",
+    "source": "https://commons.wikimedia.org/wiki/File:Singing_cicada_audio.ogg",
+    "originalFile": "File:Singing cicada audio.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/7/72/Singing_cicada_audio.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-133.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Subhashish Panigrahi",
+    "source": "https://commons.wikimedia.org/wiki/File:Sound_of_Cicada_on_Eucalyptus_trees.flac",
+    "originalFile": "File:Sound of Cicada on Eucalyptus trees.flac",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Sound_of_Cicada_on_Eucalyptus_trees.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-134.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Luo C, Wei C",
+    "source": "https://commons.wikimedia.org/wiki/File:Stridulatory-Sound-Production-and-Its-Function-in-Females-of-the-Cicada-Subpsaltria-yangi-pone.0118667.s002.oga",
+    "originalFile": "File:Stridulatory-Sound-Production-and-Its-Function-in-Females-of-the-Cicada-Subpsaltria-yangi-pone.0118667.s002.oga",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/63/Stridulatory-Sound-Production-and-Its-Function-in-Females-of-the-Cicada-Subpsaltria-yangi-pone.0118667.s002.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-135.mp3",
+    "animals": {
+      "en": "Cicada",
+      "nl": "Cicade",
+      "da": "Cikade",
+      "sv": "Cikada"
+    },
+    "level": "skilled",
+    "category": "insects",
+    "author": "Luo C, Wei C",
+    "source": "https://commons.wikimedia.org/wiki/File:Stridulatory-Sound-Production-and-Its-Function-in-Females-of-the-Cicada-Subpsaltria-yangi-pone.0118667.s003.oga",
+    "originalFile": "File:Stridulatory-Sound-Production-and-Its-Function-in-Females-of-the-Cicada-Subpsaltria-yangi-pone.0118667.s003.oga",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/Stridulatory-Sound-Production-and-Its-Function-in-Females-of-the-Cicada-Subpsaltria-yangi-pone.0118667.s003.oga/Stridulatory-Sound-Production-and-Its-Function-in-Females-of-the-Cicada-Subpsaltria-yangi-pone.0118667.s003.oga.mp3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-136.mp3",
+    "animals": {
+      "en": "Toad",
+      "nl": "Pad",
+      "da": "Tudse",
+      "sv": "Padda"
+    },
+    "level": "skilled",
+    "category": "amphibians",
+    "author": "SwampVids",
+    "source": "https://commons.wikimedia.org/wiki/File:Anaxyrus_americanus_-_American_Toad_Vocalization.wav",
+    "originalFile": "File:Anaxyrus americanus - American Toad Vocalization.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Anaxyrus_americanus_-_American_Toad_Vocalization.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.03
+  },
+  {
+    "file": "animal-432-137.mp3",
+    "animals": {
+      "en": "Tree frog",
+      "nl": "Boomkikker",
+      "da": "Løvfrø",
+      "sv": "Lövgroda"
+    },
+    "level": "skilled",
+    "category": "amphibians",
+    "author": "llap",
+    "source": "https://commons.wikimedia.org/wiki/File:Gray_Tree_Frog_(Hyla_versicolor),_Peoria,_Illinois_XC135285.mp3",
+    "originalFile": "File:Gray Tree Frog (Hyla versicolor), Peoria, Illinois XC135285.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/Gray_Tree_Frog_%28Hyla_versicolor%29%2C_Peoria%2C_Illinois_XC135285.mp3/Gray_Tree_Frog_%28Hyla_versicolor%29%2C_Peoria%2C_Illinois_XC135285.mp3.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-138.mp3",
+    "animals": {
+      "en": "Blue tit",
+      "nl": "Pimpelmees",
+      "da": "Blåmejse",
+      "sv": "Blåmes"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Dan Stowell",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC131316.ogg",
+    "originalFile": "File:Cyanistes caeruleus - Eurasian Blue Tit XC131316.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/42/Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC131316.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-139.mp3",
+    "animals": {
+      "en": "Blue tit",
+      "nl": "Pimpelmees",
+      "da": "Blåmejse",
+      "sv": "Blåmes"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Alexander Kürthy",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC342260.mp3",
+    "originalFile": "File:Cyanistes caeruleus - Eurasian Blue Tit XC342260.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC342260.mp3/Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC342260.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 3.74
+  },
+  {
+    "file": "animal-432-140.mp3",
+    "animals": {
+      "en": "Blue tit",
+      "nl": "Pimpelmees",
+      "da": "Blåmejse",
+      "sv": "Blåmes"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Benoît Van Hecke",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC542960.mp3",
+    "originalFile": "File:Cyanistes caeruleus - Eurasian Blue Tit XC542960.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC542960.mp3/Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC542960.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-141.mp3",
+    "animals": {
+      "en": "Hawk",
+      "nl": "Havik",
+      "da": "Høg",
+      "sv": "Hök"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Accipiter_cooperii_-_Cooper%27s_Hawk_-_XC74741.ogg",
+    "originalFile": "File:Accipiter cooperii - Cooper's Hawk - XC74741.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/Accipiter_cooperii_-_Cooper%27s_Hawk_-_XC74741.ogg/Accipiter_cooperii_-_Cooper%27s_Hawk_-_XC74741.ogg.mp3",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-142.mp3",
+    "animals": {
+      "en": "Hawk",
+      "nl": "Havik",
+      "da": "Høg",
+      "sv": "Hök"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Accipiter_cooperii_-_Cooper%27s_Hawk_-_XC83153.ogg",
+    "originalFile": "File:Accipiter cooperii - Cooper's Hawk - XC83153.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/22/Accipiter_cooperii_-_Cooper%27s_Hawk_-_XC83153.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-143.mp3",
+    "animals": {
+      "en": "Hawk",
+      "nl": "Havik",
+      "da": "Høg",
+      "sv": "Hök"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Diana Doyle",
+    "source": "https://commons.wikimedia.org/wiki/File:Buteo_swainsoni_-_Swainson%27s_Hawk_XC493363.mp3",
+    "originalFile": "File:Buteo swainsoni - Swainson's Hawk XC493363.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/48/Buteo_swainsoni_-_Swainson%27s_Hawk_XC493363.mp3/Buteo_swainsoni_-_Swainson%27s_Hawk_XC493363.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.1
+  },
+  {
+    "file": "animal-432-144.mp3",
+    "animals": {
+      "en": "Hawk",
+      "nl": "Havik",
+      "da": "Høg",
+      "sv": "Hök"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Emily Willoughby",
+    "source": "https://commons.wikimedia.org/wiki/File:Red-shouldered_hawk_calling.ogg",
+    "originalFile": "File:Red-shouldered hawk calling.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/26/Red-shouldered_hawk_calling.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-145.mp3",
+    "animals": {
+      "en": "Kingfisher",
+      "nl": "IJsvogel",
+      "da": "Isfugl",
+      "sv": "Kungsfiskare"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Kingshuk Mondal",
+    "source": "https://commons.wikimedia.org/wiki/File:Call_of_Stork-billed_kingfisher_(Pelargopsis_capensis)_01.wav",
+    "originalFile": "File:Call of Stork-billed kingfisher (Pelargopsis capensis) 01.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/8/86/Call_of_Stork-billed_kingfisher_%28Pelargopsis_capensis%29_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-146.mp3",
+    "animals": {
+      "en": "Kingfisher",
+      "nl": "IJsvogel",
+      "da": "Isfugl",
+      "sv": "Kungsfiskare"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Kingshuk Mondal",
+    "source": "https://commons.wikimedia.org/wiki/File:Call_of_Stork-billed_kingfisher_(Pelargopsis_capensis)_02.wav",
+    "originalFile": "File:Call of Stork-billed kingfisher (Pelargopsis capensis) 02.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/da/Call_of_Stork-billed_kingfisher_%28Pelargopsis_capensis%29_02.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-147.mp3",
+    "animals": {
+      "en": "Kingfisher",
+      "nl": "IJsvogel",
+      "da": "Isfugl",
+      "sv": "Kungsfiskare"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Kingshuk Mondal",
+    "source": "https://commons.wikimedia.org/wiki/File:Call_of_Stork-billed_kingfisher_(Pelargopsis_capensis)_03.wav",
+    "originalFile": "File:Call of Stork-billed kingfisher (Pelargopsis capensis) 03.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/7/73/Call_of_Stork-billed_kingfisher_%28Pelargopsis_capensis%29_03.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-148.mp3",
+    "animals": {
+      "en": "Kingfisher",
+      "nl": "IJsvogel",
+      "da": "Isfugl",
+      "sv": "Kungsfiskare"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_kingfisher_call_recorded_in_December_2015_at_Anjarle,_Ratnagiri.wav",
+    "originalFile": "File:Common kingfisher call recorded in December 2015 at Anjarle, Ratnagiri.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dd/Common_kingfisher_call_recorded_in_December_2015_at_Anjarle%2C_Ratnagiri.wav/Common_kingfisher_call_recorded_in_December_2015_at_Anjarle%2C_Ratnagiri.wav.mp3",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.29
+  },
+  {
+    "file": "animal-432-149.mp3",
+    "animals": {
+      "en": "Kingfisher",
+      "nl": "IJsvogel",
+      "da": "Isfugl",
+      "sv": "Kungsfiskare"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Pied_kingfisher_call_recorded_in_February_2003_at_Sangli.wav",
+    "originalFile": "File:Pied kingfisher call recorded in February 2003 at Sangli.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Pied_kingfisher_call_recorded_in_February_2003_at_Sangli.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-150.mp3",
+    "animals": {
+      "en": "Kingfisher",
+      "nl": "IJsvogel",
+      "da": "Isfugl",
+      "sv": "Kungsfiskare"
+    },
+    "level": "skilled",
+    "category": "birds",
+    "author": "Shino jacob koottanad",
+    "source": "https://commons.wikimedia.org/wiki/File:Stork_billed_Kingfisher_,_Pelagopsis_capensis,call.wav",
+    "originalFile": "File:Stork billed Kingfisher , Pelagopsis capensis,call.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Stork_billed_Kingfisher_%2C_Pelagopsis_capensis%2Ccall.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-151.mp3",
+    "animals": {
+      "en": "Kingfisher",
+      "nl": "IJsvogel",
+      "da": "Isfugl",
+      "sv": "Kungsfiskare"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Manoj Karingamadathil",
+    "source": "https://commons.wikimedia.org/wiki/File:Stork-billed_Kingfisher_(Pelargopsis_capensis)_from_Puzhakkal_ML151616961.wav",
+    "originalFile": "File:Stork-billed Kingfisher (Pelargopsis capensis) from Puzhakkal ML151616961.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/69/Stork-billed_Kingfisher_%28Pelargopsis_capensis%29_from_Puzhakkal_ML151616961.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-152.mp3",
+    "animals": {
+      "en": "Stork",
+      "nl": "Ooievaar",
+      "da": "Stork",
+      "sv": "Stork"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Painted_stork_chick_food_call_recorded_in_February_2012_at_Bharatpur,_Rajasthan.wav",
+    "originalFile": "File:Painted stork chick food call recorded in February 2012 at Bharatpur, Rajasthan.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/44/Painted_stork_chick_food_call_recorded_in_February_2012_at_Bharatpur%2C_Rajasthan.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-153.mp3",
+    "animals": {
+      "en": "Heron",
+      "nl": "Reiger",
+      "da": "Hejre",
+      "sv": "Häger"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Black-crowned_night_heron_call_recorded_in_October_2007_at_Sangli.wav",
+    "originalFile": "File:Black-crowned night heron call recorded in October 2007 at Sangli.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Black-crowned_night_heron_call_recorded_in_October_2007_at_Sangli.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.96
+  },
+  {
+    "file": "animal-432-154.mp3",
+    "animals": {
+      "en": "Heron",
+      "nl": "Reiger",
+      "da": "Hejre",
+      "sv": "Häger"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Grey_heron_call_recorded_in_January_2023_at_Sangli.wav",
+    "originalFile": "File:Grey heron call recorded in January 2023 at Sangli.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/30/Grey_heron_call_recorded_in_January_2023_at_Sangli.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.76
+  },
+  {
+    "file": "animal-432-155.mp3",
+    "animals": {
+      "en": "Heron",
+      "nl": "Reiger",
+      "da": "Hejre",
+      "sv": "Häger"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_pond_heron_flight_call_recorded_in_February_2013_at_Sangli.wav",
+    "originalFile": "File:Indian pond heron flight call recorded in February 2013 at Sangli.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/68/Indian_pond_heron_flight_call_recorded_in_February_2013_at_Sangli.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.92
+  },
+  {
+    "file": "animal-432-156.mp3",
+    "animals": {
+      "en": "Heron",
+      "nl": "Reiger",
+      "da": "Hejre",
+      "sv": "Häger"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Purple_heron_flight_call_recorded_in_November_2009_at_Sangli.wav",
+    "originalFile": "File:Purple heron flight call recorded in November 2009 at Sangli.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Purple_heron_flight_call_recorded_in_November_2009_at_Sangli.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 2.99
+  },
+  {
+    "file": "animal-432-157.mp3",
+    "animals": {
+      "en": "Heron",
+      "nl": "Reiger",
+      "da": "Hejre",
+      "sv": "Häger"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Western_reef_heron_flight_call_recorded_in_December_2015_at_Anjarle,_Ratnagiri.wav",
+    "originalFile": "File:Western reef heron flight call recorded in December 2015 at Anjarle, Ratnagiri.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Western_reef_heron_flight_call_recorded_in_December_2015_at_Anjarle%2C_Ratnagiri.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-158.mp3",
+    "animals": {
+      "en": "Puffin",
+      "nl": "Papegaaiduiker",
+      "da": "Lunde",
+      "sv": "Lunnefågel"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Atlantic_Puffin_(Fratercula_arctica)_(W1CDR0001416_BD3).ogg",
+    "originalFile": "File:Atlantic Puffin (Fratercula arctica) (W1CDR0001416 BD3).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/33/Atlantic_Puffin_%28Fratercula_arctica%29_%28W1CDR0001416_BD3%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-159.mp3",
+    "animals": {
+      "en": "Crane",
+      "nl": "Kraanvogel",
+      "da": "Trane",
+      "sv": "Trana"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_-_Sandhill_Crane_-_XC111489.ogg",
+    "originalFile": "File:Grus canadensis - Sandhill Crane - XC111489.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Grus_canadensis_-_Sandhill_Crane_-_XC111489.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-160.mp3",
+    "animals": {
+      "en": "Crane",
+      "nl": "Kraanvogel",
+      "da": "Trane",
+      "sv": "Trana"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_-_Sandhill_Crane_-_XC111491.ogg",
+    "originalFile": "File:Grus canadensis - Sandhill Crane - XC111491.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Grus_canadensis_-_Sandhill_Crane_-_XC111491.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-161.mp3",
+    "animals": {
+      "en": "Crane",
+      "nl": "Kraanvogel",
+      "da": "Trane",
+      "sv": "Trana"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_-_Sandhill_Crane_XC111490.mp3",
+    "originalFile": "File:Grus canadensis - Sandhill Crane XC111490.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Grus_canadensis_-_Sandhill_Crane_XC111490.mp3/Grus_canadensis_-_Sandhill_Crane_XC111490.mp3.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-162.mp3",
+    "animals": {
+      "en": "Crane",
+      "nl": "Kraanvogel",
+      "da": "Trane",
+      "sv": "Trana"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "NPS & MSU Acoustic Atlas / Jennifer Jerrett",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Sandhill_Crane_-_001.mp3",
+    "originalFile": "File:Yellowstone sound library - Sandhill Crane - 001.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/39/Yellowstone_sound_library_-_Sandhill_Crane_-_001.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-163.mp3",
+    "animals": {
+      "en": "Crane",
+      "nl": "Kraanvogel",
+      "da": "Trane",
+      "sv": "Trana"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "NPS / Shan Burson",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Sandhill_Crane_-_002.mp3",
+    "originalFile": "File:Yellowstone sound library - Sandhill Crane - 002.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a1/Yellowstone_sound_library_-_Sandhill_Crane_-_002.mp3/Yellowstone_sound_library_-_Sandhill_Crane_-_002.mp3.ogg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-164.mp3",
+    "animals": {
+      "en": "Loon",
+      "nl": "Duiker",
+      "da": "Lom",
+      "sv": "Lom"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Gavia_immer_-_Common_Loon_XC139388.mp3",
+    "originalFile": "File:Gavia immer - Common Loon XC139388.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/80/Gavia_immer_-_Common_Loon_XC139388.mp3/Gavia_immer_-_Common_Loon_XC139388.mp3.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-165.mp3",
+    "animals": {
+      "en": "Loon",
+      "nl": "Duiker",
+      "da": "Lom",
+      "sv": "Lom"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Gavia_immer_-_Great_Northern_Loon_XC139387.ogg",
+    "originalFile": "File:Gavia immer - Great Northern Loon XC139387.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gavia_immer_-_Great_Northern_Loon_XC139387.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-166.mp3",
+    "animals": {
+      "en": "Loon",
+      "nl": "Duiker",
+      "da": "Lom",
+      "sv": "Lom"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "stephan",
+    "source": "https://commons.wikimedia.org/wiki/File:Loon_call.ogg",
+    "originalFile": "File:Loon call.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Loon_call.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 4.81
+  },
+  {
+    "file": "animal-432-167.mp3",
+    "animals": {
+      "en": "Loon",
+      "nl": "Duiker",
+      "da": "Lom",
+      "sv": "Lom"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "NPS & MSU Acoustic Atlas/Jennifer Jerrett",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Common_Loon_-_001.mp3",
+    "originalFile": "File:Yellowstone sound library - Common Loon - 001.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Yellowstone_sound_library_-_Common_Loon_-_001.mp3/Yellowstone_sound_library_-_Common_Loon_-_001.mp3.ogg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-168.mp3",
+    "animals": {
+      "en": "Quail",
+      "nl": "Kwartel",
+      "da": "Vagtel",
+      "sv": "Vaktel"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Callipepla_californica_-_California_Quail_-_XC109664.ogg",
+    "originalFile": "File:Callipepla californica - California Quail - XC109664.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/2/24/Callipepla_californica_-_California_Quail_-_XC109664.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-169.mp3",
+    "animals": {
+      "en": "Quail",
+      "nl": "Kwartel",
+      "da": "Vagtel",
+      "sv": "Vaktel"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Callipepla_californica_-_California_Quail_-_XC109825.ogg",
+    "originalFile": "File:Callipepla californica - California Quail - XC109825.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Callipepla_californica_-_California_Quail_-_XC109825.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-170.mp3",
+    "animals": {
+      "en": "Quail",
+      "nl": "Kwartel",
+      "da": "Vagtel",
+      "sv": "Vaktel"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jovani León",
+    "source": "https://commons.wikimedia.org/wiki/File:Callipepla_douglasii_-_Elegant_Quail_XC580375.mp3",
+    "originalFile": "File:Callipepla douglasii - Elegant Quail XC580375.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Callipepla_douglasii_-_Elegant_Quail_XC580375.mp3/Callipepla_douglasii_-_Elegant_Quail_XC580375.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-171.mp3",
+    "animals": {
+      "en": "Goldfinch",
+      "nl": "Putter",
+      "da": "Stillits",
+      "sv": "Steglits"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Sander Pieterse",
+    "source": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_-_European_Goldfinch_XC101463.mp3",
+    "originalFile": "File:Carduelis carduelis - European Goldfinch XC101463.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Carduelis_carduelis_-_European_Goldfinch_XC101463.mp3/Carduelis_carduelis_-_European_Goldfinch_XC101463.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-172.mp3",
+    "animals": {
+      "en": "Goldfinch",
+      "nl": "Putter",
+      "da": "Stillits",
+      "sv": "Steglits"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_-_European_Goldfinch_XC473287.mp3",
+    "originalFile": "File:Carduelis carduelis - European Goldfinch XC473287.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/Carduelis_carduelis_-_European_Goldfinch_XC473287.mp3/Carduelis_carduelis_-_European_Goldfinch_XC473287.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-173.mp3",
+    "animals": {
+      "en": "Goldfinch",
+      "nl": "Putter",
+      "da": "Stillits",
+      "sv": "Steglits"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jochem verweij",
+    "source": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_-_European_Goldfinch_XC503634.mp3",
+    "originalFile": "File:Carduelis carduelis - European Goldfinch XC503634.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/Carduelis_carduelis_-_European_Goldfinch_XC503634.mp3/Carduelis_carduelis_-_European_Goldfinch_XC503634.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-174.mp3",
+    "animals": {
+      "en": "Goldfinch",
+      "nl": "Putter",
+      "da": "Stillits",
+      "sv": "Steglits"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Carduelis_tristis_-_American_Goldfinch_-_XC59665.ogg",
+    "originalFile": "File:Carduelis tristis - American Goldfinch - XC59665.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Carduelis_tristis_-_American_Goldfinch_-_XC59665.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-175.mp3",
+    "animals": {
+      "en": "Goldfinch",
+      "nl": "Putter",
+      "da": "Stillits",
+      "sv": "Steglits"
+    },
+    "level": "advanced",
+    "category": "birds",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:European_Goldfinch_(Carduelis_carduelis)_(W1CDR0001491_BD15).ogg",
+    "originalFile": "File:European Goldfinch (Carduelis carduelis) (W1CDR0001491 BD15).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/a/ab/European_Goldfinch_%28Carduelis_carduelis%29_%28W1CDR0001491_BD15%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-176.mp3",
+    "animals": {
+      "en": "Goldfinch",
+      "nl": "Putter",
+      "da": "Stillits",
+      "sv": "Steglits"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Ryan Hodnett",
+    "source": "https://commons.wikimedia.org/wiki/File:Goldfinch_(Carduelis_carduelis)_call_-_Oslo,_Norway_2021-03-25.mp3",
+    "originalFile": "File:Goldfinch (Carduelis carduelis) call - Oslo, Norway 2021-03-25.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c6/Goldfinch_%28Carduelis_carduelis%29_call_-_Oslo%2C_Norway_2021-03-25.mp3/Goldfinch_%28Carduelis_carduelis%29_call_-_Oslo%2C_Norway_2021-03-25.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-177.mp3",
+    "animals": {
+      "en": "Goldfinch",
+      "nl": "Putter",
+      "da": "Stillits",
+      "sv": "Steglits"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Jonathon Jongsma",
+    "source": "https://commons.wikimedia.org/wiki/File:Spinus_tristis_-_American_Goldfinch_XC131637.ogg",
+    "originalFile": "File:Spinus tristis - American Goldfinch XC131637.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/1/16/Spinus_tristis_-_American_Goldfinch_XC131637.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-178.mp3",
+    "animals": {
+      "en": "Skylark",
+      "nl": "Veldleeuwerik",
+      "da": "Sanglærke",
+      "sv": "Sånglärka"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Phoenicurus ochruros",
+    "source": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC423566.mp3",
+    "originalFile": "File:Alauda arvensis - Eurasian Skylark XC423566.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Alauda_arvensis_-_Eurasian_Skylark_XC423566.mp3/Alauda_arvensis_-_Eurasian_Skylark_XC423566.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-179.mp3",
+    "animals": {
+      "en": "Skylark",
+      "nl": "Veldleeuwerik",
+      "da": "Sanglærke",
+      "sv": "Sånglärka"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3",
+    "originalFile": "File:Alauda arvensis - Eurasian Skylark XC484052.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3/Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-180.mp3",
+    "animals": {
+      "en": "Skylark",
+      "nl": "Veldleeuwerik",
+      "da": "Sanglærke",
+      "sv": "Sånglärka"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Jens Loose",
+    "source": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC528350.mp3",
+    "originalFile": "File:Alauda arvensis - Eurasian Skylark XC528350.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b3/Alauda_arvensis_-_Eurasian_Skylark_XC528350.mp3/Alauda_arvensis_-_Eurasian_Skylark_XC528350.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-181.mp3",
+    "animals": {
+      "en": "Skylark",
+      "nl": "Veldleeuwerik",
+      "da": "Sanglærke",
+      "sv": "Sånglärka"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Skylark_(Alauda_arvensis)_(W1CDR0001421_BD2).ogg",
+    "originalFile": "File:Eurasian Skylark (Alauda arvensis) (W1CDR0001421 BD2).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/96/Eurasian_Skylark_%28Alauda_arvensis%29_%28W1CDR0001421_BD2%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-182.mp3",
+    "animals": {
+      "en": "Toucan",
+      "nl": "Toekan",
+      "da": "Tukan",
+      "sv": "Tukan"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Andigena_laminirostris_-_Plate-billed_Mountain_Toucan_XC250477.mp3",
+    "originalFile": "File:Andigena laminirostris - Plate-billed Mountain Toucan XC250477.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Andigena_laminirostris_-_Plate-billed_Mountain_Toucan_XC250477.mp3/Andigena_laminirostris_-_Plate-billed_Mountain_Toucan_XC250477.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-183.mp3",
+    "animals": {
+      "en": "Toucan",
+      "nl": "Toekan",
+      "da": "Tukan",
+      "sv": "Tukan"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Andigena_nigrirostris_-_Black-billed_Mountain_Toucan_XC250478.mp3",
+    "originalFile": "File:Andigena nigrirostris - Black-billed Mountain Toucan XC250478.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ea/Andigena_nigrirostris_-_Black-billed_Mountain_Toucan_XC250478.mp3/Andigena_nigrirostris_-_Black-billed_Mountain_Toucan_XC250478.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-184.mp3",
+    "animals": {
+      "en": "Toucan",
+      "nl": "Toekan",
+      "da": "Tukan",
+      "sv": "Tukan"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Niels Krabbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Ramphastos_tucanus_-_White-throated_Toucan_XC251458.mp3",
+    "originalFile": "File:Ramphastos tucanus - White-throated Toucan XC251458.mp3",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Ramphastos_tucanus_-_White-throated_Toucan_XC251458.mp3/Ramphastos_tucanus_-_White-throated_Toucan_XC251458.mp3.ogg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-185.mp3",
+    "animals": {
+      "en": "Toucan",
+      "nl": "Toekan",
+      "da": "Tukan",
+      "sv": "Tukan"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Fabrício Grigolin",
+    "source": "https://commons.wikimedia.org/wiki/File:Toco_Toucan_call_(Ramphastos_toco).ogg",
+    "originalFile": "File:Toco Toucan call (Ramphastos toco).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Toco_Toucan_call_%28Ramphastos_toco%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-186.mp3",
+    "animals": {
+      "en": "Hornbill",
+      "nl": "Neushoornvogel",
+      "da": "Næsehornsfugl",
+      "sv": "Näshornsfågel"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Rushenb",
+    "source": "https://commons.wikimedia.org/wiki/File:Anthracoceros-albirostris-oriental-pied-hornbill-calling.ogg",
+    "originalFile": "File:Anthracoceros-albirostris-oriental-pied-hornbill-calling.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/0/08/Anthracoceros-albirostris-oriental-pied-hornbill-calling.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-187.mp3",
+    "animals": {
+      "en": "Hornbill",
+      "nl": "Neushoornvogel",
+      "da": "Næsehornsfugl",
+      "sv": "Näshornsfågel"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Shino jacob koottanad",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_hornbill_,_Buceros_bicornis,call.wav",
+    "originalFile": "File:Great hornbill , Buceros bicornis,call.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Great_hornbill_%2C_Buceros_bicornis%2Ccall.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-188.mp3",
+    "animals": {
+      "en": "Hornbill",
+      "nl": "Neushoornvogel",
+      "da": "Næsehornsfugl",
+      "sv": "Näshornsfågel"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Litttlegrebe",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_hornbill_-Call_recording.wav",
+    "originalFile": "File:Great hornbill -Call recording.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Great_hornbill_-Call_recording.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-189.mp3",
+    "animals": {
+      "en": "Hornbill",
+      "nl": "Neushoornvogel",
+      "da": "Næsehornsfugl",
+      "sv": "Näshornsfågel"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Sharadapte",
+    "source": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_call_recorded_in_May_2014_at_Netravali,_Goa.wav",
+    "originalFile": "File:Malabar pied hornbill call recorded in May 2014 at Netravali, Goa.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Malabar_pied_hornbill_call_recorded_in_May_2014_at_Netravali%2C_Goa.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-190.mp3",
+    "animals": {
+      "en": "Hornbill",
+      "nl": "Neushoornvogel",
+      "da": "Næsehornsfugl",
+      "sv": "Näshornsfågel"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "Sudipto Roy",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocyceros_griseus_-_Malabar_Grey_Hornbill_XC125500.ogg",
+    "originalFile": "File:Ocyceros griseus - Malabar Grey Hornbill XC125500.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ocyceros_griseus_-_Malabar_Grey_Hornbill_XC125500.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-191.mp3",
+    "animals": {
+      "en": "Hornbill",
+      "nl": "Neushoornvogel",
+      "da": "Næsehornsfugl",
+      "sv": "Näshornsfågel"
+    },
+    "level": "grandmaster",
+    "category": "birds",
+    "author": "soundbytez",
+    "source": "https://commons.wikimedia.org/wiki/File:Rhinoceros_hornbill_call.ogg",
+    "originalFile": "File:Rhinoceros hornbill call.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/aa/Rhinoceros_hornbill_call.ogg/Rhinoceros_hornbill_call.ogg.mp3",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-192.mp3",
+    "animals": {
+      "en": "Otter",
+      "nl": "Otter",
+      "da": "Odder",
+      "sv": "Utter"
+    },
+    "level": "grandmaster",
+    "category": "wild-mammals",
+    "author": "Ganesh Mohan T",
+    "source": "https://commons.wikimedia.org/wiki/File:Smooth-coated_otter_sound.wav",
+    "originalFile": "File:Smooth-coated otter sound.wav",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/1/16/Smooth-coated_otter_sound.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.45
+  },
+  {
+    "file": "animal-432-193.mp3",
+    "animals": {
+      "en": "Red deer",
+      "nl": "Edelhert",
+      "da": "Kronhjort",
+      "sv": "Kronhjort"
+    },
+    "level": "grandmaster",
+    "category": "wild-mammals",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Deer_(Cervus_elaphus)_(W1CDR0001424_BD3).ogg",
+    "originalFile": "File:Red Deer (Cervus elaphus) (W1CDR0001424 BD3).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Red_Deer_%28Cervus_elaphus%29_%28W1CDR0001424_BD3%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-194.mp3",
+    "animals": {
+      "en": "Gibbon",
+      "nl": "Gibbon",
+      "da": "Gibbon",
+      "sv": "Gibbon"
+    },
+    "level": "grandmaster",
+    "category": "wild-mammals",
+    "author": "Chinmayisk",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoolock_Gibbon_Call.ogg",
+    "originalFile": "File:Hoolock Gibbon Call.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hoolock_Gibbon_Call.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-195.mp3",
+    "animals": {
+      "en": "Gibbon",
+      "nl": "Gibbon",
+      "da": "Gibbon",
+      "sv": "Gibbon"
+    },
+    "level": "grandmaster",
+    "category": "wild-mammals",
+    "author": "Rushenb",
+    "source": "https://commons.wikimedia.org/wiki/File:Hylobates-pileatus-pileated-gibbon-calling-singing-1.oga",
+    "originalFile": "File:Hylobates-pileatus-pileated-gibbon-calling-singing-1.oga",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hylobates-pileatus-pileated-gibbon-calling-singing-1.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-196.mp3",
+    "animals": {
+      "en": "Gibbon",
+      "nl": "Gibbon",
+      "da": "Gibbon",
+      "sv": "Gibbon"
+    },
+    "level": "grandmaster",
+    "category": "wild-mammals",
+    "author": "Rushenb",
+    "source": "https://commons.wikimedia.org/wiki/File:Hylobates-pileatus-pileated-gibbon-calling-singing-2.oga",
+    "originalFile": "File:Hylobates-pileatus-pileated-gibbon-calling-singing-2.oga",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Hylobates-pileatus-pileated-gibbon-calling-singing-2.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-197.mp3",
+    "animals": {
+      "en": "Lemur",
+      "nl": "Maki",
+      "da": "Lemur",
+      "sv": "Lemur"
+    },
+    "level": "grandmaster",
+    "category": "wild-mammals",
+    "author": "Joseph M. Macedonia",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemur_catta--chirp_series2.ogg",
+    "originalFile": "File:Lemur catta--chirp series2.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lemur_catta--chirp_series2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 1.7
+  },
+  {
+    "file": "animal-432-198.mp3",
+    "animals": {
+      "en": "Humpback whale",
+      "nl": "Bultrug",
+      "da": "Pukkelhval",
+      "sv": "Knölval"
+    },
+    "level": "grandmaster",
+    "category": "marine",
+    "author": "\"The recordings available here were made by the National Park Service, using a hydrophone that is anchored near the mouth of Glacier Bay, Alaska for the purpose of monitoring ambient noise.\"",
+    "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_moo.ogg",
+    "originalFile": "File:Humpback whale moo.ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/6/67/Humpback_whale_moo.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-199.mp3",
+    "animals": {
+      "en": "Gecko",
+      "nl": "Gekko",
+      "da": "Gekko",
+      "sv": "Gecko"
+    },
+    "level": "grandmaster",
+    "category": "reptiles",
+    "author": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website .",
+    "source": "https://commons.wikimedia.org/wiki/File:Barking_Gecko_(Ptenopus_garrulus)_(W1CDR0000666_BD5).ogg",
+    "originalFile": "File:Barking Gecko (Ptenopus garrulus) (W1CDR0000666 BD5).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/4/40/Barking_Gecko_%28Ptenopus_garrulus%29_%28W1CDR0000666_BD5%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  },
+  {
+    "file": "animal-432-200.mp3",
+    "animals": {
+      "en": "Gecko",
+      "nl": "Gekko",
+      "da": "Gekko",
+      "sv": "Gecko"
+    },
+    "level": "grandmaster",
+    "category": "reptiles",
+    "author": "Richard Ling <wikipedia@rling.com>",
+    "source": "https://commons.wikimedia.org/wiki/File:Mating_call_of_a_male_Tokay_gecko_(Gekko_gecko).ogg",
+    "originalFile": "File:Mating call of a male Tokay gecko (Gekko gecko).ogg",
+    "sourceAudio": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mating_call_of_a_male_Tokay_gecko_%28Gekko_gecko%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "changes": "selected a short excerpt; normalized volume; added fades; converted to 128 kbps mono MP3",
+    "durationSeconds": 5.5
+  }
+]
