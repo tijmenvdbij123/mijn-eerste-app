@@ -70,7 +70,7 @@ export function swedish(value,state) {
 
 export function translateSwedishPage(doc,state) {
   doc.documentElement.lang = 'sv';
-  doc.title = 'Living Room Battles V4.26 — Spelkväll';
+  doc.title = 'Living Room Battles V4.32 — Spelkväll';
   const walker = doc.createTreeWalker(doc.body,doc.defaultView?.NodeFilter?.SHOW_TEXT ?? 4);
   let node;
   while ((node=walker.nextNode())) {

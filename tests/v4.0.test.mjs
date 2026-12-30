@@ -14,14 +14,14 @@ const topicIds=['history','sports','movies-tv','culture','geography','science-na
 const freshGames=['staring-contest','make-laugh','rebus','arm-wrestling','riddle-round'];
 
 test('V4.0 game and category counts keep original formats and isolate additions',()=>{
- assert.equal(GAMES.length,37);assert.equal(CATEGORIES.length,10);assert.equal(availableGames(stateOf('team',['skilled','skilled'])).length,37);
- assert.equal(availableGames(stateOf('single',['skilled','skilled'])).length,33);
- assert.deepEqual([...SINGLE_EXCLUDED_GAMES].sort(),['sketch-guess','mime-relay','silent-charades','picture-race'].sort());
+ assert.equal(GAMES.length,49);assert.equal(CATEGORIES.length,10);assert.equal(availableGames(stateOf('team',['skilled','skilled'])).length,49);
+ assert.equal(availableGames(stateOf('single',['skilled','skilled'])).length,42);
+ assert.deepEqual([...SINGLE_EXCLUDED_GAMES].sort(),['sketch-guess','mime-relay','silent-charades','picture-race','guessing-the-word','guess-with-yes-no','blind-shape-builder'].sort());
  for(const id of topicIds) assert.equal(get('topic-trivia-'+id).category,'topic-trivia');
  for(const id of freshGames) assert.equal(get(id).category,'party-challenges');
  assert.equal(GAMES.filter(g=>g.category==='trivia').length,3);
  assert.equal(GAMES.filter(g=>g.category==='topic-trivia').length,8);
- assert.equal(GAMES.filter(g=>g.category==='party-challenges').length,5);
+ assert.equal(GAMES.filter(g=>g.category==='party-challenges').length,8);
  assert.notEqual(CATEGORIES.find(c=>c.id==='trivia').name,CATEGORIES.find(c=>c.id==='topic-trivia').name);
 });
 
@@ -121,15 +121,15 @@ test('old games remain present and one point can only go to the active side',()=
  const s=stateOf('team',['skilled','skilled']);s.enabledCategories=['party-challenges'];s.currentRound=createRound(s,()=>0.99);s.screen='play';s.roundsPerTeam=3;const a=s.teams[0].id;const done=finishRound(s,true,()=>0.99);assert.equal(done.teams.find(t=>t.id===a).score,1);assert.equal(done.teams[1].score,0);
 });
 
-test('V4.2 version, browser migration, session and home page all align',()=>{
- assert.equal(makeInitialState().version,'4.2');
- assert.match(file('../src/session.js'),/message\.state\?\.version === "4\.2"/);
- assert.match(file('../src/app.js'),/hostState\.version !== "4\.2"/);
+test('V4.13 version, browser migration, session and home page all align',()=>{
+ assert.equal(makeInitialState().version,'4.32');
+ assert.match(file('../src/session.js'),/message\.state\?\.version === "4\.32"/);
+ assert.match(file('../src/app.js'),/hostState\.version !== "4\.32"/);
  assert.match(file('../src/app.js'),/living-room-battles-v3-6/);
  assert.match(file('../src/app.js'),/living-room-battles-v4-0/);
- assert.match(file('../src/app.js'),/37 minigames/);
- assert.match(file('../src/app.js'),/33 minigames/);
- assert.match(file('../index.html'),/V4\.2/);
+ assert.match(file('../src/app.js'),/49 minigames/);
+ assert.match(file('../src/app.js'),/42 minigames/);
+ assert.match(file('../index.html'),/V4\.32/);
 });
 
 async function renderState(state,id){

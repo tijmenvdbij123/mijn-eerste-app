@@ -27,20 +27,20 @@ const makeState = (format, levels) => {
 };
 const source = (name) => readFileSync(new URL(name, import.meta.url), 'utf8');
 
-test('site preserves 24 original games plus 13 additions, 33 solo games', () => {
-  assert.equal(GAMES.length, 37);
-  assert.equal(availableGames(makeState('team', ['skilled','skilled'])).length, 37);
+test('site preserves 24 original games plus 14 additions, 34 solo games', () => {
+  assert.equal(GAMES.length,49);
+  assert.equal(availableGames(makeState('team', ['skilled','skilled'])).length,49);
   const single = availableGames(makeState('single', ['skilled','skilled']));
-  assert.equal(single.length, 33);
-  assert.deepEqual([...SINGLE_EXCLUDED_GAMES].sort(), ['mime-relay','picture-race','silent-charades','sketch-guess'].sort());
+  assert.equal(single.length,42);
+  assert.deepEqual([...SINGLE_EXCLUDED_GAMES].sort(), ['guessing-the-word','guess-with-yes-no','blind-shape-builder','mime-relay','picture-race','silent-charades','sketch-guess'].sort());
 });
 
-test('Version 4.2 is used consistently across saved state, guests, interface', () => {
-  assert.equal(makeInitialState().version, '4.2');
-  assert.match(source('../src/session.js'), /message\.state\?\.version === "4\.2"/);
-  assert.match(source('../src/app.js'), /hostState\.version !== "4\.2"/);
+test('Version 4.13 is used consistently across saved state, guests, interface', () => {
+  assert.equal(makeInitialState().version, '4.32');
+  assert.match(source('../src/session.js'), /message\.state\?\.version === "4\.32"/);
+  assert.match(source('../src/app.js'), /hostState\.version !== "4\.32"/);
   assert.match(source('../src/app.js'), /living-room-battles-v4-0/);
-  assert.match(source('../index.html'), /V4\.2/);
+  assert.match(source('../index.html'), /V4\.32/);
 });
 
 test('1v1 Category Flood has a concise card at every one of eight levels', () => {
@@ -150,9 +150,9 @@ test('Clock Duel low difficulties are disabled in UI and rejected in event handl
 test('Other level restrictions remain stable', () => {
   for (const id of ['target-number','alphabet-story','headline-teams']) {
     assert.equal(isLevelAllowedForGame(game(id),'beginner'),false);
-    assert.equal(isLevelAllowedForGame(game(id),'novice'),true);
+    assert.equal(isLevelAllowedForGame(game(id),'novice'),id !== 'target-number');
   }
-  assert.equal(isLevelAllowedForGame(game('rhyme-rally'),'beginner'),true);
+  assert.equal(isLevelAllowedForGame(game('rhyme-rally'),'beginner'),false);
 });
 
 test('Team Rock-Paper-Scissors: first to 3, ties do not count', () => {

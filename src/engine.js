@@ -1,4 +1,5 @@
-import { animalSoundRules } from "./packs/animal-sounds.js";
+import { oneMinuteRules, yesNoRules, GUESSING_REVISION } from './guessing-games.js';
+import { animalSoundRules, ANIMAL_SOUNDS_REVISION } from "./packs/animal-sounds.js";
 import { extraTrivia } from "./packs/trivia-mix.js";
 import { memorySeconds, memoryRules } from "./packs/text-memory.js";
 import { guessingTarget } from "./packs/guessing-the-word.js";
@@ -8,18 +9,18 @@ import { EXPANDED_PACKS } from "./packs/index.js";
 import { SINGLE_EXCLUDED_GAMES, modesForSingle, singleContent } from "./single-mode.js";
 import { DENMARK_TRIVIA } from "./packs/denmark-trivia.js";
 import { NETHERLANDS_TRIVIA } from "./packs/netherlands-trivia.js";
-import { noESettings } from "./packs/no-e-parade.js";
+import { wordDuelContent, WORD_DUEL_IDS, WORD_DUEL_REVISION } from "./packs/word-duels.js";
 
 export const DIFFICULTIES = LEVELS.map((level) => level.id);
 const BEGINNER_ONLY = new Set(["word-recall-battle"]);
 const FIRST_THREE_ONLY = new Set(["headline-teams", "count-to-thirty"]);
-export const BEGINNER_EXCLUSIONS = new Set(["rebus", "riddle-round","clock-duel", "target-number", "alphabet-story", "alliteration-duel", "headline-teams", "count-to-thirty", "sketch-guess", "shape-copy", "picture-race", "last-letter-duel", "dictionary-definitions", "no-e-parade", "word-length-staircase", "guessing-the-word"]);
+export const BEGINNER_EXCLUSIONS = new Set(["rebus", "riddle-round","clock-duel", "target-number", "alphabet-story", "alliteration-duel", "headline-teams", "count-to-thirty", "sketch-guess", "shape-copy", "picture-race", "last-letter-duel", "dictionary-definitions", "rhyme-rally", "word-length-staircase", "guessing-the-word"]);
 // Beyond the general Beginner restrictions, Novices cannot play Clock Duel.
 // Use this single predicate for auto-assignment, opponent selection and UI.
 export function isLevelAllowedForGame(game, level) {
   if (!game || !LEVELS.some((item) => item.id === level)) return false;
   if (BEGINNER_EXCLUSIONS.has(game.id) && level === "beginner") return false;
-  if (["clock-duel", "target-number", "word-length-staircase", "no-e-parade"].includes(game.id) && levelIndex(level) < levelIndex("amateur")) return false;
+  if (["clock-duel", "target-number", "word-length-staircase"].includes(game.id) && levelIndex(level) < levelIndex("amateur")) return false;
   if (game.id.startsWith("topic-trivia-") && level === "beginner") return false;
   return true;
 }
@@ -64,31 +65,10 @@ export function canPlayGame(state, game, teamId = state.teams[state.turnIndex]?.
   return game.mode === "coop" || game.mode === "solo" || game.modeVariants?.some((mode) => ["coop", "solo"].includes(mode)) || allowedDefenders(state, game, teamId).length > 0;
 }
 
-export function noEEnglish(round) {
-  const { target, seconds } = noESettings(round.difficulty);
-  const time = `${seconds} seconds`;
-  switch (round.mode) {
-    case "coop": return {
-      description: `Take turns naming NEW words without E. Build a chain of ${target} words without mistakes; count ${time} for each turn.`,
-      win: `The active team earns a point with ${target} different, valid words in a row. Any error breaks the chain.`,
-    };
-    case "solo": return {
-      description: `Name ${target} DIFFERENT words without E, in a row. Count ${time} for each word; no mistakes.`,
-      win: `The active ${round.format === "single" ? "player" : "team"} scores with ${target} valid words in a row without an error.`,
-    };
-    case "duel": return {
-      description: `1v1: Take turns saying a NEW word without E. Count ${time} per turn. A repeated word, any E, or no word in time loses.`,
-      win: `The active ${round.format === "single" ? "player" : "team"} scores only if the defender fails first.`,
-    };
-    case "battle": return {
-      description: `2v2: Alternate turns between the teams (both teammates take turns). Say a NEW word without E; count ${time} per turn. First team to repeat, use E or miss a turn loses.`,
-      win: "Only the active team scores, and only if the defending team fails first.",
-    };
-    default: throw new Error(`Unknown No-E Parade mode: ${round.mode}`);
-  }
-}
+export function noEEnglish(round) { return wordDuelContent("no-e-parade", round, "en"); }
 
 export function contentForRound(game, round) {
+  if (WORD_DUEL_IDS.has(game.id)) return wordDuelContent(game, round, "en");
   const variant = getLevelVariant(game, round.difficulty);
   if (game.id === "animal-sounds") { const [description,win]=animalSoundRules(round.difficulty,"en",round.format === "single" || round.mode === "solo"); return {description,win,prompts:variant.prompts}; }
   if (game.id === "text-memory") { const [description,win]=memoryRules(round.difficulty,"en",round.format === "single"); return {description,win,prompts:variant.stylePrompts[round.style || "normal"]}; }
@@ -107,19 +87,17 @@ export function contentForRound(game, round) {
     prompts = [...prompts, ...NETHERLANDS_TRIVIA[game.id][round.difficulty]];
   }
   prompts = extraTrivia(game.id, round.difficulty, prompts, round.contentLanguage);
-  // No app clock: turns are counted aloud by participants. Mode and level
-  // determine the target in cooperative/solo play, or first-failure scoring.
-  const noE = game.id === "no-e-parade" ? noEEnglish(round) : null;
   const base = {
     prompts,
-    description: noE?.description || variant.description || game.descriptionByMode?.[round.mode] || game.description,
-    win: noE?.win || variant.win || game.winByMode?.[round.mode] || game.win,
+    description: variant.description || game.descriptionByMode?.[round.mode] || game.description,
+    win: variant.win || game.winByMode?.[round.mode] || game.win,
     previewSeconds: Object.prototype.hasOwnProperty.call(variant, "previewSeconds") ? variant.previewSeconds : game.revealSeconds,
     alwaysVisible: Boolean(variant.alwaysVisible),
   };
   if (game.id === "guessing-the-word" && prompts.length) {
-    base.win = `Guess at least ${guessingTarget(round.difficulty)} of the 5 words within 150 seconds to earn a point. ${game.win}`;
+    [base.description,base.win] = oneMinuteRules("en");
   }
+  if (game.id === "guess-with-yes-no") [base.description,base.win] = yesNoRules("en");
   return round.format === "single" ? singleContent(game, round, base) : base;
 }
 
@@ -139,7 +117,7 @@ export function makeTeam(number, format = "team") {
 
 export function makeInitialState() {
   return {
-    version: "4.26",
+    version: "4.32",
     catalogueRevision: "4.19-three-new-games",
     contentLanguage: null,
     format: "team",
@@ -263,8 +241,8 @@ export function createRound(state, rng = Math.random) {
   const difficulty = active.level || "skilled";
   const sourceLanguage = state.contentLanguage || state.language || "en";
   const style = GAME_STYLES[game.id] ? (game.defaultStyle || "goofy") : null;
-  const promptPool = contentForRound(game, { mode, difficulty, style, format: state.format, contentLanguage: sourceLanguage }).prompts;
   const defenderDifficulty = defender?.level || null;
+  const promptPool = contentForRound(game, { mode, difficulty, activeLevel: difficulty, defenderDifficulty, style, format: state.format, contentLanguage: sourceLanguage }).prompts;
   const defenderPool = defender ? contentForRound(game, { mode, difficulty: defenderDifficulty, style, format: state.format, contentLanguage: sourceLanguage }).prompts : null;
   const promptIndex = randomIndex(promptPool.length, rng);
   const sharedTopicTrivia = (game.id.startsWith("topic-trivia-") || game.id === "dictionary-definitions") && defenderPool && defenderDifficulty === difficulty;
@@ -272,6 +250,10 @@ export function createRound(state, rng = Math.random) {
     (state.format === "single" || defenderPool.length === promptPool.length && defenderPool.every((prompt, index) => prompt.text === promptPool[index].text));
   return {
     gameId: game.id,
+    ...(["guessing-the-word","guess-with-yes-no","text-memory"].includes(game.id) ? { contentRevision: GUESSING_REVISION, hintsUsed: 0 } : {}),
+    ...(game.id === "animal-sounds" ? { contentRevision: ANIMAL_SOUNDS_REVISION } : {}),
+    ...(WORD_DUEL_IDS.has(game.id) ? { wordDuelRevision: WORD_DUEL_REVISION, activeLevel: difficulty } : {}),
+    ...(game.id === "odd-clue-out" ? { oddClueRevision: 1 } : {}),
     contentLanguage: sourceLanguage,
     format: state.format || "team",
     mode,
@@ -307,9 +289,9 @@ export function skipCurrentChallenge(state, rng = Math.random) {
     if (prompts.length < 2) throw new Error("Enable another minigame to skip this challenge.");
     const alternatives = prompts.map((_, i) => i).filter((i) => i !== round.promptIndex);
     const index = alternatives[randomIndex(alternatives.length, rng)];
-    const nextRound = { ...round, promptIndex: index, answerVisible: false,
+    const nextRound = { ...round, promptIndex: index, answerVisible: false, rhymeFinished: false, rhymeOutcome: null,
       promptVisible: game.clock === "none", revealUsed: false, revealRemaining: null, timerExpired: false,
-      stageIndex: 0 };
+      stageIndex: 0, hintsUsed: 0 };
     if (round.defenderPromptIndex === round.promptIndex) nextRound.defenderPromptIndex = index;
     return { ...state, currentRound: nextRound, timerRunning: false,
       timerRemaining: nextRound.duration, fullscreenCard: false, timeUpModal: false };

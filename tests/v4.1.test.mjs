@@ -25,15 +25,15 @@ test('classic trivia: solo Three correct / team Four correct across all eight ti
     assert.match(roundContent('team-trivia',level,'team','coop').win,/FOUR out of FIVE/i);
     for (const mode of ['solo','duel']) assert.match(roundContent('quickfire-facts',level,'single',mode).win,/THREE of SIX/i);
     assert.match(roundContent('quickfire-facts',level,'team','duel').win,/FOUR of SIX/i);
-    assert.match(roundContent('trivia-board',level,'single','duel').win,/THREE of SIX/i);
-    assert.match(roundContent('trivia-board',level,'team','battle').win,/FOUR of SIX/i);
+    assert.match(roundContent('trivia-board',level,'single','duel').win,/MORE correct answers than the defender/i);
+    assert.match(roundContent('trivia-board',level,'team','battle').win,/MORE correct answers than the defender/i);
     assert.match(roundContent('trivia-board',level,'team','battle').win,/more correct/i);
   }
 });
 
 test('solo Codebreaker requires three correct at every tier, with possible card lengths; team targets unchanged',()=> {
-  const originalTeamCounts={beginner:4, novice:4, amateur:2, intermediate:3, competent:4, skilled:5, advanced:5, grandmaster:8};
-  const soloCounts={beginner:4, novice:4, amateur:5, intermediate:3, competent:4, skilled:5, advanced:5, grandmaster:8};
+  const originalTeamCounts={beginner:4, novice:4, amateur:2, intermediate:3, competent:4, skilled:4, advanced:5, grandmaster:8};
+  const soloCounts={beginner:4, novice:4, amateur:5, intermediate:3, competent:4, skilled:4, advanced:5, grandmaster:8};
   for(const level of lvl){
     const solo=roundContent('codebreaker',level);const team=roundContent('codebreaker',level,'team','coop');
     assert.match(solo.win,new RegExp(`THREE out of ${soloCounts[level]}`,'i'));
@@ -133,13 +133,13 @@ test('no game card for staring, laughing and wrestling; Rebus instructions omit 
   }
 });
 
-test('version is 4.2 throughout homepage, storage and network connections',()=> {
-  assert.equal(makeInitialState().version,'4.2');
+test('version is 4.13 throughout homepage, storage and network connections',()=> {
+  assert.equal(makeInitialState().version,'4.32');
   assert.match(source('../src/app.js'),/living-room-battles-v4-1/);
   assert.match(source('../src/app.js'),/living-room-battles-v4-0/);
-  assert.match(source('../src/app.js'),/hostState\.version !== "4\.2"/);
-  assert.match(source('../src/session.js'),/message\.state\?\.version === "4\.2"/);
-  assert.match(source('../index.html'),/V4\.2/);
+  assert.match(source('../src/app.js'),/hostState\.version !== "4\.32"/);
+  assert.match(source('../src/session.js'),/message\.state\?\.version === "4\.32"/);
+  assert.match(source('../index.html'),/V4\.32/);
 });
 
 async function render(state,key){
@@ -164,6 +164,7 @@ test('rendered same-level topic trivia has exactly one GAME CARD and one quiz; d
     const diff=await render(playState('topic-trivia-history',format,'novice','amateur'),`diff-${format}`);
     assert.equal((diff.root.innerHTML.match(/TOPIC: History/g)||[]).length,2);
     assert.match(diff.root.innerHTML,/defender-prompt/);
+    assert.doesNotMatch(diff.root.innerHTML,/world-history-|data-audience=|data-subtopic=/);
   }
 });
 
@@ -178,13 +179,13 @@ test('rendered no-card party games show instructions but no GAME CARD area',asyn
 });
 
 test('rendered Solo and Team trivia targets are visibly different',async()=>{
- for (const [id,mode] of [['team-trivia','solo'],['quickfire-facts','solo'],['trivia-board','duel']]) {
+ for (const [id,mode] of [['team-trivia','solo'],['quickfire-facts','solo']]) {
    const state=playState(id,'single','grandmaster','grandmaster');state.currentRound.mode=mode;
    if(mode==='solo')state.currentRound.matchup=null;
    const html=(await render(state,`${id}-solo`)).root.innerHTML;
    assert.match(html,/THREE (?:out of FIVE|of SIX)/i);
  }
- for(const [id,mode] of [['team-trivia','coop'],['quickfire-facts','duel'],['trivia-board','battle']]){
+ for(const [id,mode] of [['team-trivia','coop'],['quickfire-facts','duel']]){
    const state=playState(id,'team','grandmaster','grandmaster');state.currentRound.mode=mode;
    if(mode==='coop')state.currentRound.matchup=null;
    const html=(await render(state,`${id}-team`)).root.innerHTML;

@@ -1,3 +1,4 @@
+import { wordDuelContent, WORD_DUEL_IDS } from '../packs/word-duels.js';
 import { levelIndex } from '../levels.js';
 import { swedishRules } from './sv-rules.js';
 import { SWEDISH_REBUS_PACKS, swedishCode, swedishRiddle } from './sv-puzzles.js';
@@ -20,18 +21,6 @@ const phrases = {
   D:'Duktiga duvor dansar disco', L:'Lurviga lejon letar loppor', F:'Fina fåglar fångar fisk',
   R:'Röda rävar räknar russin', V:'Vilda vargar väver vantar'
 };
-const rhymes = [
-  'KATT SOL HUS BIL HATT ROS KO GLAS','MUS MAT BÅT FIL LAMM RIS DAG VAL',
-  'VIND BOLL EN VÅR FISK BLÅ SAND MÅL','KRAM DANS KLOCKA SALT RING STEN KALL BRÖD',
-  'GRÖN BRUK SPÅR GLÖD LÅT FÅNG STÅL SLAG','SKATT DRÖM STUND SKAL FORM SLUT FÄLT VÄG',
-  'FJÄLL GRUS KRAFT NATT SKRATT SVANS HAND DEL','FRID KLANG SKEN SPÅR LJUS BRIST SPRICKA GRUND'
-];
-const starts = [
-  'KATT HUS SOL BIL BOLL HUND','SKOLA BOK HÄST SKOG MUS STOL','STRAND CYKEL BORD HAV SOMMAR TIMME',
-  'KARTA FRUKT MOROT FÖNSTER RESA KLIPPA','KOMPASS BIBLIOTEK VATTEN KULTUR MUSIK STAD',
-  'KIKARE HEMLIGHET MUSKEL TIDNING ÖKEN FJÄDER','UNIVERSUM KONST HISTORIA FILOSOFI PLANET TYSTNAD',
-  'PERSPEKTIV ARKITEKTUR PARADOX UNIVERSITET GRAVITATION DEMOKRATI'
-];
 const item = word => cards.items[word.toLowerCase()];
 const numbered = (s,translate) => s.replace(/^(\d+\. )(.+)$/gm, (_,n,line) => n + translate(line));
 const list = (items) => items.map((s,i) => `${i+1}. ${s}`).join('\n');
@@ -75,11 +64,6 @@ function localPrompt(id, p, round, index) {
     case 'team-trivia': case 'quickfire-facts': case 'trivia-board': return classicCard(p);
     case 'codebreaker': return swedishCode(p,round.difficulty);
     case 'riddle-round': return swedishRiddle(p);
-    case 'last-letter-duel': case 'rhyme-rally': {
-      const rhyme = id === 'rhyme-rally';
-      const seeds = (rhyme ? rhymes : starts)[i].split(' ');
-      return {text:(rhyme ? 'Hitta rim på ' : 'Startord: ') + seeds[index % seeds.length]};
-    }
     case 'category-flood': {
       if (head.startsWith('Write as many')) {
         const category = head.replace(/^Write as many | as possible\.$/g,'').trim().toLowerCase();
@@ -121,7 +105,6 @@ function localPrompt(id, p, round, index) {
     case 'make-laugh': return {text:'Få motståndaren att skratta inom 60 sekunder. Undvik kroppskontakt och farliga upptåg.'};
     case 'arm-wrestling': return {text:'Bryt arm en mot en vid ett stadigt bord med stöd för armbågarna. Börja samtidigt. Sluta direkt om någon vill avbryta eller får ont.'};
     case 'dance-competition': return {text:'Dansa till den första minuten av låten ' + head.slice(head.indexOf(': ')+2)};
-    case 'no-e-parade': return {text:'Exempel på tillåtna ord som inte räknas i omgången\nKATT → HUND → SOL'};
     case 'guess-with-yes-no': return {text:'HEMLIG SAK\n'+item(body)};
     case 'blind-shape-builder': return {text:'SJU FORMER ATT BESKRIVA\n'+numbered(body,item)};
     case 'odd-clue-out': return {text:`VILKET ORD SKA BORT? · ${p.setCount} GRUPPER\n`+numbered(body,s=>s.split(' · ').map(item).join(' · ')),answer:numbered(p.answer,item)};
@@ -130,6 +113,7 @@ function localPrompt(id, p, round, index) {
 }
 
 export function swedishContent(game,round,content) {
+  if (WORD_DUEL_IDS.has(game.id)) return wordDuelContent(game, round, "sv");
   const rules = swedishRules(game.id,round,content);
   const prompts = game.id === 'rebus' ? SWEDISH_REBUS_PACKS[round.difficulty].prompts :
     content.prompts.map((prompt,i) => ({...prompt,...localPrompt(game.id,prompt,round,i),localizedCard:true}));

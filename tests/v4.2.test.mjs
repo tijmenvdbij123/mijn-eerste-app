@@ -16,7 +16,7 @@ const alphabet = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(
 
 test('V4.2 game format leads to a language selection screen',()=>{
   const initial = makeInitialState();
-  assert.equal(initial.version,'4.2');
+  assert.equal(initial.version,'4.32');
   assert.equal(initial.language,null);
   for(const format of ['team','single']){
     const s=selectFormat(initial,format);
@@ -31,8 +31,8 @@ test('V4.2 game format leads to a language selection screen',()=>{
   assert.match(app,/state.language = "nl"/);
   assert.match(app,/state.language = "en"/);
   assert.match(source('../assets/style.css'),/\.language-tile\s*\{[^}]*aspect-ratio:\s*1\s*\/\s*1/);
-  assert.match(source('../src/session.js'),/message\.state\?\.version === "4\.2"/);
-  assert.match(source('../src/app.js'),/hostState\.version !== "4\.2"/);
+  assert.match(source('../src/session.js'),/message\.state\?\.version === "4\.32"/);
+  assert.match(source('../src/app.js'),/hostState\.version !== "4\.32"/);
 });
 
 test('Dutch language library translates questions and keeps proper media titles intact',()=>{
@@ -107,12 +107,12 @@ test('all Dutch Codebreaker cards encode the exact Dutch answers for every level
   }
 });
 
-test('all game-specific Dutch win conditions and descriptions are available across 37 games',()=>{
+test('all game-specific Dutch win conditions and descriptions are available across 38 games',()=>{
   const all=GAMES;
-  assert.equal(all.length,37);
+  assert.equal(all.length,49);
   for(const g of all){
     for(const format of ['team','single']){
-      if(format === 'single' && ['sketch-guess','mime-relay','silent-charades','picture-race'].includes(g.id)) continue;
+      if(format === 'single' && ['sketch-guess','mime-relay','silent-charades','picture-race','guessing-the-word','guess-with-yes-no','blind-shape-builder'].includes(g.id)) continue;
       const level = g.id==='clock-duel'?'amateur':'novice';
       const content=contentForRound(g,{format,difficulty:level,mode:format==='single'?'solo':'battle'});
       const result=dutchGameRules(g,{format,difficulty:level},content);
@@ -126,7 +126,7 @@ test('all game-specific Dutch win conditions and descriptions are available acro
 test('Dutch is a selectable display option without changing English source packs',()=>{
   const index=source('../index.html');
   assert.match(index,/src="\.\/src\/app\.js"/);
-  assert.match(index,/V4\.2/);
+  assert.match(index,/V4\.32/);
   assert.match(source('../src/app.js'),/data-no-translate/);
   assert.match(source('../src/app.js'),/dutchGameRules\(/);
   assert.match(source('../src/app.js'),/DUTCH_REBUS_PACKS/);

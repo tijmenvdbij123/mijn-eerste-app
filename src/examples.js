@@ -1,3 +1,5 @@
+import { memoryExample } from './packs/text-memory.js';
+import { wordDuelExample } from "./packs/word-duel-examples.js";
 import { SWEDISH_EXAMPLES } from './i18n/sv-examples.js';
 import { guessingTarget } from "./packs/guessing-the-word.js";
 // V4.12: Multilingual worked practice cards. These are illustrative only:
@@ -7,7 +9,7 @@ import { guessingTarget } from "./packs/guessing-the-word.js";
 export const EXAMPLE_GAME_IDS = Object.freeze([
   "rebus", "riddle-round", "last-letter-duel", "category-flood",
   "rhyme-rally", "shopping-basket", "target-number", "missing-numbers", "alphabet-story",
-  "count-to-thirty", "codebreaker", "word-length-staircase", "no-e-parade", "guessing-the-word",
+  "count-to-thirty", "codebreaker", "word-length-staircase", "no-e-parade", "guessing-the-word", "text-memory",
 ]);
 
 const L = {
@@ -67,33 +69,20 @@ const practice = {
     nl: { title: "Raadselronde", intro: "Lees het raadsel goed. Bedenk wat ermee wordt bedoeld. De antwoorden worden na afloop gecontroleerd.", task: "Wat wordt natter naarmate het meer droogt?", answer: "Een handdoek.", why: "Een handdoek droogt andere dingen door water op te nemen en wordt daardoor zelf nat. De echte speelkaart bevat meerdere raadsels. Het vereiste aantal goede antwoorden hangt af van je niveau." },
     da: { title: "Gåderunde", intro: "Læs gåden grundigt, og find ud af, hvad den beskriver. Svarene kontrolleres efter forsøget.", task: "Hvad bliver vådere, jo mere det tørrer?", answer: "Et håndklæde.", why: "Et håndklæde tørrer andre ting ved at suge vand til sig og bliver derfor selv vådt. Det rigtige kort indeholder flere gåder. Det krævede antal rigtige svar afhænger af niveauet." },
   },
-  "no-e-parade": {
-    en: {title: "No-E Parade", intro: "Say a different real word without the letter E on each turn. No repeats. Count the seconds aloud; there is no app timer or game card.",
-      task: "Allowed word chain: SUN → CAT → DOG. What if the next player says TREE? Or repeats CAT?",
-      answer: "SUN ✓ · CAT ✓ · DOG ✓\nTREE ✕ (contains E)\nCAT again ✕ (repeated)",
-      why: "Every valid word must be different and contain no E. A player also fails by not answering within the turn limit. In a duel, the active side scores only if the defender fails first."},
-    nl: {title: "Woorden zonder E", intro: "Noem om de beurt verschillende bestaande woorden zonder de letter E. Herhaal geen woorden. Tel zelf de seconden; er is geen app-timer of speelkaart.",
-      task: "Goede reeks: ZON → KAT → HOND. Wat gebeurt er als de volgende speler BEER zegt? Of KAT herhaalt?",
-      answer: "ZON ✓ · KAT ✓ · HOND ✓\nBEER ✕ (bevat de letter E)\nKAT opnieuw ✕ (al genoemd)",
-      why: "Elk geldig woord is nieuw en bevat geen E. Ook wie niet op tijd antwoordt, valt af. In een duel scoort de actieve kant alleen als de tegenstander als eerste faalt."},
-    da: {title: "Ord uden E", intro: "Sig på skift forskellige rigtige ord uden bogstavet E. Ingen gentagelser. Tæl selv sekunderne; der er hverken app-timer eller spilkort.",
-      task: "Gyldig kæde: SOL → KAT → HUND. Hvad sker der, hvis næste spiller siger HEST? Eller gentager SOL?",
-      answer: "SOL ✓ · KAT ✓ · HUND ✓\nHEST ✕ (indeholder E)\nSOL igen ✕ (er allerede sagt)",
-      why: "Hvert gyldigt ord skal være nyt og må ikke indeholde E. Man taber også ved at svare for sent. I en dyst får den aktive side kun point, hvis modstanderen fejler først."},
-  },
+
   "guessing-the-word": {
-    en: {title: "Guessing the Word", intro: "Only one teammate sees the five pairs below. That player describes each answer without saying the answer, its forbidden clue, or any part of those expressions.",
+    en: {title: "1 minute", intro: "Only one teammate sees the five pairs below. That player describes each answer without saying the answer, its forbidden clue, or any part of those expressions.",
       task: "1. CAT — forbidden: MEOW\n2. TRAIN — forbidden: RAILS\n3. MOON — forbidden: NIGHT\n4. APPLE — forbidden: FRUIT\n5. BOOK — forbidden: PAGES",
       answer: "For CAT, allowed hint: ‘A small pet that purrs and catches mice.’\nNot allowed: ‘It says MEOW’, ‘CAT’, or ‘CATLIKE’.\nA teammate may guess ‘CAT’ aloud.",
-      why: "Start the 150-second timer before opening the live secret card. Teammates guess five targets. If the clue-giver says a forbidden word, the answer or part of either, the team is immediately disqualified. Guess at least {required} of the 5 words."},
-    nl: {title: "Raad het woord (verboden hint)", intro: "Slechts één teamgenoot ziet de vijf woordparen. Die omschrijft de antwoorden zonder het antwoord, de verboden hint of een deel van een van beide te noemen.",
+      why: "Start the 60-second timer before opening the live secret card. Teammates guess five targets. If the clue-giver says a forbidden word, the answer or part of either, the team is immediately disqualified. Guess at least {required} of the 5 words."},
+    nl: {title: "1 minuut", intro: "Slechts één teamgenoot ziet de vijf woordparen. Die omschrijft de antwoorden zonder het antwoord, de verboden hint of een deel van een van beide te noemen.",
       task: "1. KAT — verboden: MIAUW\n2. TREIN — verboden: SPOOR\n3. MAAN — verboden: NACHT\n4. APPEL — verboden: FRUIT\n5. BOEK — verboden: BLADZIJDEN",
       answer: "Voor KAT mag je zeggen: ‘Een huisdier dat spint en muizen vangt.’\nVerboden: ‘Het zegt MIAUW’, ‘KAT’ of ‘KATTEN’.\nEen teamgenoot mag ‘KAT’ wel als antwoord raden.",
-      why: "Start de timer van 150 seconden vóór het openen van de echte geheime speelkaart. De teamgenoten raden vijf woorden. Noemt de omschrijver het antwoord, een verboden hint of een deel daarvan, dan is het team meteen gediskwalificeerd. Raad minstens {required} van de 5 woorden."},
-    da: {title: "Gæt ordet (forbudt ledetråd)", intro: "Kun én spiller på holdet ser de fem ordpar. Spilleren beskriver svarene uden at sige selve svaret, det forbudte ord eller dele af nogen af dem.",
+      why: "Start de timer van 60 seconden vóór het openen van de echte geheime speelkaart. De teamgenoten raden vijf woorden. Noemt de omschrijver het antwoord, een verboden hint of een deel daarvan, dan is het team meteen gediskwalificeerd. Raad minstens {required} van de 5 woorden."},
+    da: {title: "1 minut", intro: "Kun én spiller på holdet ser de fem ordpar. Spilleren beskriver svarene uden at sige selve svaret, det forbudte ord eller dele af nogen af dem.",
       task: "1. KAT — forbudt: MJAV\n2. TOG — forbudt: SKINNER\n3. MÅNE — forbudt: NAT\n4. ÆBLE — forbudt: FRUGT\n5. BOG — forbudt: SIDER",
       answer: "For KAT er dette tilladt: ‘Et kæledyr, der spinder og fanger mus.’\nForbudt: ‘Det siger MJAV’, ‘KAT’ eller ‘KATTE’.\nEn holdkammerat må gerne gætte ‘KAT’ højt.",
-      why: "Start timeren på 150 sekunder, før det rigtige hemmelige kort åbnes. Holdkammeraterne gætter fem ord. Hvis den, der beskriver, siger svaret, det forbudte ord eller en del deraf, diskvalificeres holdet straks. Gæt mindst {required} af de 5 ord."},
+      why: "Start timeren på 60 sekunder, før det rigtige hemmelige kort åbnes. Holdkammeraterne gætter fem ord. Hvis den, der beskriver, siger svaret, det forbudte ord eller en del deraf, diskvalificeres holdet straks. Gæt mindst {required} af de 5 ord."},
   },
   "word-length-staircase": {
     en: {
@@ -118,21 +107,13 @@ const practice = {
       why: "Hvert ord har præcis det krævede antal bogstaver. Derefter starter I ved 3 igen. Hvis modstanderen først siger et ord med forkert længde, bruger et egennavn eller ikke svarer inden for fem sekunder, får den aktive side ét point. Hvis den aktive side fejler først, får ingen point.",
     },
   },
-  "last-letter-duel": {
-    en: { title: "Last-Letter Duel", intro: "Say a fresh word beginning with the LAST letter of the previous word. Take turns; you have five seconds each.", task: "Starting word: CAT. What could the next three players say?", answer: "CAT → TREE → EGG → GOAT", why: "CAT ends in T, so TREE begins with T. TREE ends in E, so EGG begins with E. EGG ends in G, so GOAT begins with G. No repeated words. The active side scores only if an opponent fails first." },
-    nl: { title: "Laatsteletterduel", intro: "Noem telkens een nieuw woord dat begint met de LAATSTE letter van het vorige woord. Je hebt vijf seconden per beurt.", task: "Beginwoord: KAT. Welke drie woorden kunnen daarna volgen?", answer: "KAT → TIJGER → ROOS → SLANG", why: "KAT eindigt op T, dus TIJGER begint met T. TIJGER eindigt op R, dus ROOS begint met R. ROOS eindigt op S, dus SLANG begint met S. Herhaal geen woorden. De actieve kant scoort alleen als de tegenstander als eerste faalt." },
-    da: { title: "Sidste bogstav-duel", intro: "Sig et nyt ord, der begynder med det SIDSTE bogstav i det forrige ord. Skift tur, og svar inden fem sekunder.", task: "Startord: KAT. Hvilke tre ord kan følge efter?", answer: "KAT → TRÆ → ÆBLE → ELEFANT", why: "KAT slutter på T, så TRÆ begynder med T. TRÆ slutter på Æ, så ÆBLE begynder med Æ. ÆBLE slutter på E, så ELEFANT begynder med E. Ord må ikke gentages. Den aktive side får kun point, hvis modstanderen fejler først." },
-  },
+
   "category-flood": {
     en: {title: "Category Flood",intro: "Name or write different valid things from the category. No repeats.",task: "Category: ANIMALS",answer: "Dog, cat, horse, cow, sheep, pig, duck, fish, lion, bear",why: "Each animal counts once. The real card decides your category; a solo/cooperative round has a set target, while a 1v1 round is won by listing more valid items than the opponent."},
     nl: {title: "Categorieënrace",intro: "Noem of schrijf verschillende geldige antwoorden uit een categorie. Herhaal geen antwoorden.",task: "Categorie: DIEREN",answer: "Hond, kat, paard, koe, schaap, varken, eend, vis, leeuw, beer",why: "Elk dier telt één keer. De echte speelkaart bepaalt de categorie. Bij een individuele of gezamenlijke opdracht moet je een vastgesteld aantal halen; bij een 1-tegen-1-duel wint degene met de meeste geldige antwoorden."},
     da: {title: "Kategoriræs",intro: "Nævn eller skriv forskellige gyldige ting fra kategorien. Ingen gentagelser.",task: "Kategori: DYR",answer: "Hund, kat, hest, ko, får, gris, and, fisk, løve, bjørn",why: "Hvert dyr tæller én gang. Det rigtige kort angiver kategorien. I en solo- eller samarbejdsrunde skal I nå et bestemt antal, mens flest gyldige svar vinder en 1-mod-1-dyst."},
   },
-  "rhyme-rally": {
-    en: {title: "Rhyme Rally",intro: "Say a new word that rhymes with the word on the card. Take turns, five seconds per reply, without repeats.",task: "Starting word: CAT",answer: "HAT → BAT → MAT",why: "CAT, HAT, BAT and MAT share the same ending sound. The active team/player scores only if the defending side fails first. Near-rhymes are allowed only at levels where the rules permit them."},
-    nl: {title: "Rijmwedstrijd",intro: "Noem om de beurt een nieuw woord dat rijmt op het woord op de speelkaart. Je krijgt vijf seconden en mag geen woorden herhalen.",task: "Beginwoord: KAT",answer: "MAT → ZAT → PLAT",why: "KAT, MAT, ZAT en PLAT hebben dezelfde eindklank. De actieve speler of het actieve team scoort alleen als de tegenstander als eerste faalt. Bijna-rijm is alleen toegestaan als de regels van het niveau dat aangeven."},
-    da: {title: "Rimduel",intro: "Sig på skift et nyt ord, der rimer på ordet på kortet. I har fem sekunder til hvert svar, og ordene må ikke gentages.",task: "Startord: HAT",answer: "KAT → SKAT → GLAT",why: "HAT, KAT, SKAT og GLAT har samme slutlyd. Den aktive spiller eller det aktive hold får kun point, hvis modstanderen fejler først. Næsten-rim er kun tilladt, hvis niveauets regler siger det."},
-  },
+
   "shopping-basket": {
     en: {title: "Shopping Basket",intro: "Repeat ALL earlier shopping items in the right order, then add ONE new item. Take turns.",task: "The card starts with APPLE. What do the first three turns sound like?",answer: "A: Apple, milk.\nB: Apple, milk, bread.\nA: Apple, milk, bread, cheese.",why: "The opening item, APPLE, stays first. Every turn repeats the full list and adds exactly one new item. Forgetting an item, changing the order, or repeating a new item loses."},
     nl: {title: "Boodschappenmandje",intro: "Herhaal ALLE eerdere boodschappen in de juiste volgorde en voeg telkens ÉÉN nieuw artikel toe.",task: "De speelkaart begint met APPEL. Hoe kunnen de eerste drie beurten klinken?",answer: "A: Appel, melk.\nB: Appel, melk, brood.\nA: Appel, melk, brood, kaas.",why: "Het beginartikel, APPEL, blijft vooraan staan. Elke speler herhaalt de hele lijst en voegt precies één nieuw artikel toe. Iets vergeten, de volgorde veranderen of een artikel dubbel toevoegen betekent verlies."},
@@ -184,6 +165,9 @@ const practice = {
 };
 
 export function workedExample(gameId, language = "en", context = {}) {
+  if (gameId === "text-memory") return memoryExample(context.difficulty, language);
+  const wordExample = wordDuelExample(gameId, language, context);
+  if (wordExample) return wordExample;
   const entries = practice[gameId];
   if (!entries) return null;
   const p = language === 'sv' ? SWEDISH_EXAMPLES[gameId] : entries[language] || entries.en;

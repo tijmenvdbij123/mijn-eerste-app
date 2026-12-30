@@ -1,3 +1,5 @@
+import { oneMinuteRules, yesNoRules } from './guessing-games.js';
+import { simonSaysCopy } from "./simon-says.js";
 import { DANCE_SONGS } from "./packs/dance-songs.js";
 // A small, editable launch set. New minigames can be added as objects here.
 // Modes: coop = active teammates collaborate; duel = one selected player per side;
@@ -235,6 +237,13 @@ export const GAMES = [
     prompts: [],
   },
   {
+    id: "simon-says", category: "party-challenges", mode: "solo", noGameCard: true,
+    name: "Simon Says", duration: 120, equipment: "No extra equipment",
+    description: simonSaysCopy("en").description,
+    win: simonSaysCopy("en").win,
+    prompts: [{ text: "" }],
+  },
+  {
     id: "arm-wrestling", category: "party-challenges", mode: "duel", noGameCard: true, clock: "none",
     name: "Arm Wrestling", equipment: "Stable table; clear space",
     description: "Always 1v1. NO clock. Two willing players sit opposite one another, elbows supported on a stable table and hands clasped. Start together and carefully bring the opponent's hand down. Never jerk or twist; stop immediately if someone feels pain or wants to stop. Anyone may opt out; select another game instead.",
@@ -258,10 +267,10 @@ export const GAMES = [
     prompts: [],
   },
   {
-    id: "no-e-parade", category: "words", mode: "coop", modeVariants: ["coop", "solo", "duel", "battle"],
+    id: "no-e-parade", category: "words", mode: "battle", modeVariants: ["duel", "battle"],
     clock: "none", noGameCard: true, name: "No-E Parade", equipment: "No extra equipment",
-    description: "Take turns saying different words without E. Count the allowed seconds for each turn; a repeat, an E or a missed turn loses.",
-    win: "Only the active side earns a point when it meets the challenge or wins the duel.",
+    description: "Alternate sides naming different words in the displayed category without E. Beginner, Novice and Amateur get ten seconds per turn; higher levels get five. The first invalid, repeated or late answer loses.",
+    win: "Only the active side earns one point if the defending side fails first.",
     prompts: [{ text: "" }], // No live card; the help icon provides a separate worked example
   },
   {
@@ -285,25 +294,25 @@ export const GAMES = [
   },
   {
     id: "guessing-the-word", category: "words", mode: "coop",
-    name: "Guessing the Word", equipment: "Secret word card; no extra equipment",
-    duration: 150, requiresTimerBeforeReveal: true,
-    description: "Start the 150-second timer BEFORE revealing the secret card. Choose one teammate to describe the five words or names, one at a time. Only this player sees the card. Each answer has a forbidden clue. The clue-giver may NOT say the target, the forbidden clue, or ANY PART of either expression. Guessers may say their guesses, including the target word.",
-    win: "If the clue-giver says a target, a forbidden clue or any part of either, this immediately disqualifies the team. No point is awarded.",
+    name: "1 minute", equipment: "Secret word card; no extra equipment",
+    duration: 60, requiresTimerBeforeReveal: true,
+    description: oneMinuteRules("en")[0],
+    win: oneMinuteRules("en")[1],
     prompts: [], // Per-level, four-language packs live in packs/guessing-the-word.js.
   },
   {
     id: "guess-with-yes-no", category: "words", mode: "coop",
     name: "Guess with Yes and No", equipment: "Secret text card; no extra equipment",
-    duration: 150, requiresTimerBeforeReveal: true,
-    description: "Start the 150-second timer BEFORE opening the secret card. ONE teammate looks at the secret thing; the other teammate(s) ask questions. The person with the card may answer ONLY YES or NO, without giving hints. Guess the thing within 150 seconds. Keep the card hidden from the guessers.",
-    win: "The active team earns one point if the other teammate(s) guess the secret thing before 150 seconds run out. No defending team participates.",
+    duration: 180, requiresTimerBeforeReveal: true,
+    description: yesNoRules("en")[0],
+    win: yesNoRules("en")[1],
     prompts: [],
   },
   {
     id: "odd-clue-out", category: "words", mode: "coop",
     name: "Odd Clue Out", equipment: "Text card; no extra equipment",
     duration: 150, requiresTimerBeforeReveal: true,
-    description: "Start the 150-second timer before opening the text card. Find the ONE unrelated word in each set of five: four words belong together and one does not. Work together and check your answers when time is up.",
+    description: "Start the 150-second timer before opening the text card. Find the word that falls outside the specific category shared by the other four. All five may belong to the same broader subject. Work together and check your answers when time is up.",
     win: "Beginner: at least 2 of 3 sets correct. Novice: 3 of 4. Each higher level adds one set and one required correct answer (up to 9 of 10 at Grandmaster).",
     prompts: [],
   },
@@ -333,8 +342,8 @@ export const GAMES = [
     },
     prompts: [],
   },
-  {id:"animal-sounds", category:"memory", mode:"coop", name:"Guess the Animal Sounds", equipment:"No extra equipment", duration:150, requiresTimerBeforeReveal:true, description:"Listen to five animal sounds and identify the animals.", win:"Get the required number of animal sounds right.", prompts:[]},
-  {id:"text-memory", category:"memory", mode:"coop", name:"Text Memory", equipment:"No extra equipment", defaultStyle:"normal", description:"Read a story, then answer three questions from memory.", win:"Meet the level target.", prompts:[]},
+  {id:"animal-sounds", category:"memory", mode:"coop", name:"Guess the Animal Sound", equipment:"No extra equipment", duration:150, requiresTimerBeforeReveal:true, description:"Listen to five animal calls and name the animals.", win:"Get the required number of animal sounds right.", prompts:[]},
+  {id:"text-memory", category:"memory", mode:"coop", name:"Text Memory", equipment:"No extra equipment", defaultStyle:"normal", description:"Read a story, then answer questions from memory. You may get one wrong.", win:"Meet the level target.", prompts:[]},
 ];
 
 // Difficulty is selected by the players when a game card opens. Empty medium

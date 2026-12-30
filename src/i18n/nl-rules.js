@@ -1,7 +1,9 @@
+import { oneMinuteRules, yesNoRules } from '../guessing-games.js';
+import { simonSaysCopy } from "../simon-says.js";
 import { animalSoundRules } from "../packs/animal-sounds.js";
 import { memoryRules } from "../packs/text-memory.js";
 import { guessingTarget } from '../packs/guessing-the-word.js';
-import { noESettings } from "../packs/no-e-parade.js";
+import { wordDuelContent, WORD_DUEL_IDS } from "../packs/word-duels.js";
 /** Fluent, hand-edited Dutch rule copy for every playable V4.2 minigame.
  * Keep the English rules, pack data and scoring state unchanged. */
 const RANKS = ['beginner','novice','amateur','intermediate','competent','skilled','advanced','grandmaster'];
@@ -9,6 +11,11 @@ const COUNT_DOWN = [3,4,5,6,7,8,10,12];
 const STORY_END = ['D','D','D','F','F','J','T','Z'];
 const STORY_COUNT = [4,4,4,6,6,10,20,26];
 export function dutchGameRules(game, round, content) {
+ if (WORD_DUEL_IDS.has(game.id)) return wordDuelContent(game, round, "nl");
+ if (game.id === "simon-says") {
+   const { description, win } = simonSaysCopy("nl");
+   return { ...content, description, win };
+ }
  if(game.id==="animal-sounds"){const [description,win]=animalSoundRules(round.difficulty,"nl",round.format==="single");return {...content,description,win};}
  if(game.id==="text-memory"){const [description,win]=memoryRules(round.difficulty,"nl",round.format==="single");return {...content,description,win};}
   const idx=Math.max(0,RANKS.indexOf(round.difficulty));
@@ -33,24 +40,6 @@ export function dutchGameRules(game, round, content) {
         d.description=`Start de timer van 150 seconden voordat je de speelkaart opent. Noem samen ${categories} verschillende woorden uit de categorie. Een speler van een ander team telt de goede antwoorden en controleert op dubbelen.`;
         d.win=`Het actieve team verdient één punt met ${categories} verschillende goede antwoorden binnen 150 seconden.`;
       }break;
-    case 'no-e-parade': {
-      const {target,seconds}=noESettings(round.difficulty);
-      const tijd=`${seconds} seconden`;
-      if(round.mode==='coop'){
-        d.description=`Noem om de beurt een NIEUW woord zonder de letter E. Maak een foutloze reeks van ${target} woorden. Tel per beurt ${tijd}.`;
-        d.win=`Het actieve team verdient een punt met ${target} verschillende geldige woorden achter elkaar. Eén fout verbreekt de reeks.`;
-      }else if(round.mode==='solo'){
-        d.description=`Noem zelf ${target} VERSCHILLENDE woorden zonder E, achter elkaar. Tel per woord ${tijd}. Geen fouten.`;
-        d.win=`${soloFormat?'De actieve speler':'Het actieve team'} verdient een punt met ${target} geldige woorden achter elkaar zonder fouten.`;
-      }else if(round.mode==='duel'){
-        d.description=`1-tegen-1: Noem om de beurt een NIEUW woord zonder E. Tel ${tijd} per beurt. Een herhaling, een E of geen woord binnen de tijd betekent verlies.`;
-        d.win=`${active.charAt(0).toUpperCase()+active.slice(1)} verdient alleen een punt als de tegenstander als eerste afvalt.`;
-      }else{
-        d.description=`2-tegen-2: Wissel af tussen beide teams; alle vier spelers komen om de beurt aan bod. Noem een NIEUW woord zonder E. Tel ${tijd} per beurt. De eerste ploeg die faalt, verliest.`;
-        d.win='Het actieve team verdient alleen een punt als het verdedigende team als eerste faalt.';
-      }
-      break;
-    }
     case 'paper-plane-flight':
       d.description = soloFormat
         ? '1-tegen-1. Vouw allebei een papieren vliegtuig. Start de timer van 150 seconden. Vouw en vlieg binnen die tijd. Gooi vanaf dezelfde lijn en vergelijk hoe ver de vliegtuigjes vliegen.'
@@ -65,13 +54,11 @@ export function dutchGameRules(game, round, content) {
         : '1-tegen-1. De actieve speler begint met een woord van 3 letters. Zeg om de beurt een woord van 4, 5, 6, 7, 8 en 9 letters. Begin daarna opnieuw bij 3. Gebruik geen namen van personen, plaatsen of merken. Je hebt 5 seconden per beurt.';
       d.win = `${active.charAt(0).toUpperCase()+active.slice(1)} verdient alleen een punt als de tegenstander als eerste een woord met het verkeerde aantal letters of een naam noemt, of niet binnen 5 seconden antwoordt. Fout van de actieve kant: geen punt.`;
       break;
-    case 'guess-with-yes-no':
-      d.description='Start de timer van 150 seconden VOORDAT je de geheime speelkaart opent. Eén teamgenoot bekijkt het geheime voorwerp of begrip. De andere teamgenoot of teamgenoten stellen vragen waarop alleen met JA of NEE mag worden geantwoord. Geen extra hints. De raders mogen de kaart niet zien.';
-      d.win='Het actieve team verdient één punt als de raders het geheime voorwerp of begrip binnen 150 seconden goed raden. Er is geen tegenstander.';
-      break;
+    case 'guess-with-yes-no': [d.description,d.win]=yesNoRules('nl'); break;
     case 'odd-clue-out': {
       const sets=idx+3,correct=sets-1;
       d.description=soloFormat?`Solouitdaging. Start de timer van 150 seconden voordat je de tekstkaart opent. Zoek in elk van de ${sets} reeksen het ene woord dat niet bij de andere vier hoort. Werk zelfstandig.`:`Start de timer van 150 seconden voordat je de tekstkaart opent. Zoek samen in elk van de ${sets} reeksen het ene woord dat niet bij de andere vier hoort.`;
+      d.description += " Zoek de specifieke categorie die precies vier woorden delen. Alle vijf kunnen bij hetzelfde brede onderwerp passen.";
       d.win=`${soloFormat?'De actieve speler':'Het actieve team'} verdient een punt met minstens ${correct} van de ${sets} reeksen goed binnen 150 seconden. Er is geen duel.`;
       break;
     }
@@ -79,12 +66,7 @@ export function dutchGameRules(game, round, content) {
       d.description='Start de timer van 150 seconden voordat je de tekstkaart opent. Eén teamgenoot leest zeven vormen op het scherm en geeft mondeling aanwijzingen. Eén andere teamgenoot tekent de vormen op papier met de OGEN DICHT. De tekenaar houdt de ogen gesloten tot de tijd om is. De voorlezer raakt het papier niet aan.';
       d.win='Het actieve team verdient één punt als binnen 150 seconden minstens vijf van de zeven getekende vormen herkenbaar zijn. Er is geen tegenstander.';
       break;
-    case 'guessing-the-word': {
-      const required = guessingTarget(round.difficulty);
-      d.description='Start de timer van 150 seconden VOORDAT je de geheime speelkaart opent. Alleen de omschrijver mag de kaart zien. Die omschrijft de vijf woorden of namen één voor één. Bij elk antwoord staat een verboden hint. De omschrijver mag het antwoord en de verboden hint niet noemen, ook niet gedeeltelijk. De raders mogen het antwoord natuurlijk wél noemen.';
-      d.win=`Raad binnen 150 seconden minstens ${required} van de 5 woorden. Noemt de omschrijver het antwoord, de verboden hint of een deel van een van beide? Dan is het team direct gediskwalificeerd en krijgt het geen punt.`;
-      break;
-    }
+    case 'guessing-the-word': [d.description,d.win]=oneMinuteRules('nl'); break;
     case 'dictionary-definitions':
       if (soloFormat && isOpponent) {
         d.description='1-tegen-1. Start de timer van 150 seconden voordat je de speelkaart opent. Beide spelers lezen vijf woordenboekdefinities en schrijven afzonderlijk het juiste woord op. Klaar? Beëindig de poging om de antwoorden te tonen.';
@@ -100,13 +82,6 @@ export function dutchGameRules(game, round, content) {
         d.win='Het actieve team verdient een punt met minstens vier van de vijf woorden goed.';
       }
       break;
-    case 'last-letter-duel':
-      d.description=soloFormat||round.mode==='duel'?'1-tegen-1, zonder hoofdtimer. Begin met het woord op de speelkaart. Zeg om de beurt een nieuw woord dat begint met de laatste letter van het vorige woord. Je hebt vijf seconden per beurt.':'Teamstrijd, zonder klok. Ga met alle spelers van beide teams in een kring zitten. Begin met het woord op de speelkaart en speel met de klok mee. Ieder woord moet beginnen met de laatste letter van het vorige woord. Elke speler heeft vijf seconden om te antwoorden.';
-      d.win=`${active.charAt(0).toUpperCase()+active.slice(1)} scoort alleen als de tegenstander als eerste geen geldig nieuw woord weet, te laat is of een woord herhaalt.`;break;
-    case 'rhyme-rally':
-      d.description=soloFormat?'1-tegen-1, zonder hoofdtimer. Begin met het woord op de speelkaart. De actieve speler noemt eerst een ander rijmwoord. Noem daarna om de beurt een nieuw rijmwoord. Je hebt vijf seconden per antwoord; herhalen mag niet.':'Geen hoofdtimer. Begin met het woord op de speelkaart. Een speler van het actieve team noemt als eerste een ander rijmwoord. Ga daarna met de klok mee langs alle spelers van beide teams. Iedereen heeft vijf seconden per antwoord.';
-      d.description+=idx<4?' Bijna-rijmwoorden (bijna-rijm, halfrijm en klinkerrijm) zijn ook toegestaan.':' Alleen zuiver eindrijm telt mee.';
-      d.win=`${active.charAt(0).toUpperCase()+active.slice(1)} scoort wanneer de tegenstander als eerste geen geldig rijmwoord kan noemen, te laat is of een woord herhaalt.`;break;
     case 'team-trivia':
       d.description=soloFormat?'Soloversie. Beantwoord zelf vijf vragen op jouw niveau. Teamgenoten mogen niet helpen. Schrijf één antwoord per vraag en controleer ze na afloop.':'Werk samen aan vijf vragen op het niveau van jullie team. Overleg en schrijf één antwoord per vraag. Er is geen tegenstander in deze ronde.';
       d.win=soloFormat?'Beantwoord minstens 3 van de 5 vragen goed om het punt te verdienen.':'Beantwoord minstens 4 van de 5 vragen goed om het punt te verdienen.';break;

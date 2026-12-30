@@ -625,3 +625,6 @@ input:not([type="checkbox"]):focus, select:focus { border-color: var(--mint); }
 .animal-audio-status { color: #ffce9d; font-size: .9rem; }
 .animal-audio-status:empty { display: none; }
 .animal-audio-credits { display: inline-block; font-size: .8rem; margin-top: .75rem; color: inherit; text-decoration: underline; }
+
+/* V4.30: optional hints remain separate from the secret card. */
+.yes-no-hints{margin:1rem 0;padding:1rem;border:1px solid #ccd2d8;border-radius:1rem}.yes-no-hints h3{margin-top:0}.yes-no-hints li{margin:.5rem 0}

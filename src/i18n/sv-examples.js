@@ -95,6 +95,6 @@ export const SWEDISH_EXAMPLES = {
     "intro": "Bara den som förklarar får se kortet. Först står svaret, sedan ordet som inte får användas.",
     "task": "1. Cykel – hjul\n2. Banan – gul\n3. Måne – natt\n4. Paris – Frankrike\n5. Piano – tangenter",
     "answer": "✓ Tillåtet – ”Du trampar på pedalerna för att ta dig fram.”\n✕ Förbjudet – ”Det är ett fordon med två hjul.” Du använde det förbjudna ordet ”hjul”.\nLagkamraterna får gissa ”cykel” högt.",
-    "why": "Den som förklarar får varken säga ”cykel”, ”hjul” eller delar av orden. Även ”cykelväg” diskvalificerar laget. Starta timern innan ni öppnar spelkortet. Gissa rätt på minst {required} av 5 ord inom 150 sekunder."
+    "why": "Den som förklarar får varken säga ”cykel”, ”hjul” eller delar av orden. Även ”cykelväg” diskvalificerar laget. Starta timern innan ni öppnar spelkortet. Gissa rätt på minst {required} av 5 ord inom 60 sekunder."
   }
 };

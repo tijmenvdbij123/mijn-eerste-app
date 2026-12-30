@@ -1,10 +1,10 @@
 // Live host/guest spectator sessions over PeerJS.
-// V4.26: retransmit state snapshots and let guests request the latest state.
+// V4.32: retransmit state snapshots and let guests request the latest state.
 // A missed transition is corrected automatically, including when a phone wakes.
 // The host remains the only authority for gameplay and scoring.
-// The V4.26 card indexes and display languages require matching devices.
+// The V4.32 card indexes and display languages require matching devices.
 // Isolate PeerJS sessions so older, cached devices cannot receive unknown games.
-const PREFIX = 'living-room-battles-426-';
+const PREFIX = 'living-room-battles-432-animal-cards-';
 const ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 export const MAX_DEVICES = 5; // host + 4 guests
 export const SESSION_SYNC_MS = 2000;
@@ -157,7 +157,7 @@ export class SessionLink {
         this.rejected = true;
         this.status(message.message || 'The host rejected this connection.');
         conn.close();
-      } else if (message?.type === 'state' && message.state?.version === "4.26") {
+      } else if (message?.type === 'state' && message.state?.version === "4.32") {
         const revision = Number.isSafeInteger(message.revision) ? message.revision : 0;
         if (revision < this.lastReceivedRevision) return;
         // An unchanged card still confirms the host is online. Refresh the
@@ -166,9 +166,9 @@ export class SessionLink {
         if (revision === this.lastReceivedRevision) return;
         this.lastReceivedRevision = revision;
         this.onState(message.state);
-      } else if (message?.type === 'state' && message.state?.version && message.state.version !== "4.26") {
+      } else if (message?.type === 'state' && message.state?.version && message.state.version !== "4.32") {
         this.rejected = true;
-        this.status('Different website versions detected. Update every device to V4.26, then rejoin.');
+        this.status('Different website versions detected. Update every device to V4.32, then rejoin.');
         conn.close();
       }
     });

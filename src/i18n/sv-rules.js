@@ -1,12 +1,19 @@
+import { oneMinuteRules, yesNoRules } from '../guessing-games.js';
+import { simonSaysCopy } from "../simon-says.js";
 import { animalSoundRules } from "../packs/animal-sounds.js";
 import { memoryRules } from "../packs/text-memory.js";
 import { CARD_TEXT } from './sv-cards.js';
 import { levelIndex } from '../levels.js';
 import { guessingTarget } from '../packs/guessing-the-word.js';
-import { noESettings } from '../packs/no-e-parade.js';
+import { wordDuelContent, WORD_DUEL_IDS } from '../packs/word-duels.js';
 
 // The round carries the chosen mode and difficulty, including any manual override.
 export function swedishRules(id, round, content) {
+ if (WORD_DUEL_IDS.has(id)) return wordDuelContent(id, round, "sv");
+ if (id === "simon-says") {
+   const { description, win } = simonSaysCopy("sv");
+   return { description, win };
+ }
  if(id==="animal-sounds"){const [description,win]=animalSoundRules(round.difficulty,"sv",round.format==="single");return {description,win};}
  if(id==="text-memory"){const [description,win]=memoryRules(round.difficulty,"sv",round.format==="single");return {description,win};}
   const {difficulty, mode} = round;
@@ -35,9 +42,6 @@ export function swedishRules(id, round, content) {
         : rule(timer + work + `Nämn ${solo ? 'eller skriv ' : ''}${n} olika saker i kategorin. Låt någon som inte deltar kontrollera svaren.` +
           (i < 2 ? ' Exemplet på kortet räknas som ett svar.' : ''), `Ge ${n} olika giltiga svar inom 150 sekunder.`);
     }
-    case 'last-letter-duel': return rule(`Utgå från ordet på kortet. ${order} Säg ett nytt ord som börjar på sista bokstaven i föregående ord. Ni har fem sekunder var. Inga upprepningar.`, fails);
-    case 'rhyme-rally': return rule(`${order} Säg ett nytt ord som rimmar på ordet på kortet. Ni har fem sekunder var. Inga upprepningar. ` +
-        (i < 4 ? 'Även halvrim går bra, till exempel sol och bok.' : 'Bara fullrim räknas, till exempel sol och stol.'), fails);
     case 'team-trivia': return rule(ready + (single ? 'Svara på egen hand. ' : 'Diskutera frågorna i laget. ') + 'Skriv ner ett svar på var och en av de fem frågorna. Kontrollera svaren mot facit efteråt.', need(single ? 3 : 4,5));
     case 'quickfire-facts': return rule(ready + (solo ? 'Svara på sex frågor utan hjälp.' : 'Svara på sex frågor var utan hjälp. Var och en får frågor på sin nivå.'),
         need(single ? 3 : 4,6) + (versus ? ' Dessutom krävs fler rätt än motståndaren.' : ''));
@@ -96,20 +100,13 @@ export function swedishRules(id, round, content) {
       const n = first.answer.split('\n').length;
       return rule(timer + work + 'Lös gåtorna. Låt någon annan kontrollera svaren efteråt.',need(n-1,n));
     }
-    case 'no-e-parade': {
-      const {seconds,target} = noESettings(difficulty);
-      return rule((solo ? 'Spela på egen hand.' : mode === 'coop' ? 'Turas om i laget.' : mode === 'battle' ? 'Spela två mot två. Lagen turas om och de två i varje lag svarar varannan gång.' : 'Turas om, en mot en.') +
-        ` Säg ett nytt ord utan bokstaven E varje gång. Inga upprepningar. Räkna ${seconds} sekunder per ord.`,
-        versus ? fails : `Säg ${target} olika giltiga ord i följd utan misstag.`);
-    }
     case 'paper-plane-flight': return rule('Starta timern. Alla som deltar viker var sitt pappersflygplan på 150 sekunder. Kasta sedan från samma linje och jämför hur långt planen flyger.',
       (single ? 'Den aktiva spelarens plan' : 'Ett av det aktiva lagets plan') + ' måste flyga längst. Oavgjort ger ingen poäng.');
     case 'word-length-staircase': return rule((group ? 'Spela två mot två. Lagen turas om och de två i varje lag svarar varannan gång. Det aktiva laget' : 'Den aktiva spelaren') +
       ' börjar med ett ord på tre bokstäver. Turas om och öka längden med en bokstav i taget upp till nio. Börja sedan om på tre. Inga namn. Fem sekunder per ord.', fails);
-    case 'guessing-the-word': return rule(timer + 'Bara den som förklarar får se kortet. Beskriv ett ord eller namn i taget. Vid varje svar står ett förbjudet ord. Lagkamraterna får gissa högt och säga själva svaret.',
-      `Gissa rätt på minst ${guessingTarget(difficulty)} av 5 ord inom 150 sekunder. Om den som förklarar säger svaret, det förbjudna ordet eller delar av något av orden diskvalificeras laget direkt och får ingen poäng.`);
-    case 'guess-with-yes-no': return rule(timer + 'Bara en i laget får se vad som står på kortet. De andra ställer frågor och försöker gissa vad det är. Den som ser kortet får bara svara ja eller nej.', 'Laget får poäng om någon av dem som gissar kommer på rätt svar inom 150 sekunder.');
-    case 'odd-clue-out': return rule(timer + work + 'I varje grupp hör fyra ord ihop. Vilket av de fem orden ska bort?', `Hitta rätt ord i minst ${first.requiredCorrect} av ${first.setCount} grupper inom 150 sekunder.`);
+    case 'guessing-the-word': return rule(...oneMinuteRules('sv'));
+    case 'guess-with-yes-no': return rule(...yesNoRules('sv'));
+    case 'odd-clue-out': return rule(timer + work + 'I varje grupp hör exakt fyra ord till samma specifika kategori. Alla fem kan ha samma övergripande ämne. Vilket ord ska bort?', `Hitta rätt ord i minst ${first.requiredCorrect} av ${first.setCount} grupper inom 150 sekunder.`);
     case 'blind-shape-builder': return rule(timer + 'En i laget läser listan med sju former och beskriver dem utan att röra pennan eller pappret. En lagkamrat ritar på papper och blundar hela tiden. Öppna ögonen först när tiden är ute.', 'Minst fem av de sju formerna ska gå att känna igen efter 150 sekunder.');
     case 'dictionary-definitions': {
       const who = versus ? (single ? 'Spela en mot en. ' : 'Spela två mot två. En eventuell tredje lagkamrat står över. ') : work;

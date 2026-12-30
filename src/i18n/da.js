@@ -14,7 +14,12 @@ import { REVIEWED_DANISH_DRAW_ITEMS, REVIEWED_DANISH_DRAW_THEMES } from './da-re
 const REVIEWED_DANISH_SENTENCES = new Set([...Object.values(REVIEWED_DANISH_TOPIC_QUESTIONS), ...Object.values(REVIEWED_DANISH_CLASSIC_QUESTIONS), ...Object.values(REVIEWED_DANISH_ANSWERS), ...Object.values(REVIEWED_DANISH_DESCRIPTIONS)]);
 
 const UI = {
+  "Simon Says": "Simon siger",
+  "1 minute": "1 minut",
+  "Guess the Animal Sound": "Gæt dyrelyden",
   "Guess the Animal Sounds": "Gæt dyrelydene",
+  "Listen to five animal calls and name the animals.": "Lyt til fem dyrelyde, og gæt hvilke dyr du hører.",
+  "Get the required number of animal sounds right.": "Gæt det krævede antal dyr rigtigt.",
   "Text Memory": "Teksthukommelse",
  'Guess with Yes and No':'Gæt med ja og nej',
  'Odd Clue Out':'Find ordet der ikke passer',
@@ -22,8 +27,8 @@ const UI = {
  'Secret text card; no extra equipment':'Hemmeligt tekstkort; intet ekstra udstyr',
  'Text card; no extra equipment':'Tekstkort; intet ekstra udstyr',
  'Text card, paper and pen or pencil':'Tekstkort, papir og kuglepen eller blyant',
- '48 minigames':'48 minispil',
- '2–6 teams, each with 2 or 3 players. Work together or face another team in 48 living-room minigames.':'2–6 hold med 2 eller 3 spillere på hvert hold. Samarbejd eller dyst mod et andet hold i 48 stuespil.',
+ '49 minigames':'49 minispil',
+ '2–6 teams, each with 2 or 3 players. Work together or face another team in 49 living-room minigames.':'2–6 hold med 2 eller 3 spillere på hvert hold. Samarbejd eller dyst mod et andet hold i 49 stuespil.',
 
  'Word Length Staircase':'Ordtrappe',
  'Guessing the Word':'Gæt ordet (forbudt ledetråd)',
@@ -1528,7 +1533,7 @@ export function danish(value){
  return raw.split('\n').map(translateLine).join('\n');
 }
 export function translateDanishPage(document,language){const isDanish=language==='da';if(!isDanish)return;
- if(document.documentElement)document.documentElement.lang='da';document.title='Living Room Battles V4.26 — Spilaften';
+ if(document.documentElement)document.documentElement.lang='da';document.title='Living Room Battles V4.32 — Spilaften';
  const walker=document.createTreeWalker(document.body,document.defaultView?.NodeFilter?.SHOW_TEXT??4);const nodes=[];let node;
  while((node=walker.nextNode())){const parent=node.parentElement;if(!parent||parent.closest('script,style,textarea,code,[data-no-translate]'))continue;if(node.nodeValue?.trim())nodes.push(node);}
  for(const n of nodes)n.nodeValue=danish(n.nodeValue);

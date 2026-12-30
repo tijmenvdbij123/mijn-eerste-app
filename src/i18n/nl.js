@@ -17,7 +17,12 @@ const REVIEWED_DUTCH_SENTENCES = new Set([...Object.values(REVIEWED_DUTCH_TOPIC_
  * at display time so all game mechanics and device synchronization agree.
  */
 const UI = {
+  "Simon Says": "Simon zegt",
+  "1 minute": "1 minuut",
+  "Guess the Animal Sound": "Raad het dierengeluid",
   "Guess the Animal Sounds": "Raad de dierengeluiden",
+  "Listen to five animal calls and name the animals.": "Luister naar vijf dierengeluiden en raad welke dieren je hoort.",
+  "Get the required number of animal sounds right.": "Raad het vereiste aantal dieren goed.",
   "Text Memory": "Tekstgeheugen",
   'Guess with Yes and No':'Raad met ja en nee',
   'Odd Clue Out':'Welk woord hoort er niet bij?',
@@ -25,8 +30,8 @@ const UI = {
   'Secret text card; no extra equipment':'Geheime tekstkaart; geen extra benodigdheden',
   'Text card; no extra equipment':'Tekstkaart; geen extra benodigdheden',
   'Text card, paper and pen or pencil':'Tekstkaart, papier en pen of potlood',
-  '48 minigames':'48 minispellen',
-  '2–6 teams, each with 2 or 3 players. Work together or face another team in 48 living-room minigames.':'2–6 teams met elk 2 of 3 spelers. Werk samen of daag een ander team uit in 48 huiskamerspellen.',
+  '49 minigames':'49 minispellen',
+  '2–6 teams, each with 2 or 3 players. Work together or face another team in 49 living-room minigames.':'2–6 teams met elk 2 of 3 spelers. Werk samen of daag een ander team uit in 49 huiskamerspellen.',
 
   "Who's playing?": "Wie spelen?",
   'GAME LENGTH': 'SPEELDUUR',
@@ -249,7 +254,7 @@ Object.assign(UI, {
   'GAME COMPLETE · VERSION 4.5':'SPEL AFGELOPEN · VERSIE 4.5',
   'GAME COMPLETE · VERSION 4.10':'SPEL AFGELOPEN · VERSIE 4.9',
   'LIVING ROOM BATTLES · V4.5':'LIVING ROOM BATTLES · V4.5',
-  'LIVING ROOM BATTLES · V4.26':'LIVING ROOM BATTLES · V4.26',
+  'LIVING ROOM BATTLES · V4.32':'LIVING ROOM BATTLES · V4.32',
 });
 
 // General Dutch terms used for cards, quiz answers, prompts and rules. Longest
@@ -4161,8 +4166,8 @@ export function dutch(value) {
 export function translatePage(document, language) {
   const isDutch=language==='nl';
   if (document.documentElement) document.documentElement.lang=isDutch?'nl':'en';
-  if (!isDutch) {document.title='Living Room Battles V4.26 — Game Night';return;}
-  document.title='Living Room Battles V4.26 — Spelavond';
+  if (!isDutch) {document.title='Living Room Battles V4.32 — Game Night';return;}
+  document.title='Living Room Battles V4.32 — Spelavond';
   const walker=document.createTreeWalker(document.body, document.defaultView?.NodeFilter?.SHOW_TEXT ?? 4);
   const nodes=[];let node;
   while((node=walker.nextNode())) {

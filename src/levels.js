@@ -23,10 +23,6 @@ export const OPEN_MATCHUP_GAME_IDS = new Set(["team-trivia", "quickfire-facts", 
 const q = (text, answer) => ({ text, answer });
 
 export const LEVEL_CONTENT = {
-  "rhyme-rally": {
-    beginner: { description: "No clock. Start with the card word. Go clockwise through both teams. Near-rhymes are allowed (e.g. DAY and PAIN share a similar vowel sound). Each player has five seconds.", win: "The active team scores if a defending player fails first. Near-rhymes count; repeated words do not." },
-    competent: { description: "No clock. Start with the card word. Go clockwise through both teams, starting with an active player. ONLY true ending-sound rhymes count (e.g. DAY and PLAY). Five seconds per answer.", win: "The active team scores if a defending player fails first. Only true rhyming words count, no repeats." },
-  },
   "category-flood": {
     beginner: { description: "Start 150 seconds. Another team keeps count and rejects duplicates. Name 10 things from a very easy category.", win: "Name 10 unique correct items before time runs out.", prompts: [{ text: "Name 10 ANIMALS." }, { text: "Name 10 COLORS." }] },
     amateur: { description: "Start 150 seconds. Another team counts valid answers and catches duplicates. Name 10 from a normal category.", win: "Name 10 unique correct items before time runs out.", prompts: [{ text: "Name 10 FOODS." }, { text: "Name 10 THINGS FOUND IN A KITCHEN." }] },

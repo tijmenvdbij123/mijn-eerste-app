@@ -10,9 +10,10 @@ export const SINGLE_GAME_MODES = Object.freeze({
   "odd-clue-out": ["solo"],
   "text-memory": ["solo"],
   "animal-sounds": ["solo"],
+  "simon-says": ["solo"],
   "rhyme-rally": ["duel"],
   "last-letter-duel": ["duel"],
-  "no-e-parade": ["solo", "duel"],
+  "no-e-parade": ["duel"],
   "word-length-staircase": ["duel"],
   "paper-plane-flight": ["duel"],
   "dictionary-definitions": ["solo", "duel"],
@@ -50,12 +51,15 @@ export function singleContent(game, round, original) {
   const mode = round.mode;
   const response = { ...original };
   switch (game.id) {
+    case "simon-says":
+      // A caller leads all other players in either format.
+      break;
     case "odd-clue-out":
-      response.description = `SOLO: Start 150 seconds before opening the text card. Find the one unrelated word in each of ${original.prompts[0].setCount} five-word sets. No help from anyone else.`;
+      response.description = `SOLO: Start 150 seconds before opening the text card. In each of the ${original.prompts[0].setCount} sets, find the word outside the specific category shared by the other four. All five may belong to the same broader subject. No help from anyone else.`;
       response.win = `The active player scores by correctly spotting the odd word in at least ${original.prompts[0].requiredCorrect} of ${original.prompts[0].setCount} sets within 150 seconds.`;
       break;
     case "no-e-parade":
-      // contentForRound already sets the precise per-level solo or duel rules.
+      // Shared word-duel rules always require an opponent.
       break;
     case "paper-plane-flight":
       response.description = "1v1: Both players fold one paper plane each during the 150-second timer. Launch from the same line and compare the distance flown. The plane that flies furthest wins.";
@@ -88,8 +92,7 @@ export function singleContent(game, round, original) {
       break;
     }
     case "rhyme-rally":
-      response.description = "1v1; NO main clock. Begin with the word ON THE CARD. The active player says a DIFFERENT rhyming word first, then both players alternate clockwise, with five seconds per reply. No repeats.";
-      response.win = "The active player earns the point only if the defender is first to fail to rhyme, repeat a word or take longer than five seconds.";
+      // Shared word-duel rules already cover the solo format.
       break;
     case "dictionary-definitions":
       if (mode === "duel") {
@@ -101,8 +104,7 @@ export function singleContent(game, round, original) {
       }
       break;
     case "last-letter-duel":
-      response.description = "1v1; NO main clock. The active player starts, using the last letter of the word on the card. Alternate new words beginning with the previous word's last letter, five seconds per turn.";
-      response.win = "The active player scores only if the defender is the first to say an invalid word, repeat one, or run out of five seconds.";
+      // Shared word-duel rules already cover the solo format.
       break;
     case "team-trivia":
       response.description = "SOLO. The active player answers FIVE level-adjusted trivia questions alone. Start the 150-second timer before checking answers; no teammates are available.";

@@ -1,6 +1,10 @@
+import { yesNoUi, applyYesNoHint, GUESSING_REVISION } from './guessing-games.js';
+import { wordDuelContent, wordDuelUi, noETurnSeconds, WORD_DUEL_IDS, WORD_DUEL_REVISION } from "./packs/word-duels.js";
+import { simonSaysCopy } from "./simon-says.js";
 import { animalAudioCard, animalAudioCredits, createAnimalAudioPlayer } from "./animal-audio.js";
+import { ANIMAL_SOUNDS_REVISION } from "./packs/animal-sounds.js";
 import { games as drinkingGames } from "./drinking/content.js";
-import { advance, changeClock, clockRemaining, createDrinking, drawTurn, eligibleGames, maxPlayers, maxRounds, minPlayers, restartDrinking, sipLevels, thirdGuessers } from "./drinking/game.js";
+import { advance, changeClock, clockRemaining, createDrinking, drawTurn, eligibleGames, maxPlayers, maxRounds, minPlayers, restartDrinking, redrawPersonalCard, sipLevels, thirdGuessers } from "./drinking/game.js";
 import { drinkingLocale } from "./drinking/locale.js";
 import { drinkingSession, gameNavigation, renderDrinking, timeLabel } from "./drinking/view.js";
 import { memorySeconds, memoryRules } from "./packs/text-memory.js";
@@ -8,7 +12,7 @@ import { levelLabel } from "./levels.js";
 import { swedish, swedishName, translateSwedishPage } from "./i18n/sv.js";
 import { swedishContent } from "./i18n/sv-content.js";
 import { CATEGORIES, GAMES, GAME_LEVELS, GAME_STYLES, MODE_NAMES } from "./games.js";
-import { makeInitialState, makeTeam, selectFormat, validateSetup, availableGames, startGame, finishRound, restartToSetup, totalTurns, currentCycle, estimatedMinutes, contentForRound, gameDuration, skipCurrentChallenge, DIFFICULTIES, allowedDefenders, hasDifficulty, isLevelAllowedForGame } from "./engine.js";
+import { makeInitialState, makeTeam, selectFormat, validateSetup, availableGames, startGame, finishRound, restartToSetup, totalTurns, currentCycle, estimatedMinutes, contentForRound, gameDuration, skipCurrentChallenge, DIFFICULTIES, allowedDefenders, hasDifficulty, isLevelAllowedForGame, createRound } from "./engine.js";
 import { LEVELS, EIGHT_LEVEL_GAME_IDS, levelIndex, isAdjacentLevel } from "./levels.js";
 import { SINGLE_EXCLUDED_GAMES } from "./single-mode.js";
 import { SessionLink, MAX_DEVICES } from "./session.js";
@@ -28,13 +32,13 @@ import { danishWordplayPrompts } from "./i18n/da-wordplay.js";
 function displayDenmarkPrompt(prompt, language) {
   if (!prompt?.languageVariants) return prompt;
   const variant = prompt.languageVariants[language] || prompt.languageVariants.en;
-  return { ...prompt, text: variant.text, answer: variant.answer, pairs: variant.pairs };
+  return { ...prompt, ...variant };
 }
 
 // Migrate selections from before the expanded 4.19 catalogue just once.
 const ADDENDUM_GAMES = ["guess-with-yes-no", "odd-clue-out", "blind-shape-builder"];
 const CATALOGUE_REVISION = "4.19-three-new-games";
-const STORAGE_KEY = "living-room-battles-v4-26";
+const STORAGE_KEY = "living-room-battles-v4-32";
 const root = document.querySelector("#app");
 const animalAudio = createAnimalAudioPlayer();
 const escapeHtml = (value = "") => String(value).replace(/[&<>"']/g, (character) => ({
@@ -44,15 +48,18 @@ const escapeHtml = (value = "") => String(value).replace(/[&<>"']/g, (character)
 function loadState() {
   try {
     const direct = localStorage.getItem(STORAGE_KEY);
-    const saved = JSON.parse(direct || localStorage.getItem("living-room-battles-v4-25") || localStorage.getItem("living-room-battles-v4-24") || localStorage.getItem("living-room-battles-v4-23") || localStorage.getItem("living-room-battles-v4-22") || localStorage.getItem("living-room-battles-v4-21") || localStorage.getItem("living-room-battles-v4-20") || localStorage.getItem("living-room-battles-v4-19") || localStorage.getItem("living-room-battles-v4-18") || localStorage.getItem("living-room-battles-v4-17") || localStorage.getItem("living-room-battles-v4-16") || localStorage.getItem("living-room-battles-v4-15") || localStorage.getItem("living-room-battles-v4-14") || localStorage.getItem("living-room-battles-v4-13") || localStorage.getItem("living-room-battles-v4-12") || localStorage.getItem("living-room-battles-v4-11") || localStorage.getItem("living-room-battles-v4-10") || localStorage.getItem("living-room-battles-v4-9") || localStorage.getItem("living-room-battles-v4-8") || localStorage.getItem("living-room-battles-v4-7") || localStorage.getItem("living-room-battles-v4-6") || localStorage.getItem("living-room-battles-v4-5") || localStorage.getItem("living-room-battles-v4-4") || localStorage.getItem("living-room-battles-v4-3") || localStorage.getItem("living-room-battles-v4-2") || localStorage.getItem("living-room-battles-v4-1") || localStorage.getItem("living-room-battles-v4-0") || localStorage.getItem("living-room-battles-v3-6") || localStorage.getItem("living-room-battles-v3-5") || localStorage.getItem("living-room-battles-v3-4") || localStorage.getItem("living-room-battles-v3-3"));
-    if (["3.3", "3.4", "3.5", "3.6", "4.0", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9", "4.10", "4.11", "4.12", "4.13", "4.14", "4.15", "4.16", "4.17", "4.18", "4.19", "4.20", "4.21", "4.22", "4.23", "4.24", "4.25", "4.26"].includes(saved?.version) && Array.isArray(saved.teams) && Array.isArray(saved.enabledCategories)) {
-      if (saved.version === "4.25") {
-        saved.version = "4.26";
-        if (saved.enabledCategories.includes("memory") && Array.isArray(saved.enabledGameIds)) {
-          saved.enabledGameIds = [...new Set([...saved.enabledGameIds, "animal-sounds"])];
+    const saved = JSON.parse(direct || localStorage.getItem("living-room-battles-v4-31") || localStorage.getItem("living-room-battles-v4-30") || localStorage.getItem("living-room-battles-v4-29") || localStorage.getItem("living-room-battles-v4-28") || localStorage.getItem("living-room-battles-v4-27") || localStorage.getItem("living-room-battles-v4-26") || localStorage.getItem("living-room-battles-v4-25") || localStorage.getItem("living-room-battles-v4-24") || localStorage.getItem("living-room-battles-v4-23") || localStorage.getItem("living-room-battles-v4-22") || localStorage.getItem("living-room-battles-v4-21") || localStorage.getItem("living-room-battles-v4-20") || localStorage.getItem("living-room-battles-v4-19") || localStorage.getItem("living-room-battles-v4-18") || localStorage.getItem("living-room-battles-v4-17") || localStorage.getItem("living-room-battles-v4-16") || localStorage.getItem("living-room-battles-v4-15") || localStorage.getItem("living-room-battles-v4-14") || localStorage.getItem("living-room-battles-v4-13") || localStorage.getItem("living-room-battles-v4-12") || localStorage.getItem("living-room-battles-v4-11") || localStorage.getItem("living-room-battles-v4-10") || localStorage.getItem("living-room-battles-v4-9") || localStorage.getItem("living-room-battles-v4-8") || localStorage.getItem("living-room-battles-v4-7") || localStorage.getItem("living-room-battles-v4-6") || localStorage.getItem("living-room-battles-v4-5") || localStorage.getItem("living-room-battles-v4-4") || localStorage.getItem("living-room-battles-v4-3") || localStorage.getItem("living-room-battles-v4-2") || localStorage.getItem("living-room-battles-v4-1") || localStorage.getItem("living-room-battles-v4-0") || localStorage.getItem("living-room-battles-v3-6") || localStorage.getItem("living-room-battles-v3-5") || localStorage.getItem("living-room-battles-v3-4") || localStorage.getItem("living-room-battles-v3-3"));
+    if (["3.3", "3.4", "3.5", "3.6", "4.0", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9", "4.10", "4.11", "4.12", "4.13", "4.14", "4.15", "4.16", "4.17", "4.18", "4.19", "4.20", "4.21", "4.22", "4.23", "4.24", "4.25", "4.26", "4.27", "4.28", "4.29", "4.30", "4.31", "4.32"].includes(saved?.version) && Array.isArray(saved.teams) && Array.isArray(saved.enabledCategories)) {
+      if (["4.25", "4.26", "4.27", "4.28", "4.29", "4.30", "4.31"].includes(saved.version)) {
+        if (Array.isArray(saved.enabledGameIds)) {
+          const selected = new Set(saved.enabledGameIds);
+          if (saved.version === "4.25" && saved.enabledCategories.includes("memory")) selected.add("animal-sounds");
+          if (["4.25", "4.26"].includes(saved.version) && saved.enabledCategories.includes("party-challenges")) selected.add("simon-says");
+          saved.enabledGameIds = [...selected];
         }
+        saved.version = "4.32";
       }
-      if (saved.version !== "4.26") {
+      if (saved.version !== "4.32") {
         // Old in-progress cards/timers may have different rules. Keep the
         // current format, names, levels and categories, but start at setup.
         // For V4.18 and V4.19, preserve every individually selected game
@@ -66,11 +73,12 @@ function loadState() {
             turn.third = null;
             turn.skipped = [];
           }
-          return { ...saved, version: "4.26", timerRunning: false, fullscreenCard: false, categoryDialog: false, currentRound: null };
+          return { ...saved, version: "4.32", timerRunning: false, fullscreenCard: false, categoryDialog: false, currentRound: null };
         }
         const previousSelection = ["4.18","4.19","4.20","4.21","4.22","4.23","4.24"].includes(saved.version);
         const additions = [...(saved.catalogueRevision === CATALOGUE_REVISION ? [] : ADDENDUM_GAMES), ...(!["4.21","4.22","4.23","4.24"].includes(saved.version) && saved.enabledCategories.includes("memory") ? ["text-memory"] : []), ...(saved.enabledCategories.includes("memory") ? ["animal-sounds"] : [])];
-        return { ...restartToSetup(saved), screen: "language", language: null, version: "4.26", contentLanguage: null, format: saved.format === "single" ? "single" : "team", uncheckedSupplies: [],
+        if (saved.enabledCategories.includes("party-challenges")) additions.push("simon-says");
+        return { ...restartToSetup(saved), screen: "language", language: null, version: "4.32", contentLanguage: null, format: saved.format === "single" ? "single" : "team", uncheckedSupplies: [],
           enabledCategories: previousSelection ? saved.enabledCategories.filter(id => CATEGORIES.some(c => c.id === id)) : [...new Set([...saved.enabledCategories, "topic-trivia", "party-challenges"])],
           catalogueRevision: CATALOGUE_REVISION,
           enabledGameIds: previousSelection && Array.isArray(saved.enabledGameIds)
@@ -81,6 +89,45 @@ function loadState() {
       if (saved.catalogueRevision !== CATALOGUE_REVISION) {
         saved.enabledGameIds = [...new Set([...saved.enabledGameIds, ...ADDENDUM_GAMES])];
         saved.catalogueRevision = CATALOGUE_REVISION;
+      }
+      if (saved.currentRound?.gameId === "odd-clue-out" && !saved.currentRound.oddClueRevision) {
+        Object.assign(saved.currentRound, {
+          oddClueRevision: 1, promptVisible: false, answerVisible: false,
+          timerExpired: false, revealUsed: false,
+        });
+        saved.timerRemaining = saved.currentRound.duration;
+        saved.timeUpModal = false;
+      }
+      if (WORD_DUEL_IDS.has(saved.currentRound?.gameId) && saved.currentRound.wordDuelRevision !== WORD_DUEL_REVISION) {
+        const previousId = saved.currentRound.gameId;
+        try {
+          saved.currentRound = createRound({ ...saved, enabledGameIds: [previousId], recentGameIds: [] });
+          saved.timerRemaining = saved.currentRound.duration;
+        } catch {
+          // For example, a former Beginner rhyme round is no longer eligible.
+          saved.currentRound = null;
+          saved.screen = "setup";
+          saved.timerRemaining = 0;
+        }
+        saved.timerRunning = false;
+        saved.timeUpModal = false;
+      }
+      if (["guessing-the-word", "guess-with-yes-no", "text-memory"].includes(saved.currentRound?.gameId) && saved.currentRound.contentRevision !== GUESSING_REVISION) {
+        const round = saved.currentRound;
+        const game = GAMES.find(item => item.id === round.gameId);
+        Object.assign(round, { contentRevision: GUESSING_REVISION, hintsUsed: 0, promptIndex: 0, promptVisible: false, answerVisible: false, revealUsed: false, timerExpired: false });
+        round.duration = game.id === "text-memory" ? memorySeconds(round.difficulty) : gameDuration(game);
+        saved.timerRemaining = round.duration;
+        saved.timerRunning = false;
+        saved.timeUpModal = false;
+      }
+      if (saved.currentRound?.gameId === "animal-sounds" && saved.currentRound.contentRevision !== ANIMAL_SOUNDS_REVISION) {
+        const round = saved.currentRound;
+        Object.assign(round, { contentRevision: ANIMAL_SOUNDS_REVISION, promptIndex: 0, promptVisible: false, answerVisible: false, revealUsed: false, timerExpired: false });
+        round.duration = 150;
+        saved.timerRemaining = round.duration;
+        saved.timerRunning = false;
+        saved.timeUpModal = false;
       }
       const wasRunning = saved.timerRunning;
       saved.timerRunning = false; // after a refresh, resume deliberately
@@ -231,7 +278,9 @@ function handleDrinkingAction(action, target) {
     }
     if (["drinking-timer", "drinking-pause", "drinking-reset-timer"].includes(action)) {
       if (!game.seconds || !changeClock(d.turn, game.seconds, action)) return;
-    } else if (action === "drinking-skip-item" && game.card && drinkingCardOpen
+    } else if (action === "drinking-skip-card") {
+      if (!redrawPersonalCard(d.turn)) return;
+    } else if (action === "drinking-skip-item" && game.id === "guess" && drinkingCardOpen
         && Number.isInteger(index) && index >= 0 && index < 5) {
       const skipped = new Set(d.turn.skipped);
       if (skipped.has(index)) skipped.delete(index);
@@ -264,6 +313,7 @@ function save() {
 function categoryById(id) { return CATEGORIES.find((item) => item.id === id); }
 function currentGame() { return GAMES.find((game) => game.id === state.currentRound?.gameId); }
 function currentContent() {
+  if (WORD_DUEL_IDS.has(currentGame()?.id)) return wordDuelContent(currentGame(), state.currentRound, state.language || "en");
   const content = contentForRound(currentGame(), state.currentRound);
   if(currentGame().id === "text-memory") {const [description,win]=memoryRules(state.currentRound.difficulty,state.language,state.format === "single");return {...content,description,win,prompts:content.prompts.map(p=>({...p,...p.languageVariants[state.language],localizedCard:true}))};}
   if (state.language === "sv") return swedishContent(currentGame(), state.currentRound, content);
@@ -393,13 +443,13 @@ function sessionControls() {
 function renderHome() {
   if (session?.role === "guest") return `<div class="guest-waiting">${sessionControls()}<h1>Waiting for your host<span class="headline-dot">.</span></h1></div>`;
   return `<section class="format-home">
-    <div class="eyebrow"><span class="eyebrow-line"></span> LIVING ROOM BATTLES · V4.26</div>
+    <div class="eyebrow"><span class="eyebrow-line"></span> LIVING ROOM BATTLES · V4.32</div>
     <h1>Choose your<br/><em>game night.</em></h1>
     <p>Two formats. The same one-point-per-turn challenge. Pick how many people play on each side.</p>
     ${gameNavigation(state.language)}
     <div class="format-grid">
-      <article class="format-card"><span class="format-icon">✳</span><span class="step-label">ORIGINAL FORMAT</span><h2>Team Battles</h2><p>2–6 teams, each with 2 or 3 players. Work together or face another team in 48 living-room minigames.</p><div class="format-stats"><span>2–3 players per team</span><span>48 minigames</span></div>${button('Play Team Battles ↗', 'choose-team', 'primary', 'full')}</article>
-      <article class="format-card format-single"><span class="format-icon">✦</span><span class="step-label">ONE-PLAYER FORMAT</span><h2>Solo Showdown</h2><p>2 to 6 players total. Every person is their own team. Play alone for a point or challenge one opponent.</p><div class="format-stats"><span>1 player per team</span><span>41 minigames</span></div>${button('Play Solo Showdown ↗', 'choose-single', 'primary', 'full')}</article>
+      <article class="format-card"><span class="format-icon">✳</span><span class="step-label">ORIGINAL FORMAT</span><h2>Team Battles</h2><p>2–6 teams, each with 2 or 3 players. Work together or face another team in 49 living-room minigames.</p><div class="format-stats"><span>2–3 players per team</span><span>49 minigames</span></div>${button('Play Team Battles ↗', 'choose-team', 'primary', 'full')}</article>
+      <article class="format-card format-single"><span class="format-icon">✦</span><span class="step-label">ONE-PLAYER FORMAT</span><h2>Solo Showdown</h2><p>2 to 6 players total. Every person is their own team. Play alone for a point or challenge one opponent.</p><div class="format-stats"><span>1 player per team</span><span>42 minigames</span></div>${button('Play Solo Showdown ↗', 'choose-single', 'primary', 'full')}</article>
     </div>
   </section><section class="setup-content">${sessionControls()}</section>`;
 }
@@ -509,6 +559,11 @@ function twoPlayerBattlePairFields(team, pair, side, editable) {
 }
 
 function matchupCard(mode) {
+  if (currentGame().id === "simon-says") {
+    const copy = simonSaysCopy(state.language);
+    const caller = activeTeam().players[state.currentRound.soloPlayerIndex ?? 0];
+    return `<div class="match-card" data-no-translate><div class="card-overline">${escapeHtml(copy.caller)}</div><h3>${escapeHtml(nameForDisplay(caller))}</h3></div>`;
+  }
   if (mode === "coop") return `<div class="match-card"><div class="card-overline">WHO PLAYS?</div><h3>All in, together.</h3><p>${state.language === "nl" ? `Elke teamgenoot van <strong>${escapeHtml(activeTeam().name)}</strong> werkt samen om een punt te verdienen. Geen verdedigend team in deze ronde.` : `Every member of <strong>${escapeHtml(activeTeam().name)}</strong> works toward the same point. No defending team in this round.`}</p><div class="people-pills">${activeTeam().players.map((name) => `<span>${escapeHtml(name)}</span>`).join("")}</div></div>`;
   if (mode === "solo") {
     if (state.format === "single") return `<div class="match-card"><div class="card-overline">WHO PLAYS?</div><h3>${escapeHtml(activeTeam().name)} plays alone.</h3><p>${state.language === "nl" ? `Geen tegenstander(s) deze ronde. ${escapeHtml(activeTeam().name)} moet het doel behalen om een punt te scoren. Een tegenstander mag de antwoorden controleren.` : `No defender competes in this round. ${escapeHtml(activeTeam().name)} must meet the listed target to earn the point. Anyone else may check the answers but cannot score.`}</p></div>`;
@@ -520,7 +575,7 @@ function matchupCard(mode) {
   const defender = defenderTeam();
   const opponents = allowedDefenders(state, currentGame());
   const assigned = m.method === "assigned";
-  const editable = canControl() && !assigned && (clockMode(currentGame()) === "none" || !(state.timerRunning || state.currentRound.revealUsed || state.currentRound.promptVisible));
+  const editable = canControl() && !state.currentRound.rhymeFinished && !assigned && (clockMode(currentGame()) === "none" || !(state.timerRunning || state.currentRound.revealUsed || state.currentRound.promptVisible));
   const single = state.format === "single";
   const judgeGame = ["headline-teams", "staring-contest", "dance-competition"].includes(currentGame().id);
   const neutralJudge = judgeGame ? state.teams.find((team) => team.id !== activeTeam().id && team.id !== defender.id) : null;
@@ -540,11 +595,16 @@ function matchupCard(mode) {
 }
 
 function clockInstruction(game, round) {
+  if (WORD_DUEL_IDS.has(game.id)) {
+    const { active, defender } = game.id === "no-e-parade" ? noETurnSeconds(round) : { active: 5, defender: 5 };
+    return wordDuelUi(state.language).time(active, defender);
+  }
+  if (game.id === "simon-says") return simonSaysCopy(state.language).clock;
   // Danish timing instructions are complete sentences rather than literal
   // word-by-word translations. Keep the solo/team and memory-stage wording
   // consistent with the selected format and actual timer behavior.
-  if (game.id === "word-length-staircase" || game.id === "no-e-parade") {
-    const seconds = game.id === "no-e-parade" && ["skilled", "advanced", "grandmaster"].includes(round.difficulty) ? 3 : 5;
+  if (game.id === "word-length-staircase") {
+    const seconds = 5;
     return state.language === "nl" ? `GEEN TIMER NODIG. Tel zelf ${seconds} seconden per beurt; er is geen speelkaart.`
       : state.language === "da" ? `INGEN TIMER NØDVENDIG. Tæl selv ${seconds} sekunder pr. tur; der er intet spilkort.`
       : `NO TIMER NEEDED. Count ${seconds} seconds per spoken turn; no game card is used.`;
@@ -577,8 +637,9 @@ function clockInstruction(game, round) {
 function timerPanel(game, compact = false) {
   const round = state.currentRound;
   const mode = clockMode(game);
-  if (mode === "none") return `<div class="${compact ? "fullscreen-clock" : "timer-card no-clock-card"}"><strong>◷ NO CLOCK NEEDED</strong><p>${["word-length-staircase", "no-e-parade"].includes(game.id)
-    ? (state.language === "nl" ? `Geen app-timer of speelkaart. Tel per beurt ${game.id === "no-e-parade" && ["skilled", "advanced", "grandmaster"].includes(round.difficulty) ? 3 : 5} seconden.` : state.language === "da" ? `Ingen app-timer eller spilkort. Tæl ${game.id === "no-e-parade" && ["skilled", "advanced", "grandmaster"].includes(round.difficulty) ? 3 : 5} sekunder pr. tur.` : `No app timer or game card. Count ${game.id === "no-e-parade" && ["skilled", "advanced", "grandmaster"].includes(round.difficulty) ? 3 : 5} seconds per turn.`)
+  if (WORD_DUEL_IDS.has(game.id)) return `<div class="${compact ? "fullscreen-clock" : "timer-card no-clock-card"}"><p data-no-translate>${escapeHtml(clockInstruction(game, round))}</p></div>`;
+  if (mode === "none") return `<div class="${compact ? "fullscreen-clock" : "timer-card no-clock-card"}"><strong>◷ NO CLOCK NEEDED</strong><p>${["word-length-staircase"].includes(game.id)
+    ? (state.language === "nl" ? `Geen app-timer of speelkaart. Tel per beurt ${5} seconden.` : state.language === "da" ? `Ingen app-timer eller spilkort. Tæl ${5} sekunder pr. tur.` : `No app timer or game card. Count ${5} seconds per turn.`)
     : state.language === "nl" ? (game.id === "reaction-rules" ? "" : "Volg de regels op de speelkaart.") : "Follow the game-card rules. There is no countdown for this challenge."}</p></div>`;
   const length = stageLength(game, round);
   const stageLabel = game.id === "text-memory" ? ({en:"READING TIME",nl:"LEESTIJD",da:"LÆSETID",sv:"LÄSTID"})[state.language] : mode === "staged" ? `STAGE ${round.stageIndex + 1} OF ${game.stages.length}: ${game.stages[round.stageIndex].label}` : `${round.duration}-SECOND CHALLENGE`;
@@ -588,11 +649,17 @@ function timerPanel(game, compact = false) {
   return `<div class="${compact ? "fullscreen-clock" : "timer-card"}"><div class="card-overline">${escapeHtml(stageLabel)}</div><div class="timer-disc" style="--progress:${((length - state.timerRemaining) / length * 100).toFixed(1)}%"><span class="timer-value">${formatTime(state.timerRemaining)}</span><small>MIN : SEC</small></div>${canControl() ? `<div class="timer-controls">${button(label, action, state.timerRunning && mode === "standard" ? "outline" : "primary", "full", disabled)}</div>` : `<span class="guest-timer-label">Only the host controls this timer.</span>`}</div>`;
 }
 
+function yesNoHintPanel(prompt, round) {
+  const copy = yesNoUi(state.language), used = round.hintsUsed || 0;
+  const allowed = state.timerRunning && !round.timerExpired && round.revealUsed && used < 3;
+  return `<section class="yes-no-hints" data-no-translate aria-label="${escapeHtml(copy.title)}"><h3>${escapeHtml(copy.title)}</h3><p>${escapeHtml(copy.used(used))}</p>${used ? `<ol aria-live="polite">${(prompt.hints || []).slice(0, used).map(hint => `<li>${escapeHtml(hint)}</li>`).join("")}</ol>` : `<p>${escapeHtml(copy.ready)}</p>`}${used < 3 && canControl() ? button(copy.button, "yes-no-hint", "outline", "", !allowed) : used === 3 ? `<p>${escapeHtml(copy.done)}</p>` : ""}</section>`;
+}
+
 function challengeCard(game, fullScreen = false) {
   if(game.id === "text-memory") {
     const r=state.currentRound,c=currentContent(),p=c.prompts[r.promptIndex],l=state.language;
     const words=({en:["Text Memory","Normal","Funny","Start reading","Questions","Reveal answers","Story type"],nl:["Tekstgeheugen","Gewoon","Grappig","Begin met lezen","Vragen","Toon antwoorden","Soort verhaal"],da:["Teksthukommelse","Almindelig","Sjov","Begynd at læse","Spørgsmål","Vis svar","Historietype"],sv:["Textminne","Vanlig","Rolig","Börja läsa","Frågor","Visa svar","Typ av berättelse"]})[l];
-    return `<article class="challenge-card" data-no-translate><h2>${words[0]}</h2><p>${escapeHtml(c.description)}</p><p>${escapeHtml(c.win)}</p>${canControl()&&!r.revealUsed?`<label>${words[6]} <select data-role="style"><option value="normal" ${r.style==='normal'?'selected':''}>${words[1]}</option><option value="goofy" ${r.style==='goofy'?'selected':''}>${words[2]}</option></select></label>`:''}${r.promptVisible&&state.timerRunning&&!r.timerExpired?`<div class="prompt-text">${escapeHtml(p.text)}</div>`:''}${r.timerExpired?`<h3>${words[4]}</h3><div class="prompt-text">${escapeHtml(p.questions).replace(/\n/g,'<br>')}</div>${canControl()?button(words[5],"toggle-answer","outline"):''}${r.answerVisible?`<div class="answer-box">${escapeHtml(p.answer).replace(/\n/g,'<br>')}</div>`:''}`:''}</article>`;
+    return `<article class="challenge-card" data-no-translate><div class="challenge-name-row"><h2>${words[0]}</h2><button type="button" class="example-help-icon" data-action="open-example" title="${escapeHtml(exampleUi(l).icon)}" aria-label="${escapeHtml(exampleUi(l).icon)}" aria-haspopup="dialog">?</button></div><p>${escapeHtml(c.description)}</p><p>${escapeHtml(c.win)}</p>${canControl()&&!r.revealUsed?`<label>${words[6]} <select data-role="style"><option value="normal" ${r.style==='normal'?'selected':''}>${words[1]}</option><option value="goofy" ${r.style==='goofy'?'selected':''}>${words[2]}</option></select></label>`:''}${r.promptVisible&&state.timerRunning&&!r.timerExpired?`<div class="prompt-text">${escapeHtml(p.text)}</div>`:''}${r.timerExpired?`<h3>${words[4]}</h3><div class="prompt-text">${escapeHtml(p.questions).replace(/\n/g,'<br>')}</div>${canControl()?button(words[5],"toggle-answer","outline"):''}${r.answerVisible?`<div class="answer-box">${escapeHtml(p.answer).replace(/\n/g,'<br>')}</div>`:''}`:''}</article>`;
   }
   const category = categoryById(game.category);
   const round = state.currentRound;
@@ -614,7 +681,7 @@ function challengeCard(game, fullScreen = false) {
   const mustStart = game.requiresTimerBeforeReveal && !state.timerRunning;
   const timed = !staged && Number.isInteger(content.previewSeconds);
   const expired = timed && round.revealUsed && !round.promptVisible;
-  const levelLocked = !canControl() || (!untimed && (round.revealUsed || state.timerRunning || round.timerExpired || round.promptVisible));
+  const levelLocked = !canControl() || WORD_DUEL_IDS.has(game.id) || (!untimed && (round.revealUsed || state.timerRunning || round.timerExpired || round.promptVisible));
   const levelPicker = hasDifficulty(game) ? `<label class="variant-label">CHOOSE DIFFICULTY <select aria-label="Difficulty level" data-role="difficulty" ${levelLocked ? "disabled" : ""}>${LEVELS.map((level) => `<option value="${level.id}" data-no-translate ${level.id === round.difficulty ? "selected" : ""} ${!isLevelAllowedForGame(game, level.id) ? "disabled" : ""}>${levelLabel(level.id, state.language, false, !isLevelAllowedForGame(game, level.id))}</option>`).join("")}</select></label>` : "";
   const stylePicker = GAME_STYLES[game.id] ? `<label class="variant-label">CHOOSE SITUATIONS <select aria-label="Headline style" data-role="style" ${levelLocked ? "disabled" : ""}><option value="goofy" ${round.style === "goofy" ? "selected" : ""}>Goofy</option><option value="normal" ${round.style === "normal" ? "selected" : ""}>Normal / everyday</option></select></label>` : "";
   const timerWarning = mustStart ? `<p class="reveal-warning">${state.language === "nl" ? `⏱ Start de timer van ${round.duration} seconden voordat je de speelkaart opent.` : `⏱ Start the ${round.duration}-second timer before revealing this card.`}</p>` : "";
@@ -622,7 +689,7 @@ function challengeCard(game, fullScreen = false) {
   const previewCountdown = timed && round.promptVisible ? `<div class="reveal-countdown" role="timer">Card hides in <strong class="reveal-seconds">${round.revealRemaining ?? content.previewSeconds}</strong> seconds</div>` : "";
   const buttonLabel = expired ? "Card viewed ✓" : round.promptVisible ? timed ? "Card is visible" : "Hide game card" : timed ? `Reveal for ${content.previewSeconds} seconds` : "Reveal game card";
   const mustFinishToAnswer = ["word-recall-battle", "digit-duel", "rebus", "riddle-round", "dictionary-definitions", "odd-clue-out", "animal-sounds"].includes(game.id) || game.id.startsWith("topic-trivia-");
-  const answerAllowed = !mustFinishToAnswer || round.timerExpired;
+  const answerAllowed = game.id === "rhyme-rally" ? Boolean(round.rhymeFinished) : !mustFinishToAnswer || round.timerExpired;
   const finishAndCheck = canControl() && ["rebus", "riddle-round", "dictionary-definitions", "animal-sounds"].includes(game.id) || canControl() && game.id.startsWith("topic-trivia-");
   const finishAndCheckButton = finishAndCheck && round.promptVisible && !round.timerExpired ? button("✓ Finish attempt & reveal answers", "finish-and-reveal", "outline") : "";
   const answerButton = canControl() && prompt?.answer && answerAllowed ? button(round.answerVisible ? "Hide answers" : "Reveal answers", "toggle-answer", "text") : "";
@@ -636,13 +703,16 @@ function challengeCard(game, fullScreen = false) {
   const defenderDifferentQuestions = defenderCanHaveOwnQuestion && !sharedTopicTrivia && possibleDefenderPrompt?.text !== prompt?.text;
   const defenderQ = defenderDifferentQuestions ? possibleDefenderPrompt : null;
   return `<article class="challenge-card ${fullScreen ? "challenge-fullscreen" : ""}">
-    <div class="challenge-top"><span class="mode-pill mode-${mode}">${escapeHtml(MODE_NAMES[mode])}</span><span class="equipment">✎ ${escapeHtml(content.equipment || game.equipment)}</span>${fullScreen ? `${canControl() ? button("↷ Skip question", "skip-challenge", "outline") : ""}${button("✕ Exit fullscreen", "exit-fullscreen", "outline")}` : button(game.noGameCard ? "⛶ Fullscreen rules" : "⛶ Fullscreen card", "enter-fullscreen", "outline")}</div>
+    <div class="challenge-top"><span class="mode-pill mode-${mode}" ${game.id === "simon-says" ? "data-no-translate" : ""}>${escapeHtml(game.id === "simon-says" ? simonSaysCopy(state.language).mode : MODE_NAMES[mode])}</span><span class="equipment">✎ ${escapeHtml(content.equipment || game.equipment)}</span>${fullScreen ? `${canControl() ? button("↷ Skip question", "skip-challenge", "outline") : ""}${button("✕ Exit fullscreen", "exit-fullscreen", "outline")}` : button(game.noGameCard ? "⛶ Fullscreen rules" : "⛶ Fullscreen card", "enter-fullscreen", "outline")}</div>
     <div class="challenge-identity"><span class="challenge-cat-icon color-${category.color}">${escapeHtml(category.icon)}</span><div class="challenge-name-block"><div class="challenge-category">${escapeHtml(category.name)}</div><div class="challenge-name-row"><h2>${escapeHtml(game.name)}</h2>${EXAMPLE_GAME_IDS.includes(game.id) ? `<button type="button" class="example-help-icon" data-action="open-example" title="${escapeHtml(exampleUi(state.language).icon)}" aria-label="${escapeHtml(exampleUi(state.language).icon)}" aria-haspopup="dialog">?</button>` : ""}</div></div></div>
-    ${levelPicker || stylePicker ? `<div class="variant-picker">${levelPicker}${stylePicker}<small data-no-translate>${escapeHtml(defaultLevelNote(untimed))}</small></div>` : ""}
-    <div class="clock-rule"><strong>◷ CLOCK INSTRUCTIONS</strong><p ${state.language === "da" ? "data-no-translate" : ["word-length-staircase", "no-e-parade", "paper-plane-flight"].includes(game.id) && state.language === "nl" ? "data-no-translate" : ""}>${escapeHtml(clockInstruction(game, round))}</p></div>
+    ${levelPicker || stylePicker ? `<div class="variant-picker">${levelPicker}${stylePicker}<small data-no-translate>${escapeHtml(WORD_DUEL_IDS.has(game.id) ? ({en:"Levels come from the matched players’ setup.",nl:"De niveaus komen uit de instellingen van de gekoppelde spelers.",da:"Niveauerne følger de valgte spilleres opsætning.",sv:"Nivåerna följer de matchade spelarnas inställningar."})[state.language || "en"] : defaultLevelNote(untimed))}</small></div>` : ""}
+    <div class="clock-rule"><strong>◷ CLOCK INSTRUCTIONS</strong><p ${state.language === "da" || game.id === "simon-says" || WORD_DUEL_IDS.has(game.id) ? "data-no-translate" : ["word-length-staircase", "no-e-parade", "paper-plane-flight"].includes(game.id) && state.language === "nl" ? "data-no-translate" : ""}>${escapeHtml(clockInstruction(game, round))}</p></div>
     ${fullScreen ? timerPanel(game, true) : ""}
     <p class="challenge-description" ${["nl", "da", "sv"].includes(state.language) ? "data-no-translate" : ""}>${escapeHtml(content.description)}</p>
     <div class="win-box"><span class="win-icon">★</span><div><strong>HOW TO WIN THE POINT</strong><p ${["nl", "da", "sv"].includes(state.language) ? "data-no-translate" : ""}>${escapeHtml(content.win)}</p></div></div>
+    ${game.id === "guess-with-yes-no" ? yesNoHintPanel(prompt, round) : ""}
+    ${game.id === "last-letter-duel" ? `<p class="reveal-note" data-no-translate>${escapeHtml(wordDuelUi(state.language).categoryLevel(content.categoryLevel))}</p>` : ""}
+    ${game.id === "no-e-parade" ? `<div class="prompt-text" data-no-translate>${promptText}</div>` : ""}
     ${game.noGameCard ? "" : `<div class="prompt-section"><div class="prompt-heading"><span>GAME CARD</span><small>${round.promptVisible ? "Card is showing" : expired ? "Viewing time is over" : "Open when ready"}</small></div>
       ${timerWarning}${previewWarning}${previewCountdown}
       ${guessingCard ? `<p class="guessing-secret-notice" data-no-translate>${state.language === "sv" ? "HEMLIGT KORT. Bara den som förklarar får se orden. Be de andra att titta bort innan du visar kortet." : state.language === "nl" ? "GEHEIME KAART: Alleen de omschrijver mag de woorden zien. Laat de raders wegkijken voordat je de kaart opent." : state.language === "da" ? "HEMMELIGT KORT: Kun den, der giver ledetråde, må se ordene. Gætterne skal se væk, før kortet vises." : "SECRET CARD: Only the clue-giver may see these words. Guessers must look away before revealing."}</p>` : ""}
@@ -650,7 +720,7 @@ function challengeCard(game, fullScreen = false) {
       ${game.id === "blind-shape-builder" ? `<p class="guessing-secret-notice" data-no-translate>${state.language === "sv" ? "Den som ritar blundar. Bara den som ger instruktionerna får se kortet." : state.language === "nl" ? "DE TEKENAAR HOUDT DE OGEN DICHT: Alleen de voorlezer kijkt op de kaart." : state.language === "da" ? "TEGNEREN HOLDER ØJNENE LUKKEDE: Kun oplæseren ser kortet." : "DRAWER KEEPS THEIR EYES CLOSED: Only the reader looks at the card."}</p>` : ""}
       ${round.promptVisible ? `<div class="prompt-text" ${localizedPuzzle ? "data-no-translate" : ""}>${defenderDifferentQuestions ? `<div class="prompt-team-label" data-no-translate>${escapeHtml(nameForDisplay(activeTeam().name))} · ${escapeHtml(levelText(round.difficulty))}</div>` : ""}${guessingCardText}</div>${defenderDifferentQuestions ? `<div class="prompt-text defender-prompt" ${danishExclusiveCard || defenderQ?.localizedCard ? "data-no-translate" : ""}><div class="prompt-team-label" data-no-translate>${escapeHtml(nameForDisplay(defenderTeam().name))} · ${escapeHtml(levelText(defenderTeam().level))}</div>${escapeHtml(defenderQ?.text || "").replace(/\n/g,"<br/>")}</div>` : ""}` : `<div class="prompt-closed"><span>▧</span><p>${expired || staged && round.revealUsed ? "The secret card is hidden. Continue from memory until the clock finishes." : staged ? "Press Start memory challenge: the secret card will show automatically for the first timed stage." : "Some cards contain secret clues. Only the correct player should peek."}</p></div>`}
       <div class="prompt-buttons">${revealButton}${redoButton}${restartMemoryButton}${finishAndCheckButton}${answerButton}${shapeReviewButton}</div>
-      ${prompt?.answer && round.answerVisible && answerAllowed ? `<div class="answer-box"><strong>ANSWER KEY</strong><div ${localizedPuzzle ? "data-no-translate" : ""}>${answerText}</div>${game.id === "animal-sounds" ? animalAudioCredits(state.language) : ""}</div>` : ""}
+      ${prompt?.answer && round.answerVisible && answerAllowed ? `<div class="answer-box"><strong data-no-translate>${game.id === "rhyme-rally" ? escapeHtml(wordDuelUi(state.language).bank) : (state.language === "nl" ? "ANTWOORDEN" : state.language === "da" ? "SVAR" : state.language === "sv" ? "SVAR" : "ANSWER KEY")}</strong><div ${localizedPuzzle ? "data-no-translate" : ""}>${answerText}</div>${game.id === "rhyme-rally" ? `<p data-no-translate>${escapeHtml(wordDuelUi(state.language).note)}</p>` : ""}${game.id === "animal-sounds" ? animalAudioCredits(state.language) : ""}</div>` : ""}
       ${defenderQ?.answer && round.answerVisible ? `<div class="answer-box"><strong>${escapeHtml(defenderTeam().name)} ANSWER KEY</strong><div ${danishExclusiveCard ? "data-no-translate" : ""}>${escapeHtml(defenderQ.answer).replace(/\n/g,"<br/>")}</div></div>` : ""}
       ${game.id === "shape-copy" && round.timerExpired && round.answerVisible ? `<div class="answer-box"><strong>ORIGINAL SHAPE REFERENCE</strong><div>${promptText}</div></div>` : ""}
     </div>`}
@@ -662,6 +732,22 @@ function recentHistory() {
   return `<div class="history-list">${state.history.slice(0, 5).map((entry) => `<div class="history-row"><span class="history-status ${entry.point ? "won" : "blocked"}">${entry.point ? "✓" : "—"}</span><div><strong>${escapeHtml(entry.teamName)}</strong><small>R${entry.round} · ${escapeHtml(state.language === "sv" ? swedish(entry.gameName) : state.language === "nl" ? dutch(entry.gameName) : state.language === "da" ? danish(entry.gameName) : entry.gameName)}</small></div><b>${entry.point ? "+1" : "+0"}</b></div>`).join("")}</div>`;
 }
 
+function simonSaysVerdict() {
+  const copy = simonSaysCopy(state.language);
+  return `<div class="verdict-card">
+    <h3 data-no-translate>${escapeHtml(copy.verdict)}</h3>
+    <div class="verdict-buttons">
+      <span data-no-translate>${button(copy.earned, "point-earned", "win", "full")}</span>
+      ${button("× No point", "no-point", "deny", "full")}
+    </div>
+  </div>`;
+}
+
+function rhymeReviewControls() {
+  const ui = wordDuelUi(state.language);
+  return `<div class="verdict-card" data-no-translate><p>${escapeHtml(ui.review)}</p>${button(ui.next, "rhyme-next", "primary", "full")}</div>`;
+}
+
 function renderPlay() {
   const game = currentGame();
   const active = activeTeam();
@@ -671,7 +757,7 @@ function renderPlay() {
     <div class="game-columns"><div>${challengeCard(game)}</div><aside class="game-aside">
       ${timerPanel(game)}
       ${matchupCard(state.currentRound.mode)}
-      ${canControl() ? `<div class="verdict-card"><div class="card-overline">THE VERDICT</div><h3>${state.language === "nl" ? `Heeft ${escapeHtml(active.name)} gewonnen?` : `Did ${escapeHtml(active.name)} win?`}</h3><p ${state.language === "da" ? "data-no-translate" : ""}>${state.language === "da" ? (state.format === "single" ? "Kun den aktive spiller kan få point. Vælg resultatet for automatisk at gå videre til næste tur." : "Kun det aktive hold kan få point. Vælg resultatet for automatisk at gå videre til næste tur.") : "Only the active team can score. Choose the outcome to switch turns automatically."}</p><div class="verdict-buttons">${button("✓ Point earned", "point-earned", "win", "full", game.id === "text-memory" && (!state.currentRound.timerExpired || !state.currentRound.answerVisible))}${button(game.id === "guessing-the-word" ? "× Disqualified / No point" : "× No point", "no-point", "deny", "full")}</div></div>` : ""}
+      ${canControl() ? state.currentRound.rhymeFinished ? rhymeReviewControls() : game.id === "simon-says" ? simonSaysVerdict() : `<div class="verdict-card"><div class="card-overline">THE VERDICT</div><h3>${state.language === "nl" ? `Heeft ${escapeHtml(active.name)} gewonnen?` : `Did ${escapeHtml(active.name)} win?`}</h3><p ${state.language === "da" ? "data-no-translate" : ""}>${state.language === "da" ? (state.format === "single" ? "Kun den aktive spiller kan få point. Vælg resultatet for automatisk at gå videre til næste tur." : "Kun det aktive hold kan få point. Vælg resultatet for automatisk at gå videre til næste tur.") : "Only the active team can score. Choose the outcome to switch turns automatically."}</p><div class="verdict-buttons">${button("✓ Point earned", "point-earned", "win", "full", game.id === "text-memory" && (!state.currentRound.timerExpired || !state.currentRound.answerVisible))}${button(game.id === "guessing-the-word" ? "× Disqualified / No point" : "× No point", "no-point", "deny", "full")}</div></div>` : ""}
     </aside></div>
     <div class="history-card"><div class="history-title"><h3>Round recap</h3><span>LAST ${Math.min(5, state.history.length)} RESULTS</span></div>${recentHistory()}</div>
   </div>${state.categoryDialog && canControl() ? categoryDialog() : ""}${state.fullscreenCard ? `<div class="fullscreen-backdrop" role="dialog" aria-modal="true" aria-label="Fullscreen game card"><div class="fullscreen-card-wrap">${challengeCard(game, true)}</div></div>` : ""}${state.timeUpModal && canControl() ? timeUpDialog(game) : ""}`;
@@ -688,7 +774,7 @@ function renderResults() {
   const sorted = [...state.teams].sort((a, b) => b.score - a.score);
   const winners = sorted.filter((team) => team.score === sorted[0].score);
   const winnerName = winners.length === 1 ? winners[0].name : winners.map((team) => team.name).join(" & ");
-  return `<div class="results-screen"><div class="eyebrow"><span class="eyebrow-line"></span> GAME COMPLETE · VERSION 4.26</div>
+  return `<div class="results-screen"><div class="eyebrow"><span class="eyebrow-line"></span> GAME COMPLETE · VERSION 4.32</div>
     <h1>${winners.length === 1 ? "We have a winner!" : "It's a tie!"}</h1>
     <div class="winner-card"><span>✦ FINAL RESULT ✦</span><strong>${escapeHtml(winnerName)}</strong><p>${winners.length === 1 ? "Congratulations, champions of the living room!" : "The top teams share the win."}</p></div>
     <div class="results-meta">${state.roundsPerTeam} rounds per team · ${totalTurns(state)} turns played · ${state.teams.reduce((total, team) => total + team.score, 0)} points awarded</div>
@@ -728,6 +814,7 @@ function exampleDialog() {
       currentGame()?.id !== examplePopup.gameId || state.roundNumber !== examplePopup.roundNumber) return "";
   const ui = exampleUi(state.language);
   const e = workedExample(examplePopup.gameId, state.language, {
+    ...state.currentRound,
     difficulty: state.currentRound?.difficulty,
     mode: state.currentRound?.mode,
     format: state.format,
@@ -850,7 +937,10 @@ function togglePrompt() {
     revealDeadline = Date.now() + seconds * 1000;
     stopRevealInterval();
     revealId = setInterval(tickReveal, 100);
-  } else round.promptVisible = !round.promptVisible;
+  } else {
+    round.promptVisible = !round.promptVisible;
+    if (game.id === "guess-with-yes-no" && round.promptVisible) round.revealUsed = true;
+  }
 }
 function pauseTimer() {
   if (state.timerRunning) tickTimer();
@@ -951,7 +1041,7 @@ function openSession(role) {
     getMaxDevices: () => state.drinking ? maxPlayers : MAX_DEVICES,
     onStatus: (message) => { if (session === link) { sessionStatus = message; render(); } },
     onState: (hostState) => {
-      if (session !== link || link.role !== "guest" || hostState.version !== "4.26") return;
+      if (session !== link || link.role !== "guest" || hostState.version !== "4.32") return;
       const previousSignature = guestReady ? visibleStateSignature(state) : null;
       const fullscreen = state.fullscreenCard;
       state = { ...hostState, language: localLanguageOverride || hostState.language, fullscreenCard: fullscreen, categoryDialog: false };
@@ -1082,6 +1172,7 @@ document.addEventListener("change", (event) => {
   } else if (state.screen === "play" && ["difficulty", "style"].includes(input?.dataset?.role)) {
     const game = currentGame();
     const round = state.currentRound;
+    if (WORD_DUEL_IDS.has(game.id)) return;
     if (clockMode(game) !== "none" && (state.timerRunning || round.revealUsed || round.promptVisible || round.timerExpired)) return;
     if (input.dataset.role === "difficulty") {
       if (!hasDifficulty(game) || !isLevelAllowedForGame(game, input.value)) return;
@@ -1092,6 +1183,7 @@ document.addEventListener("change", (event) => {
       round.style = input.value;
     }
     round.promptIndex = Math.floor(Math.random() * currentContent().prompts.length);
+    round.hintsUsed = 0;
     if ((state.format === "single" && game.id === "word-recall-battle") || (game.id.startsWith("topic-trivia-") && round.difficulty === defenderTeam()?.level)) {
       round.defenderPromptIndex = round.promptIndex;
     } else if (game.id.startsWith("topic-trivia-") && defenderTeam()) {
@@ -1106,6 +1198,7 @@ document.addEventListener("change", (event) => {
     state.currentRound.soloPlayerIndex = next;
   } else if (state.screen === "play" && state.currentRound?.matchup) {
     if (clockMode(currentGame()) !== "none" && (state.timerRunning || state.currentRound.revealUsed || state.currentRound.promptVisible)) return;
+    if (state.currentRound.rhymeFinished) return;
     const m = state.currentRound.matchup;
     if (input?.dataset?.role === "defender-team") {
       const defender = allowedDefenders(state, currentGame()).find((team) => team.id === input.value);
@@ -1178,6 +1271,7 @@ document.addEventListener("click", (event) => {
     document.querySelector(state.fullscreenCard ? ".challenge-fullscreen .example-help-icon" : ".example-help-icon")?.focus?.();
     return;
   }
+  if (state.currentRound?.rhymeFinished && ["skip-challenge", "confirm-skip"].includes(action)) return;
   if (action === "play-animal-sound") {
     if (state.screen === "play" && currentGame()?.id === "animal-sounds" && state.currentRound.promptVisible && state.timerRunning && !state.currentRound.timerExpired && !state.currentRound.answerVisible) {
       animalAudio.play(target, currentContent().prompts[state.currentRound.promptIndex], state.language);
@@ -1274,10 +1368,21 @@ document.addEventListener("click", (event) => {
     const error = validateSetup(state);
     if (error) return showAlert(error);
     state.categoryDialog = false;
-  } else if (action === "toggle-prompt") togglePrompt();
+  } else if (action === "yes-no-hint") {
+    if (currentGame()?.id !== "guess-with-yes-no") return;
+    tickTimer();
+    const next = applyYesNoHint(state);
+    if (next === state) return;
+    state = next;
+    // Preserve the original start time, including elapsed fractional seconds.
+    timerStartedWith = Math.max(0, timerStartedWith - 30);
+    if (state.currentRound.timerExpired) return expireTimer();
+  }
+  else if (action === "toggle-prompt") togglePrompt();
   else if (action === "toggle-answer") {
+    if (currentGame().id === "rhyme-rally" && !state.currentRound.rhymeFinished) return;
     if (currentGame().id === "text-memory" && !state.currentRound.timerExpired) return;
-    if ((["word-recall-battle", "digit-duel", "shape-copy", "rebus", "riddle-round", "dictionary-definitions", "animal-sounds"].includes(currentGame().id) || currentGame().id.startsWith("topic-trivia-")) && !state.currentRound.timerExpired) return;
+    if ((["word-recall-battle", "digit-duel", "shape-copy", "rebus", "riddle-round", "dictionary-definitions", "animal-sounds", "odd-clue-out"].includes(currentGame().id) || currentGame().id.startsWith("topic-trivia-")) && !state.currentRound.timerExpired) return;
     state.currentRound.answerVisible = !state.currentRound.answerVisible;
   }
   else if (action === "finish-and-reveal") {
@@ -1329,12 +1434,27 @@ document.addEventListener("click", (event) => {
   else if (action === "start-timer") return startTimer();
   else if (action === "pause-timer" && currentGame().id !== "text-memory") pauseTimer();
   else if (action === "point-earned" || action === "no-point") {
+    if (currentGame().id === "rhyme-rally") {
+      if (state.currentRound.rhymeFinished) return;
+      state.currentRound.rhymeFinished = true;
+      state.currentRound.rhymeOutcome = action === "point-earned";
+      state.currentRound.answerVisible = true;
+      state.fullscreenCard = false;
+      save();
+      render();
+      return;
+    }
     if(currentGame().id === "text-memory" && action === "point-earned" && (!state.currentRound.timerExpired || !state.currentRound.answerVisible)) return;
     examplePopup = null;
     pauseTimer();
     stopRevealInterval();
     state.fullscreenCard = false;
     state = finishRound(state, action === "point-earned");
+    window.scrollTo({ top: 0, behavior: "auto" });
+  } else if (action === "rhyme-next") {
+    if (currentGame()?.id !== "rhyme-rally" || !state.currentRound.rhymeFinished) return;
+    state = finishRound(state, Boolean(state.currentRound.rhymeOutcome));
+    examplePopup = null;
     window.scrollTo({ top: 0, behavior: "auto" });
   } else if (action === "new-game" || action === "play-again") {
     examplePopup = null;
